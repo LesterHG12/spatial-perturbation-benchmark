@@ -1,0 +1,707 @@
+{
+  "task": "T03",
+  "status": "passed",
+  "gate_version": "30um_unequal_full_reliability_v2",
+  "n_high_reproducibility_loci": 12,
+  "required_high_reproducibility_loci": 3,
+  "primary_graph": "knn_15",
+  "n_matched_centers_including_ntc": 1807,
+  "n_targeting_centers": 1759,
+  "n_ntc_centers": 48,
+  "feasible_animal_partitions": [
+    [
+      [
+        "GSM8449354"
+      ],
+      [
+        "GSM9659883",
+        "GSM9659884"
+      ]
+    ],
+    [
+      [
+        "GSM9659883"
+      ],
+      [
+        "GSM8449354",
+        "GSM9659884"
+      ]
+    ],
+    [
+      [
+        "GSM9659884"
+      ],
+      [
+        "GSM8449354",
+        "GSM9659883"
+      ]
+    ]
+  ],
+  "receiver_pools": {
+    "All": {
+      "n_centers": 1807,
+      "feasible_animal_partitions": [
+        [
+          [
+            "GSM8449354"
+          ],
+          [
+            "GSM9659883",
+            "GSM9659884"
+          ]
+        ],
+        [
+          [
+            "GSM9659883"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659884"
+          ]
+        ],
+        [
+          [
+            "GSM9659884"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659883"
+          ]
+        ]
+      ],
+      "ASH": {
+        "prior_scales": [
+          0.0,
+          0.0014143243689271675,
+          0.0016449844174432485,
+          0.0019132624686964235,
+          0.0022252935865567985,
+          0.0025882133932960878,
+          0.0030103212491626296,
+          0.003501270044669524,
+          0.004072286945823516,
+          0.004736430140363514,
+          0.0055088874563595566,
+          0.006407323682073037,
+          0.00745228452969406,
+          0.008667666480921255,
+          0.010081263258955319,
+          0.011725401423793632,
+          0.013637679625811963,
+          0.015861828423108508,
+          0.01844871032517405,
+          0.02145748293219042,
+          0.024956951768979496,
+          0.02902714375062013,
+          0.03376113726222177,
+          0.039267190703674675,
+          0.045671218175583575,
+          0.05311966892112194,
+          0.06178287637175666,
+          0.07185895338383726,
+          0.08357832274350092,
+          0.09720898654485507,
+          0.11306265494317565,
+          0.13150187443730904,
+          0.15294831869300246,
+          0.1778924315042254,
+          0.20690464241064815,
+          0.24064841145342006,
+          0.27989540138068064,
+          0.325543124265402,
+          0.3786354660837738,
+          0.44038655861641546,
+          0.5122085445822978
+        ],
+        "mixture_weights": [
+          4.494347974336532e-301,
+          4.496437802540683e-301,
+          4.497178743945874e-301,
+          4.498184170812364e-301,
+          4.499549998587835e-301,
+          4.501408201708821e-301,
+          4.503941454400123e-301,
+          4.507404628829007e-301,
+          4.512157090633388e-301,
+          4.518712487277182e-301,
+          4.5278175849677125e-301,
+          4.540580040103829e-301,
+          4.5586781376371064e-301,
+          4.584702373195306e-301,
+          4.622688487362063e-301,
+          4.678870364308418e-301,
+          4.762546259948027e-301,
+          4.886664816172575e-301,
+          5.067371037599476e-301,
+          5.321532081114366e-301,
+          5.661512018997151e-301,
+          6.0878593608083355e-301,
+          6.583536700871756e-301,
+          7.115276701901586e-301,
+          7.393286610654048e-288,
+          8.835395001251282e-221,
+          9.139392618528098e-163,
+          3.6525173757220012e-112,
+          4.735548731909213e-68,
+          6.16095853897022e-32,
+          7.795100637739327e-08,
+          0.9999999220489798,
+          1.3744154709895941e-14,
+          3.247106418028162e-51,
+          3.6061282263151517e-110,
+          2.0206947411751778e-189,
+          3.9940434313659206e-286,
+          6.872234229481274e-301,
+          6.120701387014708e-301,
+          5.404969933176262e-301,
+          4.741525459164841e-301
+        ],
+        "iterations": 2440,
+        "last_weight_change": 9.992401640740951e-10,
+        "simplex_polish": {
+          "used": false,
+          "success": true
+        },
+        "loglik_start": -2.4355432614088453,
+        "em_loglik_final": 9.897684647225486,
+        "loglik_final": 9.897684647279576,
+        "minimum_loglik_increment": 5.4441784413938876e-11,
+        "model": "zero-centered normal scale mixture plus point mass; MLE; marginal/composite likelihood across 17 loci",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379932/"
+      }
+    },
+    "Neuronal": {
+      "n_centers": 810,
+      "feasible_animal_partitions": [
+        [
+          [
+            "GSM8449354"
+          ],
+          [
+            "GSM9659883",
+            "GSM9659884"
+          ]
+        ],
+        [
+          [
+            "GSM9659883"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659884"
+          ]
+        ],
+        [
+          [
+            "GSM9659884"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659883"
+          ]
+        ]
+      ],
+      "ASH": {
+        "prior_scales": [
+          0.0,
+          0.004631618413716406,
+          0.005243252691701252,
+          0.005935657114501603,
+          0.006719497886626163,
+          0.007606849751826457,
+          0.008611381999543366,
+          0.009748569034672227,
+          0.011035928754386876,
+          0.012493292404119291,
+          0.014143110069714858,
+          0.01601079651174391,
+          0.018125122669404435,
+          0.020518658864972103,
+          0.023228276536179284,
+          0.026295716225503446,
+          0.029768230576005583,
+          0.03369931223880432,
+          0.03814951790530009,
+          0.04318740115802585,
+          0.04889056851030687,
+          0.05534687490258495,
+          0.06265577707153483,
+          0.07092986564006562,
+          0.0802965995294218,
+          0.09090026941128682,
+          0.10290422044605885,
+          0.11649336854766502,
+          0.13187704893693558,
+          0.14929224086432769,
+          0.16900721817752212,
+          0.19132568196938088,
+          0.21659143896800254,
+          0.24519369773754465,
+          0.2775730642756016,
+          0.31422832936684264,
+          0.35572415224929327,
+          0.40269975895696825,
+          0.4558787893332382,
+          0.5160804444041072,
+          0.5842321058320886
+        ],
+        "mixture_weights": [
+          0.05484086329996699,
+          4.174044094978125e-13,
+          6.363844246810474e-13,
+          3.633441923050253e-14,
+          1.2013518154182433e-14,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.978169587757859e-20,
+          7.326864622819139e-20,
+          1.2745344857311934e-19,
+          1.307928614912462e-19,
+          9.190703177498574e-20,
+          2.5029940809117917e-20,
+          7.94822956116337e-14,
+          0.9451591366986161,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          3.496238735018804e-16,
+          4.900594216854615e-15,
+          9.81332247651276e-15,
+          1.3338272198504411e-14,
+          2.0000624444398298e-14,
+          2.6218978265158098e-14,
+          3.9098632651361634e-14,
+          2.97747486552277e-14,
+          5.0203316009381607e-14,
+          4.1671031588178356e-14
+        ],
+        "iterations": 10000,
+        "last_weight_change": 7.49306600844802e-06,
+        "simplex_polish": {
+          "used": true,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "iterations": 9
+        },
+        "loglik_start": 8.100445215291716,
+        "em_loglik_final": 9.623687655810768,
+        "loglik_final": 9.623763874149267,
+        "minimum_loglik_increment": 2.3526126824435778e-08,
+        "model": "zero-centered normal scale mixture plus point mass; MLE; marginal/composite likelihood across 17 loci",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379932/"
+      }
+    },
+    "Glial": {
+      "n_centers": 399,
+      "feasible_animal_partitions": [
+        [
+          [
+            "GSM9659883"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659884"
+          ]
+        ],
+        [
+          [
+            "GSM9659884"
+          ],
+          [
+            "GSM8449354",
+            "GSM9659883"
+          ]
+        ]
+      ],
+      "ASH": {
+        "prior_scales": [
+          0.0,
+          0.0009663972509823734,
+          0.0011417070460418368,
+          0.0013488190054933775,
+          0.0015935022174799428,
+          0.0018825723145743161,
+          0.002224081322714762,
+          0.002627541949785421,
+          0.003104192561383061,
+          0.003667310224650403,
+          0.00433258053998853,
+          0.0051185345622831,
+          0.006047064982052475,
+          0.007144035944705,
+          0.008440003494375235,
+          0.009971066710248425,
+          0.01177987324371173,
+          0.013916807265494498,
+          0.016441392912976235,
+          0.019423952330582195,
+          0.022947564487857758,
+          0.027110379337952517,
+          0.03202835177722582,
+          0.03783847156021379,
+          0.044702579138998125,
+          0.0528118737168965,
+          0.062392239087973374,
+          0.07371053561323246,
+          0.08708203359601677,
+          0.102879195112733,
+          0.12154204891613728,
+          0.14359044740333868,
+          0.16963854706544684,
+          0.20041191577070525,
+          0.23676774340320514,
+          0.2797187188230069,
+          0.33046123823860857,
+          0.39040873073387006,
+          0.46123102922944864,
+          0.5449008835539366,
+          0.6437489112428145
+        ],
+        "mixture_weights": [
+          4.603420125182129e-301,
+          4.613849760104191e-301,
+          4.617976482687832e-301,
+          4.623735474177574e-301,
+          4.631771443253548e-301,
+          4.642982256086063e-301,
+          4.658615943825447e-301,
+          4.680401104162478e-301,
+          4.7107164420068634e-301,
+          4.752797363979336e-301,
+          4.810955626213847e-301,
+          4.890740723378589e-301,
+          4.998893938445454e-301,
+          5.142872103007833e-301,
+          5.329775176285249e-301,
+          5.564896809774541e-301,
+          5.850794171972411e-301,
+          6.188002085491582e-301,
+          6.57724096565521e-301,
+          1.4158106223174075e-269,
+          1.7029025877196187e-217,
+          2.259468973108807e-164,
+          5.989057389477114e-113,
+          4.612516045519767e-67,
+          6.7965320249917584e-31,
+          5.092710977889497e-08,
+          0.999999948247303,
+          8.255871407257813e-10,
+          9.938637947121404e-35,
+          6.38485126034938e-74,
+          3.6519402888486794e-125,
+          5.216448103828044e-186,
+          2.7921128346245593e-254,
+          6.493067842735276e-301,
+          5.8469164247486936e-301,
+          5.227468826919375e-301,
+          4.638333770402546e-301,
+          4.083705131496565e-301,
+          3.568546509320842e-301,
+          3.097336205637173e-301,
+          2.6728554874498733e-301
+        ],
+        "iterations": 1747,
+        "last_weight_change": 9.983154726545884e-10,
+        "simplex_polish": {
+          "used": false,
+          "success": true
+        },
+        "loglik_start": 9.488464784192058,
+        "em_loglik_final": 18.258301548479665,
+        "loglik_final": 18.258301548560812,
+        "minimum_loglik_increment": 8.192913014681835e-11,
+        "model": "zero-centered normal scale mixture plus point mass; MLE; marginal/composite likelihood across 17 loci",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379932/"
+      }
+    }
+  },
+  "n_bootstrap_resamples": 50,
+  "bootstrap_unit": "whole animal, then whole section within animal; each replicate averages all feasible partition estimates",
+  "independent_replication_limit": "three accession/animal blocks, four sections; bootstrap resamples are not additional independent biological replicates",
+  "rho_full_formula": "rho_split / (sqrt(p*(1-p)) + (1-sqrt(p*(1-p)))*rho_split); p=n_A/(n_A+n_B), per locus and partition",
+  "negative_policy": "Use max(rho_split,0) for physical reliability; retain signed rho_split separately",
+  "gate": "same animal-disjoint receiver pool rho_full>=0.25 AND rho_split>0.08; any of All/Neuronal/Glial",
+  "effect_units": "log2 ratio of precision-weighted pooled linear-normalized receiver and matched-control means; 1e-6 pseudocount",
+  "selection_limit": "user-calibrated union across three receiver pools; not a multiplicity-adjusted discovery claim",
+  "centering": "NTC subtraction and equal-locus Systema centroid independently within each half; all 17 targeting loci present in each gating partition",
+  "discovery_panels": "Top-200 absolute discovery-half LFC / delta-method working SE; no evaluation-half gene selection; working SE does not model ring overlap",
+  "ASH_policy": "normal-mixture Fisher-z diagnostic only; block-bootstrap SD, never divided by sqrt(50); shared-centroid dependence not explicitly modeled",
+  "spatial_mouse2_sensitivity": {
+    "core_um": 1200.0,
+    "gap_um": 300.0,
+    "min_cross_half_support_distance_um": 320.799781795437,
+    "n_retained_centers": 476,
+    "n_support_cells_by_half": [
+      12842,
+      14713
+    ],
+    "support_policy": "center, ten matched controls and all their guide-negative receivers must lie in the same guarded core",
+    "partition_policy": "PCA frame fitted to Mouse2 case/control positions only; fixed geometry and checkerboard parity, no gene expression or outcome selection",
+    "gating": false,
+    "anatomical_blocks": {
+      "tile_0_5": [
+        "Unresolved"
+      ],
+      "tile_0_6": [
+        "CA1",
+        "DG",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_0_7": [
+        "White_Matter"
+      ],
+      "tile_1_1": [
+        "CA1",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_1_2": [
+        "Unresolved"
+      ],
+      "tile_1_5": [
+        "Unresolved"
+      ],
+      "tile_1_6": [
+        "CA3",
+        "DG",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_1_7": [
+        "CA3",
+        "White_Matter"
+      ],
+      "tile_1_8": [
+        "White_Matter"
+      ],
+      "tile_2_0": [
+        "CA3"
+      ],
+      "tile_2_1": [
+        "CA3"
+      ],
+      "tile_2_2": [
+        "Unresolved"
+      ],
+      "tile_2_3": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_2_4": [
+        "White_Matter"
+      ],
+      "tile_2_5": [
+        "Unresolved"
+      ],
+      "tile_2_6": [
+        "CA1",
+        "DG",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_2_7": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_2_8": [
+        "White_Matter"
+      ],
+      "tile_3_0": [
+        "CA3",
+        "White_Matter"
+      ],
+      "tile_3_1": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_3_2": [
+        "Unresolved"
+      ],
+      "tile_3_3": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_3_4": [
+        "CA3",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_3_5": [
+        "CA3"
+      ],
+      "tile_3_6": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_3_7": [
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_4_3": [
+        "Unresolved"
+      ],
+      "tile_4_4": [
+        "CA3",
+        "DG",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_4_5": [
+        "CA3",
+        "Unresolved"
+      ],
+      "tile_5_3": [
+        "Unresolved"
+      ],
+      "tile_5_4": [
+        "CA1",
+        "Unresolved",
+        "White_Matter"
+      ],
+      "tile_5_5": [
+        "Unresolved"
+      ],
+      "tile_5_6": [
+        "CA3"
+      ],
+      "tile_6_4": [
+        "Unresolved"
+      ],
+      "tile_6_5": [
+        "Unresolved",
+        "White_Matter"
+      ]
+    },
+    "centroid_policy": "common observed targeting loci in both spatial halves; non-gating sensitivity only; absent loci never zero-imputed",
+    "ASH": {
+      "prior_scales": [
+        0.0,
+        0.041881372258174995,
+        0.046186599013025034,
+        0.05093438474842662,
+        0.056170222643350164,
+        0.06194428238187346,
+        0.06831189087799608,
+        0.07533406241691787,
+        0.08307808329258416,
+        0.09161815654348106,
+        0.10103611296452555,
+        0.11142219520795113,
+        0.12287592248642544,
+        0.13550704416396742,
+        0.14943659137195045,
+        0.16479803672675342,
+        0.18173857326144852,
+        0.2004205248262218,
+        0.22102290147195158,
+        0.24374311472059682,
+        0.2687988691580787,
+        0.29643024847485633,
+        0.3269020159425923,
+        0.36050615137002573,
+        0.3975646488471065,
+        0.43843260208531565,
+        0.48350160691783506,
+        0.5332035135622464,
+        0.5880145645998626,
+        0.6484599583217147,
+        0.715118881167077,
+        0.7886300574752501,
+        0.8696978697281942,
+        0.9590991079280493,
+        1.0576904127819313,
+        1.166416484014431,
+        1.2863191324596916,
+        1.4185472626700144,
+        1.5643678816941247,
+        1.72517823951097,
+        1.9025192174484349
+      ],
+      "mixture_weights": [
+        0.9999997391972419,
+        2.5112123947340273e-07,
+        9.502038833245655e-09,
+        1.78053058071771e-10,
+        1.4228124324040513e-12,
+        4.0469694684119114e-15,
+        3.2943157245408296e-18,
+        5.900521326437337e-22,
+        1.6950718914903644e-26,
+        5.344076742007565e-32,
+        1.1742069892176382e-38,
+        1.0461685540621656e-46,
+        1.9862470151359724e-56,
+        3.7556973122310696e-68,
+        2.892068974688741e-82,
+        3.1920948806093443e-99,
+        1.5062275177324242e-119,
+        7.579078569430053e-144,
+        8.406692923597544e-173,
+        3.511464592460912e-207,
+        7.844931080557398e-248,
+        1.1262802930209354e-295,
+        9.039813794475347e-301,
+        8.871850610155084e-301,
+        8.68144260722843e-301,
+        8.467708835134942e-301,
+        8.230315890235816e-301,
+        7.969579039615542e-301,
+        7.686527634286288e-301,
+        7.382922920078366e-301,
+        7.06122238083282e-301,
+        6.724492259560777e-301,
+        6.376276840965431e-301,
+        6.020437721362881e-301,
+        5.6609780864804374e-301,
+        5.301866610735512e-301,
+        4.946874061035396e-301,
+        4.599433674547134e-301,
+        4.2625338442626944e-301,
+        3.938648316989058e-301,
+        3.6297050676724e-301
+      ],
+      "iterations": 8004,
+      "last_weight_change": 9.992408693568523e-10,
+      "simplex_polish": {
+        "used": false,
+        "success": true
+      },
+      "loglik_start": -12.939038220946635,
+      "em_loglik_final": -9.714474026674706,
+      "loglik_final": -9.714474026658431,
+      "minimum_loglik_increment": 1.6296297644657898e-11,
+      "model": "zero-centered normal scale mixture plus point mass; MLE; marginal/composite likelihood across 17 loci",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5379932/"
+    }
+  },
+  "observational_split_sha256_unchanged": {
+    "data\\processed\\hippo_curated.h5ad": "82d47b2d83ebf13be0d27f811ffd90155ad46cf9fb66251e640924fb23c54d35",
+    "outputs\\phase1_cell_split_manifest.parquet": "83a008bb48e83f363197b95c89a168dc948dffaafc546aea345d5855035bb264",
+    "outputs\\phase1_split_summary.json": "6d1a67d29a693b6d04948c7a04c2e5c8ff30517956d36b7eb1ca8a3cd3c94687",
+    "outputs\\phase2_split_audit.json": "a3928d294196e38d1b96bb773652da19edfae148d864d9430a1fd2324f70062e",
+    "outputs\\t01_graph_audit.json": "f3ce35f1045cfa6d2980ef5109605e45a1ce5e1c516cca5fe1bd251d82dc05e2",
+    "outputs\\denoisers\\GSM8449354.npz": "1d09f2c7e29a6acca8679209ec036ba620da45d1d7c208edecc19895ddbed0d9",
+    "outputs\\denoisers\\GSM9659883.npz": "c318f1f80c4c551596217bc987b72653308761f861fcbc09ba4e23144624011f",
+    "outputs\\denoisers\\GSM9659884.npz": "91313ec09b16ab37eed604818b27e048f9e4ae3d037f04cb75182532e0664280"
+  },
+  "GPU_provisioned": false,
+  "calibration_provenance": "explicit user update after inspecting the previous results; previous artifacts archived under outputs/history/t03_radius80_ash_gate_v1",
+  "primary_ground_truth_path": "data/processed/ground_truth_trans_lineages.parquet",
+  "tier_fields": "reliability_tier is the calibrated gate; ash_reliability_tier is a compatibility alias; legacy_ash_reliability_tier reports the old diagnostic rule",
+  "partition_aggregation": "rho_full is count-adjusted per partition using max(rho_split,0), then averaged; it need not equal transforming the displayed mean rho_split",
+  "matching_retention_diagnostics": "outputs/t02_center_retention_diagnostics.csv"
+}

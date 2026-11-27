@@ -1,0 +1,48 @@
+{
+  "task": "T05",
+  "model": "cellina_mlp",
+  "heldout_mouse": "GSM9659884",
+  "status": "passed",
+  "quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "zone_probe_is_gating": false,
+  "training_sanity_rule": "aggregate full-gene validation reconstruction Pearson >= 0.85; zone probe is non-gating",
+  "diagnostic_flags": {
+    "zone_probe_drop_ge_40pct": false
+  },
+  "validation": {
+    "val_loss": 893.8950699439612,
+    "val_recon_pearson": 0.9851762284502986,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.2513531771341109,
+    "n_validation_cells": 59780
+  },
+  "probe": {
+    "metric": "resolved-zone balanced accuracy; linear probes fit to train_ctrl, evaluated on val_ctrl",
+    "z_balanced_accuracy": 0.42009037363079,
+    "zs_balanced_accuracy": 0.6341930795991322,
+    "relative_zone_accuracy_drop": 0.33759861602979746,
+    "train_probe_cells": 15263,
+    "val_probe_cells": 15643
+  },
+  "best_epoch": 99,
+  "epochs_run": 100,
+  "train_cells": 114336,
+  "validation_cells": 59780,
+  "train_targeting_cells": 0,
+  "train_graph_nodes_all_clean": true,
+  "input_features": 3040,
+  "output_genes": 28990,
+  "native_initialization_seed": 42,
+  "latent_dimensions": {
+    "z": 32,
+    "s": 16
+  },
+  "native_modules": "pinned external repository modules; encoder input dimensions and full-gene readout dimensions explicitly adapted",
+  "disentanglement": "native-style normalized adversarial CE on z and supervised CE on s for composite cell_type|anatomical_region; lambda=1; no coordinate/macro/orthogonality fix",
+  "loss": "native NB + warmup KL",
+  "checkpoint": "outputs/phase2_checkpoints/cellina_mlp_GSM9659884.pt",
+  "elapsed_seconds": 846.7076239585876,
+  "spatialprop_execution": null
+}

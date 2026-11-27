@@ -1,0 +1,9 @@
+* text=auto eol=lf
+outputs/** -text
+data/** -text
+*.pdf binary
+*.png binary
+*.parquet binary
+*.npz binary
+*.h5 binary
+*.tar.gz binary

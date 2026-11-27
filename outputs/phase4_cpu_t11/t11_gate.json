@@ -1,0 +1,21 @@
+{
+  "task": "T11",
+  "gate_passed": false,
+  "vanilla_rho_macro": 0.27500585098043984,
+  "post_fix_rho_macro": 0.21339523321190035,
+  "threshold": "post_fix_rho_macro < 0.5 * vanilla_rho_macro",
+  "gate_scope": "all primary model/locus pairs, paired T10 sender intervention with hard zero for unsupported loci",
+  "rho_macro_definition": "mean uncentered macro RFF energy fraction from T08 on identical receiver instances",
+  "n_comparable_pairs": 36,
+  "n_expected_pairs": 36,
+  "mean_primary_eta_gain_percentage_points": -1.829851994026322,
+  "mean_directed_primary_eta_gain_percentage_points": 9.024058447222899,
+  "directed_primary_loci": [
+    "Srf"
+  ],
+  "directed_supplementary_loci": [
+    "Olig2"
+  ],
+  "zero_shift_policy": "gate is unevaluable if any primary pair lacks nonzero shifts",
+  "raw_coordinates_used_by_model": false
+}

@@ -1,0 +1,2 @@
+tissue,model,n_features,n_lr,lr_mass,lr_base_rate,lr_enrichment,permutation_p_upper,n_permutations,n_edges,n_output_genes,checkpoint_sha256,wall_seconds
+hippocampus_refspatialvae_followup,refspatialvae,3045,1132,0.6415681284994856,0.37175697865353036,1.7257729251598355,9.999000099990002e-05,10000,96,28990,6574c6edaf9063fab64da18b792972095fcb21db2db40b94bbd14f4848dd057f,3.988298600015696

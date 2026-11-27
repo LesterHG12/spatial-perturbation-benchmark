@@ -1,0 +1,20 @@
+{
+  "device": "cpu",
+  "scope": "frozen hippocampal checkpoint transfer, All receiver pool only",
+  "checkpoint_sha256": "13699139c4755874893e2033e00af5bd232d6e0b25b4f32718a7b95bbab5a2fd",
+  "wall_seconds": 117.52438690001145,
+  "heldout_mouse": "M003",
+  "panel_discovery_mice": [
+    "M001",
+    "M002"
+  ],
+  "sampling": "at most six centers for each complete lung locus and 24 NTCs; geometry-only seeded sampling",
+  "n_centers": 1047,
+  "n_receiver_instances": 10996,
+  "n_genes": 17257,
+  "n_checkpoint_input_features_mapped": 2787,
+  "n_target_loci_addressable": 57,
+  "locked_t10_overlap": [],
+  "lr_mask_scope": "frozen LIANA channel mask on all spatial inputs; lung receptor gates not refit",
+  "normalization": "matched-control anchored lung log2FC on shared expressed uniquely mapped genes"
+}

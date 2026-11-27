@@ -1,0 +1,96 @@
+{
+  "archive_sha256": "ede0a327101d1b7319aa2412e03f6a44fbbec9ad82c7102a96826272395b8af3",
+  "members_validated": 30,
+  "runs": {
+    "M003/cellina_mlp": {
+      "epoch": 44,
+      "train_loss": 24.450334548950195,
+      "epoch_seconds": 1.85109346700483,
+      "val_loss": 302.3020188657524,
+      "val_recon_pearson": 0.9956213129443854,
+      "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+      "val_mean_cell_lognorm_pearson": 0.26323498795215766,
+      "n_validation_cells": 76652,
+      "checkpoint_sha256": "3defc5cd73882a0936e9729e0792b6577e928e3e920ed6bf8364749999990a0a"
+    },
+    "M003/cellina_gat": {
+      "epoch": 88,
+      "train_loss": 26.646074295043945,
+      "epoch_seconds": 11.701384776999475,
+      "val_loss": 299.20831207894884,
+      "val_recon_pearson": 0.9969253148103047,
+      "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+      "val_mean_cell_lognorm_pearson": 0.26940245308109884,
+      "n_validation_cells": 76652,
+      "checkpoint_sha256": "91cedf5e7918f86d8edde6ffa885313087b9f6833fafbbf5c710c17c87cbc830"
+    },
+    "M003/refspatialvae": {
+      "epoch": 14,
+      "train_loss": 233.66539001464844,
+      "epoch_seconds": 1.2318122169963317,
+      "val_loss": 293.79862948125384,
+      "val_recon_pearson": 0.998089222646862,
+      "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+      "val_mean_cell_lognorm_pearson": 0.281155526174581,
+      "n_validation_cells": 76652,
+      "checkpoint_sha256": "537237e1be4f92cfd884f49dd858644156a85eefc6d1d07f7560794e2665c2e1"
+    },
+    "M001/concert": {
+      "model": "native CONCERT SPAC-seq with native paracrine head",
+      "regime": "seen perturbation, unseen mouse",
+      "heldout": "M001",
+      "training_mice": [
+        "M002",
+        "M003"
+      ],
+      "n_training_ring_contexts": 11118,
+      "n_matched_centers": 188,
+      "training_controls": "one seeded selection from ten matched control rings per training center",
+      "coordinates": "receiver minus center, in units of 100 micrometers",
+      "conditioning": "mean of subtype-matched guide-negative donors from all ten matched control rings",
+      "fitting": "fixed epoch count on the two training mice, no held-out outcomes used",
+      "checkpoint_sha256": "34011b7abe27b48d5b9c9ca9b9d8dce90ea3f92e715a7342540638a165544690",
+      "upstream_sha256": "3cfb7e0a1ce0eec9181d6944273f78e5c84958c68e17affd914128b79aee57e2",
+      "n_epochs": 100,
+      "pilot": false
+    },
+    "M002/concert": {
+      "model": "native CONCERT SPAC-seq with native paracrine head",
+      "regime": "seen perturbation, unseen mouse",
+      "heldout": "M002",
+      "training_mice": [
+        "M001",
+        "M003"
+      ],
+      "n_training_ring_contexts": 11103,
+      "n_matched_centers": 188,
+      "training_controls": "one seeded selection from ten matched control rings per training center",
+      "coordinates": "receiver minus center, in units of 100 micrometers",
+      "conditioning": "mean of subtype-matched guide-negative donors from all ten matched control rings",
+      "fitting": "fixed epoch count on the two training mice, no held-out outcomes used",
+      "checkpoint_sha256": "aca6f6c46eaa9b19e6937a871ea9730cb49e909a74cba200a5c88265734eace5",
+      "upstream_sha256": "3cfb7e0a1ce0eec9181d6944273f78e5c84958c68e17affd914128b79aee57e2",
+      "n_epochs": 100,
+      "pilot": false
+    },
+    "M003/concert": {
+      "model": "native CONCERT SPAC-seq with native paracrine head",
+      "regime": "seen perturbation, unseen mouse",
+      "heldout": "M003",
+      "training_mice": [
+        "M001",
+        "M002"
+      ],
+      "n_training_ring_contexts": 10319,
+      "n_matched_centers": 226,
+      "training_controls": "one seeded selection from ten matched control rings per training center",
+      "coordinates": "receiver minus center, in units of 100 micrometers",
+      "conditioning": "mean of subtype-matched guide-negative donors from all ten matched control rings",
+      "fitting": "fixed epoch count on the two training mice, no held-out outcomes used",
+      "checkpoint_sha256": "0726c260f130ab8336e18f58ba5fd58f0161d69b1731d6e3a871e5f3df897447",
+      "upstream_sha256": "3cfb7e0a1ce0eec9181d6944273f78e5c84958c68e17affd914128b79aee57e2",
+      "n_epochs": 100,
+      "pilot": false
+    }
+  }
+}

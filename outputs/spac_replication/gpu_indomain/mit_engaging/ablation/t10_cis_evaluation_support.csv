@@ -1,0 +1,56 @@
+locus,subtype,method,n_centers,n_downstream_genes
+Gpr35,B,top32_ridge,1,0
+Adam9,Macrophage,top32_ridge,1,32
+Cftr,Macrophage,top32_ridge,1,0
+Epha2,Macrophage,top32_ridge,1,32
+Gucy2c,Macrophage,top32_ridge,1,0
+Plscr1,Macrophage,CollecTRI,1,0
+Tnfrsf11a,Macrophage,top32_ridge,1,32
+Abca2,Non-immune cell,top32_ridge,6,32
+Adam9,Non-immune cell,top32_ridge,2,32
+Add1,Non-immune cell,top32_ridge,6,32
+Agrn,Non-immune cell,top32_ridge,6,32
+Anxa2,Non-immune cell,top32_ridge,6,32
+Atp1b3,Non-immune cell,top32_ridge,5,32
+Bex3,Non-immune cell,top32_ridge,6,32
+Canx,Non-immune cell,top32_ridge,2,32
+Cav1,Non-immune cell,top32_ridge,2,32
+Cd74,Non-immune cell,top32_ridge,5,32
+Cd9,Non-immune cell,top32_ridge,3,32
+Cftr,Non-immune cell,top32_ridge,5,32
+Ckb,Non-immune cell,top32_ridge,6,32
+Cxcl2,Non-immune cell,top32_ridge,6,32
+Dll4,Non-immune cell,top32_ridge,6,32
+Dsg2,Non-immune cell,top32_ridge,6,32
+Efna1,Non-immune cell,top32_ridge,4,32
+Egr1,Non-immune cell,CollecTRI,6,20
+Epha1,Non-immune cell,top32_ridge,6,32
+Epha2,Non-immune cell,top32_ridge,4,32
+Ephb3,Non-immune cell,top32_ridge,6,32
+F11r,Non-immune cell,top32_ridge,6,32
+Fgfrl1,Non-immune cell,top32_ridge,6,32
+Flot1,Non-immune cell,top32_ridge,5,32
+Gnas,Non-immune cell,top32_ridge,6,32
+Gpr35,Non-immune cell,top32_ridge,1,32
+Gtf2i,Non-immune cell,CollecTRI,1,2
+Gucy2c,Non-immune cell,top32_ridge,5,0
+H1f0,Non-immune cell,top32_ridge,2,32
+Ifnar1,Non-immune cell,top32_ridge,4,32
+Il6st,Non-immune cell,top32_ridge,2,32
+Itgav,Non-immune cell,top32_ridge,6,32
+Itgb2,Non-immune cell,top32_ridge,6,32
+Lamb3,Non-immune cell,top32_ridge,5,32
+Laptm4b,Non-immune cell,top32_ridge,5,32
+Ldlr,Non-immune cell,top32_ridge,1,32
+Lin7c,Non-immune cell,top32_ridge,6,32
+Plscr1,Non-immune cell,CollecTRI,5,0
+Psen1,Non-immune cell,top32_ridge,2,32
+Tnfrsf11a,Non-immune cell,top32_ridge,5,32
+Tspan12,Non-immune cell,top32_ridge,5,32
+Atp1b3,T,top32_ridge,1,32
+Cd74,T,top32_ridge,1,32
+Cd9,T,top32_ridge,1,32
+Efna1,T,top32_ridge,1,0
+Epha2,T,top32_ridge,1,32
+Flot1,T,top32_ridge,1,32
+Lamb3,T,top32_ridge,1,0

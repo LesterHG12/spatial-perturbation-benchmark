@@ -1,0 +1,27 @@
+{
+  "task": "T06_prediction",
+  "model": "cellina_mlp",
+  "heldout_mouse": "GSM8449354",
+  "n_case_centers": 151,
+  "n_receiver_instances": 2144,
+  "n_output_genes": 28990,
+  "state_audit": {
+    "sender_controls_per_center": 10,
+    "edited_expression_used_as_sender_input": false,
+    "type_swap_no_lower_target_donor": 858,
+    "changed_sender_fraction": {
+      "hard_zero": 0.5329275041505257,
+      "quantile_01": 0.5329275041505257,
+      "type_swap": 0.49861649142224684
+    },
+    "q01_zero_target_genes": 17,
+    "n_target_genes": 17
+  },
+  "prediction_units": "mean change in linear-normalized receiver expression; downstream pooling anchored to the exact T02 matched control receiver means",
+  "posterior_policy": "deterministic posterior means, identical factual/counterfactual receiver state and library",
+  "spatialprop_tempering": null,
+  "Lrrk2_centers_predicted": 3,
+  "all_17_targeting_loci_predicted": true,
+  "elapsed_seconds": 20.836445093154907,
+  "output": "outputs/phase2_receiver_deltas/cellina_mlp_GSM8449354.h5"
+}

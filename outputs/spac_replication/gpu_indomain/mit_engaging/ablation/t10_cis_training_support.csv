@@ -1,0 +1,370 @@
+locus,subtype,method,n_train,n_source_detected,source_tail_cp10k,n_downstream_genes
+Abca2,B,top32_ridge,150,5,0.0,32
+Adam9,B,top32_ridge,150,8,0.0,32
+Add1,B,top32_ridge,150,15,0.0,32
+Agrn,B,top32_ridge,150,13,0.0,32
+Anxa2,B,top32_ridge,150,38,0.0,32
+Atp1b3,B,top32_ridge,150,6,0.0,32
+Bex3,B,top32_ridge,150,9,0.0,32
+Canx,B,top32_ridge,150,4,0.0,0
+Cav1,B,top32_ridge,150,33,0.0,32
+Cd74,B,top32_ridge,150,126,0.0,32
+Cd9,B,top32_ridge,150,27,0.0,32
+Cftr,B,top32_ridge,150,0,0.0,0
+Ckb,B,top32_ridge,150,0,0.0,0
+Cxcl2,B,top32_ridge,150,1,0.0,0
+Dll4,B,top32_ridge,150,2,0.0,0
+Dsg2,B,top32_ridge,150,1,0.0,0
+Efna1,B,top32_ridge,150,1,0.0,0
+Egr1,B,CollecTRI,150,5,0.0,13
+Epha1,B,top32_ridge,150,1,0.0,0
+Epha2,B,top32_ridge,150,3,0.0,0
+Ephb3,B,top32_ridge,150,2,0.0,0
+F11r,B,top32_ridge,150,8,0.0,32
+Fgfrl1,B,top32_ridge,150,1,0.0,0
+Flot1,B,top32_ridge,150,6,0.0,32
+Gnas,B,top32_ridge,150,19,0.0,32
+Gpr35,B,top32_ridge,150,4,0.0,0
+Gtf2i,B,CollecTRI,150,14,0.0,3
+Gucy2c,B,top32_ridge,150,0,0.0,0
+H1f0,B,top32_ridge,150,10,0.0,32
+Ifnar1,B,top32_ridge,150,13,0.0,32
+Il6st,B,top32_ridge,150,39,0.0,32
+Itgav,B,top32_ridge,150,9,0.0,32
+Itgb2,B,top32_ridge,150,19,0.0,32
+Lamb3,B,top32_ridge,150,1,0.0,0
+Laptm4b,B,top32_ridge,150,1,0.0,0
+Ldlr,B,top32_ridge,150,2,0.0,0
+Lin7c,B,top32_ridge,150,12,0.0,32
+Plscr1,B,CollecTRI,150,0,0.0,0
+Psen1,B,top32_ridge,150,4,0.0,0
+Tnfrsf11a,B,top32_ridge,150,5,0.0,32
+Tspan12,B,top32_ridge,150,2,0.0,0
+Abca2,DC,top32_ridge,222,4,0.0,0
+Adam9,DC,top32_ridge,222,12,0.0,32
+Add1,DC,top32_ridge,222,18,0.0,32
+Agrn,DC,top32_ridge,222,25,0.0,32
+Anxa2,DC,top32_ridge,222,46,0.0,32
+Atp1b3,DC,top32_ridge,222,8,0.0,32
+Bex3,DC,top32_ridge,222,10,0.0,32
+Canx,DC,top32_ridge,222,10,0.0,32
+Cav1,DC,top32_ridge,222,47,0.0,32
+Cd74,DC,top32_ridge,222,164,0.0,32
+Cd9,DC,top32_ridge,222,52,0.0,32
+Cftr,DC,top32_ridge,222,1,0.0,0
+Ckb,DC,top32_ridge,222,7,0.0,32
+Cxcl2,DC,top32_ridge,222,0,0.0,0
+Dll4,DC,top32_ridge,222,1,0.0,0
+Dsg2,DC,top32_ridge,222,2,0.0,0
+Efna1,DC,top32_ridge,222,6,0.0,32
+Egr1,DC,CollecTRI,222,2,0.0,0
+Epha1,DC,top32_ridge,222,2,0.0,0
+Epha2,DC,top32_ridge,222,5,0.0,32
+Ephb3,DC,top32_ridge,222,0,0.0,0
+F11r,DC,top32_ridge,222,18,0.0,32
+Fgfrl1,DC,top32_ridge,222,3,0.0,0
+Flot1,DC,top32_ridge,222,5,0.0,32
+Gnas,DC,top32_ridge,222,21,0.0,32
+Gpr35,DC,top32_ridge,222,2,0.0,0
+Gtf2i,DC,CollecTRI,222,30,0.0,3
+Gucy2c,DC,top32_ridge,222,0,0.0,0
+H1f0,DC,top32_ridge,222,21,0.0,32
+Ifnar1,DC,top32_ridge,222,8,0.0,32
+Il6st,DC,top32_ridge,222,32,0.0,32
+Itgav,DC,top32_ridge,222,10,0.0,32
+Itgb2,DC,top32_ridge,222,25,0.0,32
+Lamb3,DC,top32_ridge,222,2,0.0,0
+Laptm4b,DC,top32_ridge,222,2,0.0,0
+Ldlr,DC,top32_ridge,222,7,0.0,32
+Lin7c,DC,top32_ridge,222,19,0.0,32
+Plscr1,DC,CollecTRI,222,4,0.0,0
+Psen1,DC,top32_ridge,222,4,0.0,0
+Tnfrsf11a,DC,top32_ridge,222,4,0.0,0
+Tspan12,DC,top32_ridge,222,3,0.0,0
+Abca2,Macrophage,top32_ridge,306,7,0.0,32
+Adam9,Macrophage,top32_ridge,306,29,0.0,32
+Add1,Macrophage,top32_ridge,306,26,0.0,32
+Agrn,Macrophage,top32_ridge,306,42,0.0,32
+Anxa2,Macrophage,top32_ridge,306,72,0.0,32
+Atp1b3,Macrophage,top32_ridge,306,13,0.0,32
+Bex3,Macrophage,top32_ridge,306,22,0.0,32
+Canx,Macrophage,top32_ridge,306,17,0.0,32
+Cav1,Macrophage,top32_ridge,306,93,0.0,32
+Cd74,Macrophage,top32_ridge,306,226,0.0,32
+Cd9,Macrophage,top32_ridge,306,98,0.0,32
+Cftr,Macrophage,top32_ridge,306,0,0.0,0
+Ckb,Macrophage,top32_ridge,306,3,0.0,0
+Cxcl2,Macrophage,top32_ridge,306,0,0.0,0
+Dll4,Macrophage,top32_ridge,306,3,0.0,0
+Dsg2,Macrophage,top32_ridge,306,1,0.0,0
+Efna1,Macrophage,top32_ridge,306,3,0.0,0
+Egr1,Macrophage,CollecTRI,306,12,0.0,27
+Epha1,Macrophage,top32_ridge,306,3,0.0,0
+Epha2,Macrophage,top32_ridge,306,7,0.0,32
+Ephb3,Macrophage,top32_ridge,306,4,0.0,0
+F11r,Macrophage,top32_ridge,306,34,0.0,32
+Fgfrl1,Macrophage,top32_ridge,306,3,0.0,0
+Flot1,Macrophage,top32_ridge,306,8,0.0,32
+Gnas,Macrophage,top32_ridge,306,42,0.0,32
+Gpr35,Macrophage,top32_ridge,306,1,0.0,0
+Gtf2i,Macrophage,CollecTRI,306,41,0.0,5
+Gucy2c,Macrophage,top32_ridge,306,0,0.0,0
+H1f0,Macrophage,top32_ridge,306,35,0.0,32
+Ifnar1,Macrophage,top32_ridge,306,21,0.0,32
+Il6st,Macrophage,top32_ridge,306,69,0.0,32
+Itgav,Macrophage,top32_ridge,306,27,0.0,32
+Itgb2,Macrophage,top32_ridge,306,57,0.0,32
+Lamb3,Macrophage,top32_ridge,306,5,0.0,32
+Laptm4b,Macrophage,top32_ridge,306,5,0.0,32
+Ldlr,Macrophage,top32_ridge,306,5,0.0,32
+Lin7c,Macrophage,top32_ridge,306,10,0.0,32
+Plscr1,Macrophage,CollecTRI,306,8,0.0,0
+Psen1,Macrophage,top32_ridge,306,6,0.0,32
+Tnfrsf11a,Macrophage,top32_ridge,306,9,0.0,32
+Tspan12,Macrophage,top32_ridge,306,11,0.0,32
+Abca2,Mast,top32_ridge,250,1,0.0,0
+Adam9,Mast,top32_ridge,250,23,0.0,32
+Add1,Mast,top32_ridge,250,19,0.0,32
+Agrn,Mast,top32_ridge,250,42,0.0,32
+Anxa2,Mast,top32_ridge,250,40,0.0,32
+Atp1b3,Mast,top32_ridge,250,16,0.0,32
+Bex3,Mast,top32_ridge,250,10,0.0,32
+Canx,Mast,top32_ridge,250,11,0.0,32
+Cav1,Mast,top32_ridge,250,106,0.0,32
+Cd74,Mast,top32_ridge,250,155,0.0,32
+Cd9,Mast,top32_ridge,250,56,0.0,32
+Cftr,Mast,top32_ridge,250,0,0.0,0
+Ckb,Mast,top32_ridge,250,1,0.0,0
+Cxcl2,Mast,top32_ridge,250,0,0.0,0
+Dll4,Mast,top32_ridge,250,3,0.0,0
+Dsg2,Mast,top32_ridge,250,1,0.0,0
+Efna1,Mast,top32_ridge,250,4,0.0,0
+Egr1,Mast,CollecTRI,250,4,0.0,0
+Epha1,Mast,top32_ridge,250,4,0.0,0
+Epha2,Mast,top32_ridge,250,9,0.0,32
+Ephb3,Mast,top32_ridge,250,6,0.0,32
+F11r,Mast,top32_ridge,250,25,0.0,32
+Fgfrl1,Mast,top32_ridge,250,3,0.0,0
+Flot1,Mast,top32_ridge,250,10,0.0,32
+Gnas,Mast,top32_ridge,250,32,0.0,32
+Gpr35,Mast,top32_ridge,250,2,0.0,0
+Gtf2i,Mast,CollecTRI,250,32,0.0,4
+Gucy2c,Mast,top32_ridge,250,0,0.0,0
+H1f0,Mast,top32_ridge,250,18,0.0,32
+Ifnar1,Mast,top32_ridge,250,11,0.0,32
+Il6st,Mast,top32_ridge,250,49,0.0,32
+Itgav,Mast,top32_ridge,250,11,0.0,32
+Itgb2,Mast,top32_ridge,250,20,0.0,32
+Lamb3,Mast,top32_ridge,250,5,0.0,32
+Laptm4b,Mast,top32_ridge,250,6,0.0,32
+Ldlr,Mast,top32_ridge,250,5,0.0,32
+Lin7c,Mast,top32_ridge,250,17,0.0,32
+Plscr1,Mast,CollecTRI,250,9,0.0,0
+Psen1,Mast,top32_ridge,250,3,0.0,0
+Tnfrsf11a,Mast,top32_ridge,250,2,0.0,0
+Tspan12,Mast,top32_ridge,250,8,0.0,32
+Abca2,NK,top32_ridge,51,1,0.0,0
+Adam9,NK,top32_ridge,51,5,0.0,32
+Add1,NK,top32_ridge,51,3,0.0,0
+Agrn,NK,top32_ridge,51,9,0.0,32
+Anxa2,NK,top32_ridge,51,11,0.0,32
+Atp1b3,NK,top32_ridge,51,1,0.0,0
+Bex3,NK,top32_ridge,51,2,0.0,0
+Canx,NK,top32_ridge,51,3,0.0,0
+Cav1,NK,top32_ridge,51,20,0.0,32
+Cd74,NK,top32_ridge,51,40,0.0,32
+Cd9,NK,top32_ridge,51,13,0.0,32
+Cftr,NK,top32_ridge,51,0,0.0,0
+Ckb,NK,top32_ridge,51,0,0.0,0
+Cxcl2,NK,top32_ridge,51,0,0.0,0
+Dll4,NK,top32_ridge,51,0,0.0,0
+Dsg2,NK,top32_ridge,51,0,0.0,0
+Efna1,NK,top32_ridge,51,1,0.0,0
+Egr1,NK,CollecTRI,51,2,0.0,0
+Epha1,NK,top32_ridge,51,0,0.0,0
+Epha2,NK,top32_ridge,51,1,0.0,0
+Ephb3,NK,top32_ridge,51,0,0.0,0
+F11r,NK,top32_ridge,51,3,0.0,0
+Fgfrl1,NK,top32_ridge,51,0,0.0,0
+Flot1,NK,top32_ridge,51,0,0.0,0
+Gnas,NK,top32_ridge,51,3,0.0,0
+Gpr35,NK,top32_ridge,51,0,0.0,0
+Gtf2i,NK,CollecTRI,51,6,0.0,2
+Gucy2c,NK,top32_ridge,51,0,0.0,0
+H1f0,NK,top32_ridge,51,5,0.0,32
+Ifnar1,NK,top32_ridge,51,3,0.0,0
+Il6st,NK,top32_ridge,51,7,0.0,32
+Itgav,NK,top32_ridge,51,1,0.0,0
+Itgb2,NK,top32_ridge,51,3,0.0,0
+Lamb3,NK,top32_ridge,51,0,0.0,0
+Laptm4b,NK,top32_ridge,51,2,0.0,0
+Ldlr,NK,top32_ridge,51,2,0.0,0
+Lin7c,NK,top32_ridge,51,3,0.0,0
+Plscr1,NK,CollecTRI,51,0,0.0,0
+Psen1,NK,top32_ridge,51,2,0.0,0
+Tnfrsf11a,NK,top32_ridge,51,2,0.0,0
+Tspan12,NK,top32_ridge,51,1,0.0,0
+Abca2,Neutrophil,top32_ridge,254,5,0.0,32
+Adam9,Neutrophil,top32_ridge,254,24,0.0,32
+Add1,Neutrophil,top32_ridge,254,20,0.0,32
+Agrn,Neutrophil,top32_ridge,254,35,0.0,32
+Anxa2,Neutrophil,top32_ridge,254,59,0.0,32
+Atp1b3,Neutrophil,top32_ridge,254,10,0.0,32
+Bex3,Neutrophil,top32_ridge,254,15,0.0,32
+Canx,Neutrophil,top32_ridge,254,12,0.0,32
+Cav1,Neutrophil,top32_ridge,254,71,0.0,32
+Cd74,Neutrophil,top32_ridge,254,152,0.0,32
+Cd9,Neutrophil,top32_ridge,254,60,0.0,32
+Cftr,Neutrophil,top32_ridge,254,0,0.0,0
+Ckb,Neutrophil,top32_ridge,254,8,0.0,32
+Cxcl2,Neutrophil,top32_ridge,254,1,0.0,0
+Dll4,Neutrophil,top32_ridge,254,6,0.0,32
+Dsg2,Neutrophil,top32_ridge,254,3,0.0,0
+Efna1,Neutrophil,top32_ridge,254,4,0.0,0
+Egr1,Neutrophil,CollecTRI,254,8,0.0,17
+Epha1,Neutrophil,top32_ridge,254,2,0.0,0
+Epha2,Neutrophil,top32_ridge,254,8,0.0,32
+Ephb3,Neutrophil,top32_ridge,254,4,0.0,0
+F11r,Neutrophil,top32_ridge,254,15,0.0,32
+Fgfrl1,Neutrophil,top32_ridge,254,3,0.0,0
+Flot1,Neutrophil,top32_ridge,254,8,0.0,32
+Gnas,Neutrophil,top32_ridge,254,41,0.0,32
+Gpr35,Neutrophil,top32_ridge,254,4,0.0,0
+Gtf2i,Neutrophil,CollecTRI,254,34,0.0,1
+Gucy2c,Neutrophil,top32_ridge,254,0,0.0,0
+H1f0,Neutrophil,top32_ridge,254,28,0.0,32
+Ifnar1,Neutrophil,top32_ridge,254,16,0.0,32
+Il6st,Neutrophil,top32_ridge,254,33,0.0,32
+Itgav,Neutrophil,top32_ridge,254,20,0.0,32
+Itgb2,Neutrophil,top32_ridge,254,20,0.0,32
+Lamb3,Neutrophil,top32_ridge,254,0,0.0,0
+Laptm4b,Neutrophil,top32_ridge,254,5,0.0,32
+Ldlr,Neutrophil,top32_ridge,254,5,0.0,32
+Lin7c,Neutrophil,top32_ridge,254,25,0.0,32
+Plscr1,Neutrophil,CollecTRI,254,12,0.0,0
+Psen1,Neutrophil,top32_ridge,254,3,0.0,0
+Tnfrsf11a,Neutrophil,top32_ridge,254,5,0.0,32
+Tspan12,Neutrophil,top32_ridge,254,8,0.0,32
+Abca2,Non-immune cell,top32_ridge,16540,338,0.0,32
+Adam9,Non-immune cell,top32_ridge,16540,1205,0.0,32
+Add1,Non-immune cell,top32_ridge,16540,1168,0.0,32
+Agrn,Non-immune cell,top32_ridge,16540,2436,0.0,32
+Anxa2,Non-immune cell,top32_ridge,16540,3242,0.0,32
+Atp1b3,Non-immune cell,top32_ridge,16540,530,0.0,32
+Bex3,Non-immune cell,top32_ridge,16540,880,0.0,32
+Canx,Non-immune cell,top32_ridge,16540,600,0.0,32
+Cav1,Non-immune cell,top32_ridge,16540,4606,0.0,32
+Cd74,Non-immune cell,top32_ridge,16540,8346,0.0,32
+Cd9,Non-immune cell,top32_ridge,16540,3608,0.0,32
+Cftr,Non-immune cell,top32_ridge,16540,48,0.0,32
+Ckb,Non-immune cell,top32_ridge,16540,168,0.0,32
+Cxcl2,Non-immune cell,top32_ridge,16540,14,0.0,32
+Dll4,Non-immune cell,top32_ridge,16540,233,0.0,32
+Dsg2,Non-immune cell,top32_ridge,16540,169,0.0,32
+Efna1,Non-immune cell,top32_ridge,16540,308,0.0,32
+Egr1,Non-immune cell,CollecTRI,16540,402,0.0,20
+Epha1,Non-immune cell,top32_ridge,16540,160,0.0,32
+Epha2,Non-immune cell,top32_ridge,16540,485,0.0,32
+Ephb3,Non-immune cell,top32_ridge,16540,189,0.0,32
+F11r,Non-immune cell,top32_ridge,16540,1485,0.0,32
+Fgfrl1,Non-immune cell,top32_ridge,16540,144,0.0,32
+Flot1,Non-immune cell,top32_ridge,16540,651,0.0,32
+Gnas,Non-immune cell,top32_ridge,16540,2161,0.0,32
+Gpr35,Non-immune cell,top32_ridge,16540,48,0.0,32
+Gtf2i,Non-immune cell,CollecTRI,16540,2333,0.0,2
+Gucy2c,Non-immune cell,top32_ridge,16540,1,0.0,0
+H1f0,Non-immune cell,top32_ridge,16540,1368,0.0,32
+Ifnar1,Non-immune cell,top32_ridge,16540,722,0.0,32
+Il6st,Non-immune cell,top32_ridge,16540,3162,0.0,32
+Itgav,Non-immune cell,top32_ridge,16540,652,0.0,32
+Itgb2,Non-immune cell,top32_ridge,16540,903,0.0,32
+Lamb3,Non-immune cell,top32_ridge,16540,260,0.0,32
+Laptm4b,Non-immune cell,top32_ridge,16540,335,0.0,32
+Ldlr,Non-immune cell,top32_ridge,16540,365,0.0,32
+Lin7c,Non-immune cell,top32_ridge,16540,1057,0.0,32
+Plscr1,Non-immune cell,CollecTRI,16540,572,0.0,0
+Psen1,Non-immune cell,top32_ridge,16540,296,0.0,32
+Tnfrsf11a,Non-immune cell,top32_ridge,16540,236,0.0,32
+Tspan12,Non-immune cell,top32_ridge,16540,432,0.0,32
+Abca2,T,top32_ridge,171,11,0.0,32
+Adam9,T,top32_ridge,171,12,0.0,32
+Add1,T,top32_ridge,171,20,0.0,32
+Agrn,T,top32_ridge,171,21,0.0,32
+Anxa2,T,top32_ridge,171,34,0.0,32
+Atp1b3,T,top32_ridge,171,10,0.0,32
+Bex3,T,top32_ridge,171,11,0.0,32
+Canx,T,top32_ridge,171,12,0.0,32
+Cav1,T,top32_ridge,171,43,0.0,32
+Cd74,T,top32_ridge,171,140,0.0,32
+Cd9,T,top32_ridge,171,38,0.0,32
+Cftr,T,top32_ridge,171,0,0.0,0
+Ckb,T,top32_ridge,171,3,0.0,0
+Cxcl2,T,top32_ridge,171,0,0.0,0
+Dll4,T,top32_ridge,171,3,0.0,0
+Dsg2,T,top32_ridge,171,2,0.0,0
+Efna1,T,top32_ridge,171,1,0.0,0
+Egr1,T,CollecTRI,171,3,0.0,0
+Epha1,T,top32_ridge,171,0,0.0,0
+Epha2,T,top32_ridge,171,5,0.0,32
+Ephb3,T,top32_ridge,171,0,0.0,0
+F11r,T,top32_ridge,171,16,0.0,32
+Fgfrl1,T,top32_ridge,171,4,0.0,0
+Flot1,T,top32_ridge,171,8,0.0,32
+Gnas,T,top32_ridge,171,24,0.0,32
+Gpr35,T,top32_ridge,171,2,0.0,0
+Gtf2i,T,CollecTRI,171,25,0.0,3
+Gucy2c,T,top32_ridge,171,0,0.0,0
+H1f0,T,top32_ridge,171,12,0.0,32
+Ifnar1,T,top32_ridge,171,20,0.0,32
+Il6st,T,top32_ridge,171,45,0.0,32
+Itgav,T,top32_ridge,171,13,0.0,32
+Itgb2,T,top32_ridge,171,36,0.0,32
+Lamb3,T,top32_ridge,171,2,0.0,0
+Laptm4b,T,top32_ridge,171,3,0.0,0
+Ldlr,T,top32_ridge,171,8,0.0,32
+Lin7c,T,top32_ridge,171,11,0.0,32
+Plscr1,T,CollecTRI,171,5,0.0,0
+Psen1,T,top32_ridge,171,9,0.0,32
+Tnfrsf11a,T,top32_ridge,171,9,0.0,32
+Tspan12,T,top32_ridge,171,2,0.0,0
+Abca2,Unannotated,top32_ridge,56623,381,0.0,32
+Adam9,Unannotated,top32_ridge,56623,1686,0.0,32
+Add1,Unannotated,top32_ridge,56623,1786,0.0,32
+Agrn,Unannotated,top32_ridge,56623,3398,0.0,32
+Anxa2,Unannotated,top32_ridge,56623,3665,0.0,32
+Atp1b3,Unannotated,top32_ridge,56623,724,0.0,32
+Bex3,Unannotated,top32_ridge,56623,970,0.0,32
+Canx,Unannotated,top32_ridge,56623,711,0.0,32
+Cav1,Unannotated,top32_ridge,56623,10212,0.0,32
+Cd74,Unannotated,top32_ridge,56623,18918,0.0,32
+Cd9,Unannotated,top32_ridge,56623,5062,0.0,32
+Cftr,Unannotated,top32_ridge,56623,51,0.0,32
+Ckb,Unannotated,top32_ridge,56623,266,0.0,32
+Cxcl2,Unannotated,top32_ridge,56623,12,0.0,32
+Dll4,Unannotated,top32_ridge,56623,434,0.0,32
+Dsg2,Unannotated,top32_ridge,56623,71,0.0,32
+Efna1,Unannotated,top32_ridge,56623,503,0.0,32
+Egr1,Unannotated,CollecTRI,56623,504,0.0,7
+Epha1,Unannotated,top32_ridge,56623,216,0.0,32
+Epha2,Unannotated,top32_ridge,56623,603,0.0,32
+Ephb3,Unannotated,top32_ridge,56623,253,0.0,32
+F11r,Unannotated,top32_ridge,56623,1801,0.0,32
+Fgfrl1,Unannotated,top32_ridge,56623,240,0.0,32
+Flot1,Unannotated,top32_ridge,56623,816,0.0,32
+Gnas,Unannotated,top32_ridge,56623,2977,0.0,32
+Gpr35,Unannotated,top32_ridge,56623,57,0.0,32
+Gtf2i,Unannotated,CollecTRI,56623,2682,0.0,0
+Gucy2c,Unannotated,top32_ridge,56623,3,0.0,0
+H1f0,Unannotated,top32_ridge,56623,1797,0.0,32
+Ifnar1,Unannotated,top32_ridge,56623,996,0.0,32
+Il6st,Unannotated,top32_ridge,56623,4813,0.0,32
+Itgav,Unannotated,top32_ridge,56623,799,0.0,32
+Itgb2,Unannotated,top32_ridge,56623,1394,0.0,32
+Lamb3,Unannotated,top32_ridge,56623,363,0.0,32
+Laptm4b,Unannotated,top32_ridge,56623,353,0.0,32
+Ldlr,Unannotated,top32_ridge,56623,585,0.0,32
+Lin7c,Unannotated,top32_ridge,56623,1336,0.0,32
+Plscr1,Unannotated,CollecTRI,56623,661,0.0,0
+Psen1,Unannotated,top32_ridge,56623,364,0.0,32
+Tnfrsf11a,Unannotated,top32_ridge,56623,266,0.0,32
+Tspan12,Unannotated,top32_ridge,56623,718,0.0,32

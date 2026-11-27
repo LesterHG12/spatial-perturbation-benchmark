@@ -1,0 +1,232 @@
+project:
+  title: "Audit-Diagnose-Fix: Zero-Shot Spatial Perturbation Modeling"
+  target_venue: "ICML 2027"
+  framing: "Audit -> Mechanistic Diagnosis -> Modular Causal Fixes"
+  agent_target: "gpt-6.1-sol"
+datasets:
+  primary_hippocampus_stereoseq:
+    citation: "Shen et al., Spatial Perturb-Seq: Single-Cell Functional Genomics within Intact Tissue Architecture, Nature Communications (2026), doi:10.1038/s41467-026-69677-6; bioRxiv:10.1101/2024.12.19.628843"
+    n_cells: 229775
+    n_loci: 18
+    n_targeting_loci: 17
+    control_guide: "safe_harbour_ntc"
+    sparse_editing_rate: 0.021
+    n_mice: 3
+    n_sections: 4
+    mouse_id_provenance: "GEO sample accession blocks, per explicit user update; no fourth animal inferred"
+    n_experiments: 3
+    key_validation_loci:
+      - "Lrrk2"
+      - "Srf"
+    known_trans_pathways:
+      - "Lrp1"
+      - "Eph-ephrin"
+      - "Sparc"
+    expected_anndata_schema:
+      X: "raw_counts_or_log1p (verify adata.raw / adata.layers['counts'])"
+      obsm_spatial: "spatial (shape: [N, 2], units: micrometers)"
+      obs_required:
+        - "sample_id"
+        - "mouse_id"
+        - "section_id"
+        - "cell_type"
+        - "anatomical_region"
+        - "guide_target"
+        - "guide_umi_count"
+        - "is_perturbed"
+  secondary_spacseq:
+    citation: "Zeng Lab SPAC-seq, PubMed:42190664; GitHub: zenglab-pku/SPAC-seq; Data: https://spac.pku-genomics.org/#/download"
+    role: "Cross-tissue replication of ablation ladder + supervised upper-bound reference via CONCERT"
+repositories:
+  cellina:
+    url: "https://github.com/PMBio/cellina"
+    paper: "arXiv:2606.08493v2 (June 2026)"
+    variants:
+      - "Cellina (degree-normalized pseudobulk MLP)"
+      - "CellinaGCN (GATv2 without self-loops)"
+    likelihood: "Negative Binomial on raw counts from [z; s]"
+  spatial_prop:
+    url: "https://github.com/abuendia/spatial-prop"
+    paper: "Sun et al., bioRxiv:2025.11.30.691355 (Dec 2025)"
+    benchmark_repo: "https://github.com/sunericd/CausalInteractionBench"
+    outputs:
+      - "layers['predicted_perturbed']"
+      - "layers['predicted_tempered']"
+  concert:
+    url: "https://github.com/mims-harvard/CONCERT"
+    paper: "Lin et al., bioRxiv:2025.11.08.686890 (2025/2026)"
+    role: "Supervised spatial reference ceiling & RFF basal field architecture reference"
+phase_1_ground_truth:
+  spatial_graphs:
+    benchmark_graph:
+      type: "kNN"
+      k: 15
+      reference: "BANKSY (Singhal et al., Nat. Genet. 2024, doi:10.1038/s41588-024-01664-3)"
+    biophysical_multiring_graphs:
+      juxtacrine_ring_um:
+        - 0.0
+        - 25.0
+      paracrine_ring_um:
+        - 25.0
+        - 80.0
+      control_matching_annulus_um:
+        - 100.0
+        - 250.0
+  contamination_guards:
+    exclude_infected_receivers: true
+    receiver_filter: "guide_umi_count == 0 and is_perturbed == False"
+    clean_niche_exclusion_um: 30.0
+    clean_niche_control_filter: "zero guide-positive/perturbed cells within 30.0 um of matched trans control centroid; control 15-NN rings remain guide-negative"
+    observational_split_exclusion_um: 80.0
+    observational_split_policy: "T01 train_ctrl/val_ctrl, denoisers and graph remain byte-identical; 30 um applies only to T02 trans matching"
+    systema_pan_guide_residualization:
+      enabled: true
+      reference: "Ahlmann-Eltze et al., Nat. Biotechnol. 44(6):1050-1059 (2025)"
+      formula: "Delta_trans(g) = LFC_ring(g) - mean_{g' in G_all} LFC_ring(g')"
+  reproducibility_ceiling:
+    split_unit: "mouse_id_and_section_id_blocked"
+    metrics:
+      - "spearman_all_genes"
+      - "spearman_top200_de_weighted"
+      - "directional_sign_precision_fdr05"
+    empirical_bayes_shrinkage: "ASH retained as a diagnostic, not the calibrated gate statistic"
+    rho_full_formula: "rho_split / (sqrt(p*(1-p)) + (1-sqrt(p*(1-p)))*rho_split); p=n_A/(n_A+n_B), per locus and partition"
+    rho_full_negative_policy: "Use max(rho_split,0) for physical reliability; retain signed rho_split separately"
+    correlation_ceiling: "sqrt(rho_full), distinct from full-cohort reliability rho_full"
+    aggregate_partitions: "transform each partition using its actual locus-specific counts, then average equally; apply same procedure within bootstrap draws"
+    primary_effect_units: "log2 ratio of precision-weighted pooled linear-normalized receiver and matched-control means; 1e-6 pseudocount"
+    primary_ground_truth_path: "data/processed/ground_truth_trans_lineages.parquet"
+    legacy_meanlog_ground_truth_path: "data/processed/ground_truth_trans.parquet"
+    prediction_unit_contract: "Pool predicted and observed linear-normalized expression with the same receiver pool and controls before log2FC; never normalize a mean-log difference against a log2FC ceiling"
+    receiver_lineages:
+      Neuronal: ["Excitatory_CA1", "Excitatory_CA3", "Dentate_Granule", "Inhibitory", "CA1_Pyr", "CA3_Pyr", "DG_Granule", "Interneuron"]
+      Glial: ["Astrocyte", "Microglia", "Oligodendrocyte", "OPC"]
+    lineage_min_center_receivers: 5
+    lineage_min_receivers_per_control: 1
+    spatial_mouse2_sensitivity:
+      mouse_id: "GSM9659883"
+      tile_core_um: 1200.0
+      separation_um: 300.0
+      assignment: "fixed PCA-frame grid cores separated by 300 um guard bands; checkerboard halves; retain center, receiver and all matched-control supports within its core"
+      anatomical_blocks: "whole spatial cores annotated with anatomical-region composition; whole core is the resampling unit, and Unresolved remains explicit"
+      gating: false
+    go_no_go_gate:
+      min_high_reproducibility_loci: 3
+      min_rho_full: 0.25
+      min_split_half_spearman_exclusive: 0.08
+      eligible_receiver_pools: ["All", "Neuronal", "Glial"]
+      rule: "any animal-disjoint receiver pool has rho_full>=0.25 AND spearman_de_weighted>0.08; both conditions in the same pool"
+      primary_pool_selection: "highest rho_full among qualifying pools; if none qualify, report All; no spatial-within-mouse sensitivity in the gate"
+      calibration_note: "Explicit user revision after inspecting the previous 17-locus results; selected-channel point-estimate gate, not multiplicity-adjusted evidence"
+  cis_qc:
+    scope: "separate from spatial trans matching; primary locus-positive cells with n_targeting_guides==1"
+    primary_cohort: "single_targeting_guide"
+    sensitivity_cohort: "all locus-positive cells (n_targeting_guides>=1), including co-guides"
+    trans_primary_cohort: "positive tested locus with n_targeting_guides==1 (a safe-harbour co-guide is allowed), plus safe-harbour-only reference centers; 30um trans control exclusion and unchanged annulus/ring purification"
+    estimator: "van_elteren_stratified_wilcoxon"
+    blocks: ["mouse_id", "cell_type"]
+    safe_harbour_min_per_stratum: 10
+    fallback_controls: "same mouse/subtype is_clean_control cells only when safe-harbour count <10"
+    min_detection_fraction_union: 0.05
+    fdr_thresholds: [0.05, 0.10]
+    benchmark_p_threshold: 0.05
+    benchmark_abs_log2fc_threshold: 0.5
+    gate: "Lrrk2 benchmark cis-DEG rank <=4 of 17 AND benchmark cis-DEG count >=100 AND BH FDR<0.10 cis-DEG count >=25, on the primary single-targeting-guide cohort"
+    neuronal_sensitivity: "Lrrk2 in CA1_Pyr/CA3_Pyr/DG_Granule/Interneuron (aliases Excitatory_CA1/Excitatory_CA3/Dentate_Granule/Inhibitory); informational and excluded from gate ranks"
+phase_2_observational_benchmark:
+  t05_training_sanity:
+    min_aggregate_validation_reconstruction_pearson: 0.85
+    comparison: ">="
+    zone_probe_drop_is_gating: false
+    zone_probe_drop_diagnostic_threshold: 0.4
+    calibration: "Explicit user update: imperfect vanilla disentanglement is Failure Mode B; retain four existing checkpoints without retraining"
+  primary_evaluation:
+    locus_manifest: "outputs/primary_evaluation_loci.json"
+    scope: "verified high-tier loci only; evaluate each locus on its verified receiver pool, normalize by sqrt(rho_full)"
+    supplementary: "all 17 loci, with non-estimable channels explicitly marked"
+    cross_tissue_replication: "SPAC-seq remains required at T13"
+  splits:
+    strategy: "animal_blocked_clean_niche_subgraph"
+    is_targeting_guide: "any positive count among the 17 targeting-guide channels; Unassigned/Neg/uninfected and safe-harbour-only cells are not targeting"
+    is_clean_control: "not is_targeting_guide and min_dist_to_targeting_cell_um > 80.0; exclude flagged spatial isolates"
+    clean_niche_exclusion_um: 80.0
+    train_mice: ["GSM8449354", "GSM9659884"]
+    validation_mouse: "GSM9659883"
+    primary_test_mouse: "GSM9659883"
+    train_sections: "Clean-control nodes ONLY in GSM8449354 and GSM9659884; all training edges have both endpoints >80 um from any targeting cell"
+    val_sections: "Clean-control nodes in held-out GSM9659883, exclusively for validation"
+    test_sections: "Targeting-guide centers and receiver neighborhoods in held-out GSM9659883"
+    test_center_split_label: "test_pert"
+    leave_one_mouse_out: ["GSM8449354", "GSM9659883", "GSM9659884"]
+    denoiser_fit_scope: "train_ctrl nodes only, separately refit for each leave-one-mouse-out rotation"
+  baselines:
+    - "global_mean_neighbor_shift"
+    - "receiver_celltype_mean_shift"
+    - "pan_perturbation_centroid_shift (Systema baseline)"
+    - "linear_ncem_composition_ridge (Fischer et al., Nat. Commun. 2022)"
+    - "nonspatial_scgen_or_linear_cis_shift"
+    - "vanilla_cellina_mlp"
+    - "vanilla_cellina_gat"
+    - "vanilla_spatial_prop_raw"
+    - "vanilla_spatial_prop_tempered"
+  in_silico_interventions:
+    naive_hard_zeroing: "x_{u,g}^{cf} = 0"
+    smooth_quantile_clamping: "x_{u,g}^{cf} = quantile_{0.01}(x_{*,g}) * scale_factor"
+    type_swap_counterfactual: "replace x_u with nearest perturbed-cluster state"
+phase_3_mechanistic_diagnosis:
+  execution_scope:
+    heldout_mouse: "GSM9659883"
+    native_models: ["cellina_mlp", "cellina_gat", "spatialprop"]
+    same_pod_as_phase2: true
+    prerequisite: "Phase 2 scientific contracts exit 0 on pod; final local lifecycle contracts after both phases and pod teardown"
+    n_val_control_jacobian_edges: 2000
+    jacobian: "exact full-output chain rule through 16D spatial latent / 128D pooled GIN bottleneck; linear-normalized input and output RNA; FP32, no stochastic estimator"
+    t08_coordinates: "raw within-section (x,y) RFF diagnostic only, never model inputs; macro/meso/micro successive orthogonal projections plus anatomical-region regression"
+  diag_A_single_gene_dilution:
+    experiment: "Oracle-Cis Swap vs. Naive Hard Zeroing"
+    sub_ablation:
+      - "Oracle-Cis-Full (inject full measured perturbed center transcriptome)"
+      - "Oracle-Cis-SecretomeSurfaceome (inject only measured LIANA secreted/surface shifts)"
+      - "Oracle-Cis-IntracellularOnly (inject only measured non-secreted shifts)"
+    hypothesis: "Delta_score(Oracle-Cis-Full - Naive-KO) > 50% of total gap to reproducibility ceiling"
+  diag_B_macro_anatomical_collapse:
+    experiment: "Spatial Frequency Decomposition via Random Fourier Features (RFF)"
+    frequency_bands_inv_um:
+      macro_anatomical:
+        - 0.0
+        - 0.004
+      meso_laminar:
+        - 0.004
+        - 0.02
+      micro_paracrine:
+        - 0.02
+        - 0.1
+    hypothesis: "Vanilla observational models allocate >70% of counterfactual shift energy to macro_anatomical band"
+  diag_C_unconstrained_feature_leakage:
+    experiment: "Cross-Cell Input-Output Jacobian Attribution J_{v,u} = d y_v / d x_u"
+    annotation_source: "LIANA MouseConsensus (Dimitrov et al., Nat. Commun. 2022)"
+    hypothesis: "Vanilla models route >80% of Frobenius norm ||J_{v,u}||_F through non-secreted intracellular genes"
+phase_4_modular_fixes:
+  fix_1_cis_propagator:
+    type: "Test-time plug-and-play operator T_cis (no spatial retraining required)"
+    baseline_method: "Regulon-constrained Graphical Lasso on Pearson residuals (Lause et al., Genome Biol. 2021)"
+    stronger_method: "Latent-space intervention in Cellina intrinsic encoder z conditioned on x_{u,g}=0 with fixed s_u"
+    observational_sanity_gate:
+      locus: "Srf"
+      metric: "Finite positive L2 norm of the fitted log1p shifts on modeled downstream ligand/receptor features"
+      rationale: "Srf is a frozen primary locus with outgoing edges in the pinned CollecTRI prior. Lrrk2 has none."
+      uncovered_loci: "Report as non-estimable under the pinned prior and exclude from T_cis-Obs performance averages."
+      interpretation: "A sender-side implementation check. Score receiver performance separately against hard zeroing."
+  fix_2_macro_field_deconfounding:
+    type: "Retrained architectural inductive bias"
+    critical_fix: "Use section-invariant anatomical coordinates (laminar depth / CCF or 300um macro-composition), NOT raw unaligned slide (x,y)"
+    alternative: "Twin-matched contrastive training within 150um clean-niche annulus"
+  fix_3_biophysical_lr_bottleneck:
+    type: "Retrained architectural inductive bias"
+    formulation: "m_{u->v, l} = Softplus(w_l) * x_{u, L_l} * sigmoid(x_{v, R_l}) * exp(-d_{uv} / ell_l) + L1_penalized_residual"
+  ablation_ladder:
+    - "0_Vanilla_Observational"
+    - "1_Plus_T_cis"
+    - "2_Plus_Macro_Deconfounding"
+    - "3_Plus_Biophysical_LR_Bottleneck"
+    - "4_Oracle_Cis_Upper_Bound"

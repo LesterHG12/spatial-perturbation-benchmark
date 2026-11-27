@@ -1,0 +1,6 @@
+{
+  "url": "https://idk-etl-prod-download-bucket.s3.amazonaws.com/aibs_mouse_ctx-hpf_10x/trimmed_means.csv",
+  "path": "data\\raw\\reference\\allen_10x_trimmed_means.csv",
+  "bytes": 61909035,
+  "sha256": "634c6ad907e4aa5a0bef7e1b19d975d74cd7636767056830efb2e3117a19c314"
+}

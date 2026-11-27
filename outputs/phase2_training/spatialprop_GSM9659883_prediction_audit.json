@@ -1,0 +1,27 @@
+{
+  "task": "T06_prediction",
+  "model": "spatialprop",
+  "heldout_mouse": "GSM9659883",
+  "n_case_centers": 1408,
+  "n_receiver_instances": 19611,
+  "n_output_genes": 28990,
+  "state_audit": {
+    "sender_controls_per_center": 10,
+    "edited_expression_used_as_sender_input": false,
+    "type_swap_no_lower_target_donor": 843,
+    "changed_sender_fraction": {
+      "hard_zero": 0.5329275041505257,
+      "quantile_01": 0.5329275041505257,
+      "type_swap": 0.5069175428887659
+    },
+    "q01_zero_target_genes": 17,
+    "n_target_genes": 17
+  },
+  "prediction_units": "mean change in linear-normalized receiver expression; downstream pooling anchored to the exact T02 matched control receiver means",
+  "posterior_policy": "deterministic posterior means, identical factual/counterfactual receiver state and library",
+  "spatialprop_tempering": "native distribution_renormalize, train-only subtype mean as unperturbed calibration baseline",
+  "Lrrk2_centers_predicted": 17,
+  "all_17_targeting_loci_predicted": true,
+  "elapsed_seconds": 52.83335781097412,
+  "output": "outputs/phase2_receiver_deltas/spatialprop_GSM9659883.h5"
+}

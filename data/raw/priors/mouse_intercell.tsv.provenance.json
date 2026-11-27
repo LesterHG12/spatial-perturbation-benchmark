@@ -1,0 +1,6 @@
+{
+  "url": "https://omnipathdb.org/intercell?organism=10090&format=tsv&license=academic",
+  "path": "data\\raw\\priors\\mouse_intercell.tsv",
+  "bytes": 258,
+  "sha256": "fc8e36cf7bef4af1e4e40c812e550c2516a19c67bdcb3ee2c5837b4c4edd6532"
+}

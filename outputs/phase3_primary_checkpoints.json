@@ -1,0 +1,39 @@
+{
+  "created_at_utc": "2026-11-15T07:43:49.589327+00:00",
+  "jobs": [
+    {
+      "model": "cellina_mlp",
+      "heldout": "GSM9659883",
+      "checkpoint": "outputs/phase2_checkpoints/cellina_mlp_GSM9659883.pt",
+      "audit": "outputs/phase2_training/cellina_mlp_GSM9659883_audit.json",
+      "checkpoint_sha256": "13699139c4755874893e2033e00af5bd232d6e0b25b4f32718a7b95bbab5a2fd",
+      "audit_sha256": "ac8193d1f44beb3e384561d4c8a750a7e2ebe4e7161954a29758ec8fb6836fea",
+      "model_methods_sha256": "90ecf4effeade38ba7a7ca5fb4366d1ff5e11ceebf35044536f5eecac51e9245",
+      "model_hash_scheme": "selected_method_source_lf_v1"
+    },
+    {
+      "model": "cellina_gat",
+      "heldout": "GSM9659883",
+      "checkpoint": "outputs/phase2_checkpoints/cellina_gat_GSM9659883.pt",
+      "audit": "outputs/phase2_training/cellina_gat_GSM9659883_audit.json",
+      "checkpoint_sha256": "73dcf7df09ff5577d959609df6a3fc25a5f8d31ba2676565085e1eb6d00ebc6e",
+      "audit_sha256": "709a5af820ef705dc812dd9faca79cb9bfff452904d73cff1d47b2f6fab1a481",
+      "model_methods_sha256": "90ecf4effeade38ba7a7ca5fb4366d1ff5e11ceebf35044536f5eecac51e9245",
+      "model_hash_scheme": "selected_method_source_lf_v1"
+    },
+    {
+      "model": "spatialprop",
+      "heldout": "GSM9659883",
+      "checkpoint": "outputs/phase2_checkpoints/spatialprop_GSM9659883.pt",
+      "audit": "outputs/phase2_training/spatialprop_GSM9659883_audit.json",
+      "checkpoint_sha256": "3fb4f29c5ca1a0c6d4a7e502e6223ac1c2c25069746adb12d6cf78b8abba84bb",
+      "audit_sha256": "72a72b09f306428626a7b0beba78ca399d4262b7bbaac633bf727aa2b72a2f2a",
+      "model_methods_sha256": "d923fa1573b347cc0da5617a876e0315efa2d6533e3dfda0da64dc3ae5f3f76e",
+      "model_hash_scheme": "selected_method_source_lf_v1"
+    }
+  ],
+  "input_sha256": "08da1ff83eb3845ae7c88484a8a38b766e8590f0a932470731c963930de72ff9",
+  "primary_manifest_sha256": "eeee3ed75198531296284ee885b5a54f2ba1624392c8ce8f0fd1f4aedcef411f",
+  "split_audit_sha256": "a3928d294196e38d1b96bb773652da19edfae148d864d9430a1fd2324f70062e",
+  "policy": "Retain hash-verified checkpoints with identical data/feature order and unchanged model methods, passing reconstruction >=0.85. Zone probes are logged diagnostics under the explicit user calibration; fitted weights are unchanged."
+}

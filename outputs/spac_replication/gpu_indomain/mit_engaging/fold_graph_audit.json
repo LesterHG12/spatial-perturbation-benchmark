@@ -1,0 +1,48 @@
+{
+  "folds": [
+    {
+      "heldout_mouse": "M001",
+      "train_mice": [
+        "M002",
+        "M003"
+      ],
+      "train_nodes": 142077,
+      "val_nodes": 9142,
+      "train_edges": 1930728,
+      "train_targeting_nodes": 0,
+      "train_edges_touching_targeting_cells": 0,
+      "evaluation_centers": 188,
+      "high_locus_centers": 130
+    },
+    {
+      "heldout_mouse": "M002",
+      "train_mice": [
+        "M001",
+        "M003"
+      ],
+      "train_nodes": 85794,
+      "val_nodes": 65425,
+      "train_edges": 1160567,
+      "train_targeting_nodes": 0,
+      "train_edges_touching_targeting_cells": 0,
+      "evaluation_centers": 188,
+      "high_locus_centers": 128
+    },
+    {
+      "heldout_mouse": "M003",
+      "train_mice": [
+        "M001",
+        "M002"
+      ],
+      "train_nodes": 74567,
+      "val_nodes": 76652,
+      "train_edges": 995199,
+      "train_targeting_nodes": 0,
+      "train_edges_touching_targeting_cells": 0,
+      "evaluation_centers": 226,
+      "high_locus_centers": 162
+    }
+  ],
+  "center_count": 602,
+  "clean_distance_provenance": "../cohort_counts.csv"
+}

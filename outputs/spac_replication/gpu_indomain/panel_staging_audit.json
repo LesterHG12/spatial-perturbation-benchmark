@@ -1,0 +1,11 @@
+{
+  "n_bins": 279514,
+  "n_genes": 2787,
+  "n_rna_nonzero": 29278858,
+  "n_clean_ctrl_candidates": 151219,
+  "n_matched_centers": 602,
+  "h5ad_sha256": "7238c5b87f4925f1b212dba952cb242c33ab90a4a107a069a72560e0bd4563d4",
+  "bytes": 85570364,
+  "wall_seconds": 49.884235300007276,
+  "retained_rows": "all clean-control candidates, exact matched centers and controls, and their required guide-negative receiver context"
+}

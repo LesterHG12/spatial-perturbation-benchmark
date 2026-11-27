@@ -1,0 +1,4 @@
+mouse,exact_matched_centers,high_locus_centers,ntc_centers,clean_nodes_excluding_target_neighborhoods,clean_edges,min_clean_target_distance_um
+M001,188,130,24,9142,112519,80.39900496896712
+M002,188,128,24,65425,882680,80.39900496896712
+M003,226,162,24,76652,1048048,80.39900496896712

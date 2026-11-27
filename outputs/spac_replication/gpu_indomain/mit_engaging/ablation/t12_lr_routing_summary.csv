@@ -1,0 +1,7 @@
+model,variant,n_clean_val_edges,lr_mass_fraction,total_frobenius_mass_squared,passes_90_percent_routing_gate
+cellina_mlp,t12a,12,1.0,209215.99470070004,True
+cellina_mlp,t12b,12,1.0,423.1484951674938,True
+cellina_gat,t12a,12,1.0,367480.3876545576,True
+cellina_gat,t12b,12,1.0,137.21899911947548,True
+refspatialvae,t12a,12,1.0,30.455983022783812,True
+refspatialvae,t12b,12,1.0,1.285404315222877,True

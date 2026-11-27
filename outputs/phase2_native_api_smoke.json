@@ -1,0 +1,21 @@
+{
+  "cellina_mlp": {
+    "status": "passed",
+    "n_input_features": 10,
+    "n_output_genes": 20,
+    "null_intervention_exactly_zero": true
+  },
+  "cellina_gat": {
+    "status": "passed",
+    "n_input_features": 10,
+    "n_output_genes": 20,
+    "null_intervention_exactly_zero": true
+  },
+  "spatialprop": {
+    "status": "passed",
+    "n_input_features": 10,
+    "n_output_genes": 20,
+    "null_intervention_exactly_zero": true,
+    "fused_sparse_output_gradient_parity": true
+  }
+}

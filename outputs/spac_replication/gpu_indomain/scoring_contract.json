@@ -1,0 +1,69 @@
+{
+  "n_centers": 602,
+  "n_genes": 2787,
+  "n_high_loci": 34,
+  "pan_guide_centering_family": [
+    "Abca2",
+    "Adam9",
+    "Add1",
+    "Agrn",
+    "Anxa2",
+    "Atp1b3",
+    "Bex3",
+    "Canx",
+    "Cav1",
+    "Cd74",
+    "Cd9",
+    "Cftr",
+    "Ckb",
+    "Cxcl2",
+    "Dll4",
+    "Dsg2",
+    "Efna1",
+    "Egr1",
+    "Epha1",
+    "Epha2",
+    "Ephb3",
+    "F11r",
+    "Fgfrl1",
+    "Flot1",
+    "Gnas",
+    "Gpr35",
+    "Gtf2i",
+    "Gucy2c",
+    "H1f0",
+    "Ifnar1",
+    "Il6st",
+    "Itgav",
+    "Itgb2",
+    "Lamb3",
+    "Laptm4b",
+    "Ldlr",
+    "Lin7c",
+    "Plscr1",
+    "Psen1",
+    "Tnfrsf11a",
+    "Tspan12"
+  ],
+  "primary_ring": "15-NN",
+  "de_weighted_primary": "Top 200 by residual absolute Wald statistic, using all three mice. Continuity metric with evaluation-mouse discovery exposure.",
+  "all_gene_systema_rho": "Unweighted across genes detected in the two discovery mice.",
+  "out_of_mouse_de_rho": "Unweighted top 200 by residual absolute Wald statistic, discovered in the two other mice.",
+  "discovery_by_evaluation_mouse": {
+    "M001": [
+      "M002",
+      "M003"
+    ],
+    "M002": [
+      "M001",
+      "M003"
+    ],
+    "M003": [
+      "M001",
+      "M002"
+    ]
+  },
+  "normalization": "DE-weighted primary rho divided by archived 15-NN sqrt(full reliability).",
+  "evaluation_unit": "Metrics within each held-out mouse and scored locus.",
+  "input": "NPZ centers, genes and one 2787-column prediction row per center. Use mean absolute ring RNA or paired mean ring deltas, in linear all-RNA CP10k."
+}

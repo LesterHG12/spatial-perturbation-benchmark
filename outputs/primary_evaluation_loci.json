@@ -1,0 +1,127 @@
+{
+  "gate_version": "30um_unequal_full_reliability_v2",
+  "high_loci": [
+    "Cfap410",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Ndufaf2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Tbk1",
+    "Trem2"
+  ],
+  "all_loci": [
+    "C9orf72",
+    "Cfap410",
+    "Clu",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Olig2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Stk39",
+    "Tbk1",
+    "Trem2"
+  ],
+  "primary_evaluation": [
+    {
+      "locus": "Cfap410",
+      "receiver_pool": "Glial",
+      "rho_split": 0.31120082951413275,
+      "rho_full": 0.4235259311392011,
+      "r_ceil_full": 0.6507886993020093
+    },
+    {
+      "locus": "Dpp6",
+      "receiver_pool": "All",
+      "rho_split": 0.1772659162041154,
+      "rho_full": 0.4075657249253329,
+      "r_ceil_full": 0.6384087443991764
+    },
+    {
+      "locus": "Fasn",
+      "receiver_pool": "All",
+      "rho_split": 0.12375161950549744,
+      "rho_full": 0.28945739170058093,
+      "r_ceil_full": 0.5380124456744295
+    },
+    {
+      "locus": "Flcn",
+      "receiver_pool": "All",
+      "rho_split": 0.22359447856849882,
+      "rho_full": 0.4953125385451169,
+      "r_ceil_full": 0.703784440397141
+    },
+    {
+      "locus": "Gfap",
+      "receiver_pool": "Neuronal",
+      "rho_split": 0.13688918937594205,
+      "rho_full": 0.25923693378152685,
+      "r_ceil_full": 0.5091531535614081
+    },
+    {
+      "locus": "Ndufaf2",
+      "receiver_pool": "All",
+      "rho_split": 0.250648131989947,
+      "rho_full": 0.48611889701485206,
+      "r_ceil_full": 0.6972222723169793
+    },
+    {
+      "locus": "Rbfox3",
+      "receiver_pool": "All",
+      "rho_split": 0.13845270289302422,
+      "rho_full": 0.31928500904252227,
+      "r_ceil_full": 0.5650531028518667
+    },
+    {
+      "locus": "Rraga",
+      "receiver_pool": "All",
+      "rho_split": 0.16620063771073182,
+      "rho_full": 0.3693038171954844,
+      "r_ceil_full": 0.6077037248491113
+    },
+    {
+      "locus": "Sh3gl2",
+      "receiver_pool": "Neuronal",
+      "rho_split": 0.11502735655463714,
+      "rho_full": 0.27657671391269867,
+      "r_ceil_full": 0.525905613121498
+    },
+    {
+      "locus": "Srf",
+      "receiver_pool": "Neuronal",
+      "rho_split": 0.17031097193619668,
+      "rho_full": 0.3862056541017755,
+      "r_ceil_full": 0.6214544666359519
+    },
+    {
+      "locus": "Tbk1",
+      "receiver_pool": "Neuronal",
+      "rho_split": 0.2840812627028304,
+      "rho_full": 0.447401056645193,
+      "r_ceil_full": 0.6688804501891149
+    },
+    {
+      "locus": "Trem2",
+      "receiver_pool": "Neuronal",
+      "rho_split": 0.14894898653659952,
+      "rho_full": 0.314802466652274,
+      "r_ceil_full": 0.5610726037263574
+    }
+  ],
+  "normalization_denominator": "r_ceil_full=sqrt(rho_full); use the verified receiver pool for each locus",
+  "supplementary_policy": "report all 17 loci with tiers and non-estimability; SPAC-seq replication remains required at T13",
+  "selection_limit": "user-calibrated union across three receiver pools; not a multiplicity-adjusted discovery claim",
+  "ground_truth_path": "data/processed/ground_truth_trans_lineages.parquet",
+  "prediction_units": "Pool predicted and observed linear-normalized expression with the same receiver pool and controls before log2FC; never normalize a mean-log difference against a log2FC ceiling"
+}

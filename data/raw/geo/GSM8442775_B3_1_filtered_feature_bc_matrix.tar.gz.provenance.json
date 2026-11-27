@@ -1,0 +1,6 @@
+{
+  "url": "https://www.ncbi.nlm.nih.gov/geo/download/?acc=GSM8442775&format=file&file=GSM8442775%5FB3%5F1%5Ffiltered%5Ffeature%5Fbc%5Fmatrix.tar.gz",
+  "path": "data\\raw\\geo\\GSM8442775_B3_1_filtered_feature_bc_matrix.tar.gz",
+  "bytes": 34645500,
+  "sha256": "ce06522c7b4a6c01b75e5f6654944134fae50ac36a45e3500a11cb354d3cf070"
+}

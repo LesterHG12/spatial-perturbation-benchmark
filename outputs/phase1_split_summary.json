@@ -1,0 +1,62 @@
+{
+  "status": "splits_assigned",
+  "strategy": "animal_blocked_clean_niche_subgraph",
+  "sections": [
+    {
+      "section_id": "GSM8449354_section1",
+      "mouse_id": "GSM8449354",
+      "n_cells": 21462,
+      "n_targeting_guide_cells": 114,
+      "n_clean_control": 19175,
+      "split_counts": {
+        "train_ctrl": 19175,
+        "excluded": 2287,
+        "test_pert": 0,
+        "test_receiver": 0,
+        "val_ctrl": 0
+      }
+    },
+    {
+      "section_id": "GSM8449354_section2",
+      "mouse_id": "GSM8449354",
+      "n_cells": 18400,
+      "n_targeting_guide_cells": 55,
+      "n_clean_control": 17345,
+      "split_counts": {
+        "train_ctrl": 17345,
+        "excluded": 1055,
+        "test_pert": 0,
+        "test_receiver": 0,
+        "val_ctrl": 0
+      }
+    },
+    {
+      "section_id": "GSM9659883_section1",
+      "mouse_id": "GSM9659883",
+      "n_cells": 123921,
+      "n_targeting_guide_cells": 4161,
+      "n_clean_control": 77816,
+      "split_counts": {
+        "val_ctrl": 77816,
+        "test_receiver": 41944,
+        "test_pert": 4161,
+        "excluded": 0,
+        "train_ctrl": 0
+      }
+    },
+    {
+      "section_id": "GSM9659884_section1",
+      "mouse_id": "GSM9659884",
+      "n_cells": 65992,
+      "n_targeting_guide_cells": 313,
+      "n_clean_control": 59780,
+      "split_counts": {
+        "train_ctrl": 59780,
+        "excluded": 6212,
+        "test_pert": 0,
+        "test_receiver": 0,
+        "val_ctrl": 0
+      }
+    }
+  ]
+}

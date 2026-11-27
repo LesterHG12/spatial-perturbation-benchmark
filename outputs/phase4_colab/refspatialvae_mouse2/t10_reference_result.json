@@ -1,0 +1,50 @@
+{
+  "status": "completed",
+  "training_gate": {
+    "val_reconstruction_passed": true
+  },
+  "val_recon_pearson": 0.984067186849407,
+  "checkpoint_epoch": 4,
+  "heldout_mouse": "GSM9659883",
+  "scored_directed_loci": [
+    "Olig2",
+    "Srf"
+  ],
+  "scored_hard_zero_loci": [
+    "C9orf72",
+    "Cfap410",
+    "Clu",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Olig2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Stk39",
+    "Tbk1",
+    "Trem2"
+  ],
+  "non_estimable_directed_loci": [
+    "C9orf72",
+    "Cfap410",
+    "Clu",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Stk39",
+    "Tbk1",
+    "Trem2"
+  ],
+  "systema": "center all 17 loci with hard-zero predictions for uncovered loci"
+}

@@ -1,0 +1,43 @@
+{
+  "task": "T05",
+  "model": "spatialprop",
+  "heldout_mouse": "GSM9659883",
+  "status": "passed",
+  "quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "validation": {
+    "val_loss": 0.12181835212108348,
+    "val_recon_pearson": 0.9609898360687678,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4470914933055722,
+    "n_validation_cells": 77816
+  },
+  "probe": null,
+  "best_epoch": 9,
+  "epochs_run": 22,
+  "train_cells": 96300,
+  "validation_cells": 77816,
+  "train_targeting_cells": 0,
+  "train_graph_nodes_all_clean": true,
+  "input_features": 3045,
+  "output_genes": 28990,
+  "native_initialization_seed": 444,
+  "latent_dimensions": null,
+  "native_modules": "pinned external repository modules; encoder input dimensions and full-gene readout dimensions explicitly adapted",
+  "disentanglement": "native-style normalized adversarial CE on z and supervised CE on s for composite cell_type|anatomical_region; lambda=1; no coordinate/macro/orthogonality fix",
+  "loss": "native GIN neighborhood reconstruction MSE on log1p normalized expression, focal node masked",
+  "checkpoint": "outputs/phase2_checkpoints/spatialprop_GSM9659883.pt",
+  "elapsed_seconds": 251.67718815803528,
+  "spatialprop_execution": "native GIN fused torch CSR aggregation in FP32; same graph, parameters, loss and batch size",
+  "legacy_status": "passed",
+  "legacy_quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "zone_probe_is_gating": false,
+  "training_sanity_rule": "aggregate full-gene validation reconstruction Pearson >= 0.85; zone probe is non-gating",
+  "diagnostic_flags": {
+    "zone_probe_drop_ge_40pct": null
+  },
+  "calibration_source": "Explicit user instruction: reconstruction >=0.85 is the sole T05 sanity gate; retain fitted checkpoints"
+}

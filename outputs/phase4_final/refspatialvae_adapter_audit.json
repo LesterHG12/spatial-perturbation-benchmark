@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "model": "refspatialvae",
+  "backbone": "t11",
+  "train_examples": 10000,
+  "train_mice": [
+    "GSM8449354",
+    "GSM9659884"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "normalized_mse": 1.0906456275076806
+    },
+    {
+      "epoch": 2,
+      "normalized_mse": 0.9106668275368365
+    },
+    {
+      "epoch": 3,
+      "normalized_mse": 0.9109228721147851
+    }
+  ],
+  "paired_channels": 128,
+  "fit_seconds": 0.5309494999819435,
+  "wall_seconds": 15.79538739999407,
+  "initial_contact_pairs": 38,
+  "learned_length_um_range": [
+    12.435469627380371,
+    50.89531707763672
+  ],
+  "target": "train_ctrl frozen spatial posterior mean; z and decoder remain frozen",
+  "residual": "L1-penalized receptor-gated LR channels",
+  "checkpoint_sha256": "99e80f2481f3264e6f5237f7254c55b32c38d5babaa478955b7ec602fb086955"
+}

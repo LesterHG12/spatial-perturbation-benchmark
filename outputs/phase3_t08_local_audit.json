@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-11-21T19:22:32.781415+00:00",
+  "task": "T08",
+  "status": "empirical_comparison_completed_locally",
+  "heldout_mouse": "GSM9659883",
+  "empirical_projection_device": "cpu",
+  "model_projection_source": "saved CUDA predictions from Phase 2",
+  "n_loci": 17,
+  "n_primary_loci": 12,
+  "n_output_genes": 28990,
+  "n_receiver_instances": 15324,
+  "validation": "All 17 loci and approved receiver pools covered. Fractions sum to one. Streaming result agreed with a direct dense projection for Cfap410.",
+  "scope_note": "Descriptive energy ratios across receiver instances. T07 and T09 remain pending and the Phase 3 contract has yet to pass.",
+  "combined_table": "outputs/phase3_spectral_collapse_local.csv",
+  "summary_table": "outputs/phase3_t08_local_summary.csv"
+}

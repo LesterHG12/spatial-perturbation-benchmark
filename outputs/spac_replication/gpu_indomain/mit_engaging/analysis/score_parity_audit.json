@@ -1,0 +1,16 @@
+{
+  "remote_local_rows": 408,
+  "max_abs_difference": 4.440892098500626e-16,
+  "models": [
+    "cellina_mlp",
+    "cellina_gat",
+    "refspatialvae",
+    "concert"
+  ],
+  "observational_fold": "M003",
+  "concert_folds": [
+    "M001",
+    "M002",
+    "M003"
+  ]
+}

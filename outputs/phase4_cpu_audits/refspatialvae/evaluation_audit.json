@@ -1,0 +1,72 @@
+{
+  "model": "refspatialvae",
+  "selected_trial": "lambda_1",
+  "selected_validation": {
+    "epoch": 1,
+    "train_loss": 1232.1395817006587,
+    "train_orthogonality": 0.1058866907036665,
+    "train_twin_mse": 0.9888141130138409,
+    "val_loss": 3285.940617983812,
+    "val_recon_pearson": 0.9813657531595524,
+    "val_orthogonality": 0.0006391813512891531
+  },
+  "checkpoint_sha256": "99e80f2481f3264e6f5237f7254c55b32c38d5babaa478955b7ec602fb086955",
+  "checkpoint_selection": "lowest full validation NLL among eligible trials",
+  "n_centers": 1408,
+  "n_receiver_instances": 19611,
+  "tcis": {
+    "edited_expression_used_as_sender_input": false,
+    "scope": "restricted-panel pilot, excluded loci are non-estimable",
+    "shift_application": "fitted change from the training mean added to matched sender log1p profiles, then clipped at zero",
+    "source_lower_tail": 0,
+    "sanity_gate_locus": "Srf",
+    "sanity_gate_passed": true,
+    "srf_downstream_lr_shift_l2": 0.00020298129659890332,
+    "n_srf_fitted_lr_targets": 19,
+    "fitted_loci": [
+      "Cfap410",
+      "Dpp6",
+      "Fasn",
+      "Flcn",
+      "Gfap",
+      "Lrrk2",
+      "Ndufaf2",
+      "Olig2",
+      "Rbfox3",
+      "Rraga",
+      "Sh3gl2",
+      "Srf",
+      "Tbk1",
+      "Trem2"
+    ],
+    "non_estimable_loci": [
+      "C9orf72",
+      "Cfap410",
+      "Clu",
+      "Dpp6",
+      "Fasn",
+      "Flcn",
+      "Gfap",
+      "Lrrk2",
+      "Ndufaf2",
+      "Rbfox3",
+      "Rraga",
+      "Sh3gl2",
+      "Stk39",
+      "Tbk1",
+      "Trem2"
+    ],
+    "pilot_panel_sha256": "f9ff463bf56d6562c717ab1079d1819ae96b9a756268dd6ba7b02daf5672db13",
+    "hard_zero_only_loci": [
+      "C9orf72",
+      "Clu",
+      "Stk39"
+    ],
+    "expanded_operator": "subtype-specific ridge on train_ctrl Pearson residuals",
+    "broad_changed_sender_fraction": 0.4349750876426697
+  },
+  "raw_coordinates_used_by_model": false,
+  "spectral": "center-level ring-mean permutation null",
+  "forward_seconds": 42.423335500003304,
+  "elapsed_seconds": 60.83801659999881
+}

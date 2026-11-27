@@ -1,0 +1,86 @@
+{
+  "assessment": "inconclusive_all_loci; threshold met in informative subset",
+  "n_informative_pairs": 27,
+  "n_expected_pairs": 36,
+  "saturated_loci": [
+    "Cfap410",
+    "Srf",
+    "Tbk1"
+  ],
+  "threshold_met_on_informative_pairs": true,
+  "informative_pair_means": {
+    "centered_macro_energy_fraction_vanilla": 0.35409069647198554,
+    "centered_macro_energy_fraction_t11": 0.3478574446185646,
+    "rho_macro_null_vanilla": 0.3394186381385965,
+    "rho_macro_null_t11": 0.3406189245483532,
+    "rho_macro_excess_vanilla": 0.014672058333389056,
+    "rho_macro_excess_t11": 0.007238520070211412
+  },
+  "relative_excess_reduction": 0.5066459043623903,
+  "informative_pair_exact_null_cross_check": {
+    "expected_null": "rank / (n_centers - 1)",
+    "vanilla_excess": 0.012836052589337446,
+    "t11_excess": 0.006602800735916459,
+    "relative_excess_reduction": 0.4856050417399176,
+    "threshold_met": false
+  },
+  "rule": "Require positive baseline mean excess and post-fix mean excess below 0.5 times baseline on all primary model/locus pairs.",
+  "estimand": "equal-weight mean of ring-mean responses at center coordinates; 200 coordinate-label permutations preserve each ring and its response; macro intercept removed",
+  "saturation": "When macro rank = n_centers - 1, every nonzero response yields observed = null = 1 regardless of arrangement; excluded from informative gate analysis.",
+  "full_cohort_rank_capped_sensitivity": {
+    "strategy": "Four highest-singular-value macro directions for saturated loci; original 16-direction cap elsewhere.",
+    "n_pairs": 36,
+    "means": {
+      "centered_macro_energy_fraction_vanilla": 0.34687416880596245,
+      "centered_macro_energy_fraction_t11": 0.343432552597567,
+      "rho_macro_null_vanilla": 0.3404368421392827,
+      "rho_macro_null_t11": 0.34058417879854996,
+      "rho_macro_excess_vanilla": 0.006437326666679782,
+      "rho_macro_excess_t11": 0.002848373799017074
+    },
+    "relative_excess_reduction": 0.557522253179953,
+    "threshold_met": true,
+    "exact_null_cross_check": {
+      "expected_null": "rank / (n_centers - 1)",
+      "vanilla_excess": 0.0064634889242794645,
+      "t11_excess": 0.003021872715883942,
+      "relative_excess_reduction": 0.5324703497931942,
+      "threshold_met": true
+    }
+  },
+  "historical_receiver_level_gate": {
+    "task": "T11",
+    "gate_passed": false,
+    "vanilla_rho_macro": 0.27500585098043984,
+    "post_fix_rho_macro": 0.21339523321190035,
+    "threshold": "post_fix_rho_macro < 0.5 * vanilla_rho_macro",
+    "gate_scope": "all primary model/locus pairs, paired T10 sender intervention with hard zero for unsupported loci",
+    "rho_macro_definition": "mean uncentered macro RFF energy fraction from T08 on identical receiver instances",
+    "n_comparable_pairs": 36,
+    "n_expected_pairs": 36,
+    "mean_primary_eta_gain_percentage_points": -1.829851994026322,
+    "mean_directed_primary_eta_gain_percentage_points": 9.024058447222899,
+    "directed_primary_loci": [
+      "Srf"
+    ],
+    "directed_supplementary_loci": [
+      "Olig2"
+    ],
+    "zero_shift_policy": "gate is unevaluable if any primary pair lacks nonzero shifts",
+    "raw_coordinates_used_by_model": false
+  },
+  "cpu_replay_timing": {
+    "cellina_mlp": {
+      "forward_seconds": 41.716685100022005,
+      "elapsed_seconds": 64.03293089999352
+    },
+    "cellina_gat": {
+      "forward_seconds": 188.13509049999993,
+      "elapsed_seconds": 209.73470369999995
+    },
+    "refspatialvae": {
+      "forward_seconds": 42.423335500003304,
+      "elapsed_seconds": 60.83801659999881
+    }
+  }
+}

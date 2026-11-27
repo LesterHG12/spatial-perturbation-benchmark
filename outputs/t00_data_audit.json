@@ -1,0 +1,29 @@
+{
+  "task": "T00",
+  "status": "passed",
+  "shape": [
+    229775,
+    28990
+  ],
+  "compute": "local_cpu",
+  "mouse_count_override": "3 GEO sample-level blocks, explicitly specified by user after deposited-data audit; original spec says 4 mice",
+  "independently_verified_source_rows": 300,
+  "imports": {
+    "scanpy": "ok",
+    "torch_geometric": "ok",
+    "liana": "ok",
+    "cellina": "ok",
+    "spatial_gnn.api.perturbation_api": "ok"
+  },
+  "lr_pairs": 2762,
+  "directed_regulon_edges": 43462,
+  "n_guide_positive_cells": 4755,
+  "n_sections": 4,
+  "anatomical_region_counts": {
+    "Unresolved": 129688,
+    "White_Matter": 53709,
+    "CA3": 25953,
+    "CA1": 10754,
+    "DG": 9671
+  }
+}

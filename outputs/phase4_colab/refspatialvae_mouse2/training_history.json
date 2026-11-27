@@ -1,0 +1,202 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 1375.6583649118963,
+    "seconds": 27.965210787999922,
+    "val_loss": 3282.092229737056,
+    "val_recon_pearson": 0.979402295997653,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.42447857740568307,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 2,
+    "train_loss": 1296.8441476576697,
+    "seconds": 25.583984568000005,
+    "val_loss": 3249.747862370247,
+    "val_recon_pearson": 0.9812480294564341,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.42997574975339337,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 3,
+    "train_loss": 1270.9348273269163,
+    "seconds": 27.85769507400005,
+    "val_loss": 3236.3132578850873,
+    "val_recon_pearson": 0.9810709146850507,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.430783920105724,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 4,
+    "train_loss": 1251.5595697598244,
+    "seconds": 26.77281394299996,
+    "val_loss": 3230.0003979364183,
+    "val_recon_pearson": 0.984067186849407,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4338924000684068,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 5,
+    "train_loss": 1235.6175577064269,
+    "seconds": 26.071319709000022,
+    "val_loss": 3230.296510219721,
+    "val_recon_pearson": 0.9832966789212175,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4323627230833549,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 6,
+    "train_loss": 1222.782013113115,
+    "seconds": 25.690698809000082,
+    "val_loss": 3235.291682098536,
+    "val_recon_pearson": 0.9838072838026627,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4343825066532054,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 7,
+    "train_loss": 1212.3456916354328,
+    "seconds": 25.56374358200003,
+    "val_loss": 3242.625129261254,
+    "val_recon_pearson": 0.9849443510550194,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4336593025351056,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 8,
+    "train_loss": 1203.8816309861354,
+    "seconds": 25.81375647199991,
+    "val_loss": 3251.8689566473317,
+    "val_recon_pearson": 0.9855306827759114,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4355395805729101,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 9,
+    "train_loss": 1196.8162792867342,
+    "seconds": 26.304500125999994,
+    "val_loss": 3261.7484155456664,
+    "val_recon_pearson": 0.9854975878284923,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43684213830864144,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 10,
+    "train_loss": 1191.2454677967614,
+    "seconds": 25.308567100000005,
+    "val_loss": 3271.520501324338,
+    "val_recon_pearson": 0.9845229257467808,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4356194640573647,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 11,
+    "train_loss": 1186.7824580777842,
+    "seconds": 26.74818861499989,
+    "val_loss": 3281.1375155389596,
+    "val_recon_pearson": 0.9854040506255665,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43546547776468614,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 12,
+    "train_loss": 1183.1383077226521,
+    "seconds": 26.94447080200007,
+    "val_loss": 3292.057231323832,
+    "val_recon_pearson": 0.9867068445565331,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4378408473381418,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 13,
+    "train_loss": 1180.123876735097,
+    "seconds": 27.876346886999954,
+    "val_loss": 3299.7335481170126,
+    "val_recon_pearson": 0.9856518157168322,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43637424712927697,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 14,
+    "train_loss": 1177.6791338103583,
+    "seconds": 27.806784921999906,
+    "val_loss": 3307.792105058929,
+    "val_recon_pearson": 0.9837456441026663,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43465475890476385,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 15,
+    "train_loss": 1175.7535138959875,
+    "seconds": 28.617820841000025,
+    "val_loss": 3314.0971121479674,
+    "val_recon_pearson": 0.9849112620227573,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43550163767891015,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 16,
+    "train_loss": 1174.1469173532012,
+    "seconds": 27.287359936999906,
+    "val_loss": 3320.8636033489656,
+    "val_recon_pearson": 0.9833067662977917,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4349758104171588,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 17,
+    "train_loss": 1172.849016014408,
+    "seconds": 27.74563407400001,
+    "val_loss": 3327.853874996386,
+    "val_recon_pearson": 0.9847731671313589,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4365103778386148,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 18,
+    "train_loss": 1171.8055409730334,
+    "seconds": 27.40844190100006,
+    "val_loss": 3332.196733344725,
+    "val_recon_pearson": 0.9838559072749145,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43581287821897857,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 19,
+    "train_loss": 1170.9337660275912,
+    "seconds": 26.746437499999956,
+    "val_loss": 3336.989204878134,
+    "val_recon_pearson": 0.9859520494177777,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.43599231473291916,
+    "n_validation_cells": 77816
+  },
+  {
+    "epoch": 20,
+    "train_loss": 1170.2074752360786,
+    "seconds": 28.116986030000135,
+    "val_loss": 3340.8819187776494,
+    "val_recon_pearson": 0.9836611008770572,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4352548244225718,
+    "n_validation_cells": 77816
+  }
+]

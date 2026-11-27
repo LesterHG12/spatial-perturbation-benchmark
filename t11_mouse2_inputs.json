@@ -1,0 +1,13 @@
+{
+  "heldout_mouse": "GSM9659883",
+  "n_train_cells": 96300,
+  "n_validation_cells": 77816,
+  "n_train_mates": 94452,
+  "n_ligand_features": 620,
+  "max_pair_distance_um": 150.0,
+  "median_neighbor_ligand_contrast": 0.010597243905067444,
+  "basis": "16 graph Laplacian modes and 16 composition features, standardized on train_ctrl",
+  "residual_targets": "receiver log1p expression minus train-only within-subtype macro ridge fit",
+  "coordinate_use": "pair distances only; coordinates are absent from the exported packet",
+  "sha256": "02cb41671c136da6fb4c08e8441867c04ad8d5a5c8d20dde8bf378a222f59b78"
+}

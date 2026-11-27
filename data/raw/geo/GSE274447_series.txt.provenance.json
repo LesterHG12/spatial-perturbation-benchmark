@@ -1,0 +1,6 @@
+{
+  "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274447&targ=self&form=text&view=full",
+  "path": "data\\raw\\geo\\GSE274447_series.txt",
+  "bytes": 1879,
+  "sha256": "61a29a38910c445484c66ba3c897a4d7d91ad661c2be0558a96d8ce9efe2b67f"
+}

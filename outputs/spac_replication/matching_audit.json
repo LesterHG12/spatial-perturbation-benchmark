@@ -1,0 +1,17 @@
+{
+  "status": "matched",
+  "matched_centers": 55349,
+  "annulus_um": [
+    100.0,
+    250.0
+  ],
+  "trans_exclusion_um": 30.0,
+  "observational_exclusion_um": 80.0,
+  "matches_per_center": 10,
+  "min_case_receivers": 5,
+  "processing_unit": "8-um Visium HD bin",
+  "rna_eligibility": "author in_tissue == 1, positive RNA UMI total, guide measurement available",
+  "matching": "same mouse and published cell type; unlabeled bins excluded as matching centers and controls",
+  "guide_eligibility": "one detected targeting-guide feature, or NTC-only; all guide-positive bins excluded as receivers",
+  "distinct_centers_with_matches": 55349
+}

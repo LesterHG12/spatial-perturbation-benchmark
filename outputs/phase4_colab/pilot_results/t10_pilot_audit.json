@@ -1,0 +1,136 @@
+{
+  "status": "completed_restricted_panel_pilot",
+  "n_cells": 96300,
+  "n_fitted_genes": 38,
+  "invariant_features_excluded": [
+    "Plg"
+  ],
+  "selected_alpha": 0.0001,
+  "convergence_warnings": [],
+  "cv": "leave one training mouse out",
+  "heldout_mouse": "GSM9659883",
+  "input_sha256": "f9ff463bf56d6562c717ab1079d1819ae96b9a756268dd6ba7b02daf5672db13",
+  "full_t10_gate_passed": false,
+  "full_t10_blocker": "Lrrk2 has zero outgoing modeled CollecTRI edges",
+  "per_locus": [
+    {
+      "locus": "C9orf72",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Cfap410",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Clu",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Dpp6",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Fasn",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Flcn",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Gfap",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Lrrk2",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Ndufaf2",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Olig2",
+      "status": "pilot_fitted",
+      "n_supported_targets": 8,
+      "n_fitted_targets": 8,
+      "lr_shift_l2": 0.0002532670160026276
+    },
+    {
+      "locus": "Rbfox3",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Rraga",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Sh3gl2",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Srf",
+      "status": "pilot_fitted",
+      "n_supported_targets": 29,
+      "n_fitted_targets": 28,
+      "lr_shift_l2": 0.00020298129659893262
+    },
+    {
+      "locus": "Stk39",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Tbk1",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    },
+    {
+      "locus": "Trem2",
+      "status": "no_outgoing_modeled_collectri_edges",
+      "n_supported_targets": 0,
+      "n_fitted_targets": 0,
+      "lr_shift_l2": 0.0
+    }
+  ]
+}

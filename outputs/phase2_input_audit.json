@@ -1,0 +1,46 @@
+{
+  "feature_selection": "fold-specific train-only HVG2000 from sealed T01 denoisers, plus all targeting genes and LIANA ligand/receptor subunits",
+  "n_union_features": 3283,
+  "n_all_genes": 28990,
+  "folds": [
+    {
+      "heldout_mouse": "GSM8449354",
+      "n_features": 3041,
+      "train_nodes": 137596,
+      "train_edges": 1953880,
+      "train_min_target_distance_um": 80.0015640258789,
+      "val_nodes": 36520,
+      "val_edges": 540288,
+      "val_min_target_distance_um": 80.0078125
+    },
+    {
+      "heldout_mouse": "GSM9659883",
+      "n_features": 3045,
+      "train_nodes": 96300,
+      "train_edges": 1420036,
+      "train_min_target_distance_um": 80.0078125,
+      "val_nodes": 77816,
+      "val_edges": 1074132,
+      "val_min_target_distance_um": 80.0015640258789
+    },
+    {
+      "heldout_mouse": "GSM9659884",
+      "n_features": 3040,
+      "train_nodes": 114336,
+      "train_edges": 1614420,
+      "train_min_target_distance_um": 80.0015640258789,
+      "val_nodes": 59780,
+      "val_edges": 879748,
+      "val_min_target_distance_um": 80.0078125
+    }
+  ],
+  "n_matched_centers": 1807,
+  "n_evaluation_receiver_instances": 25255,
+  "phase3_prediction_locus": "Lrrk2",
+  "output_gene_policy": "native full-gene decoder/readout trained on control counts only; encoder inputs restricted to fold-specific HVG2000 + targets + LR genes; no test-DE gene feature selection",
+  "max_gene_count": 1635,
+  "sender_baseline": "mean expression of the same ten matched uninfected control centers; observed edited-cell profiles are not used as naive sender inputs",
+  "evaluation_context": "all guide-positive context nodes removed except the focal sender, whose expression is replaced with its control baseline",
+  "primary_evaluation_manifest_sha256": "eeee3ed75198531296284ee885b5a54f2ba1624392c8ce8f0fd1f4aedcef411f",
+  "elapsed_seconds": 34.10708860002342
+}

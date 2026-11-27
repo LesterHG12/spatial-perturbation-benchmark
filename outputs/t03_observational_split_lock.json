@@ -1,0 +1,13 @@
+{
+  "scope": "T01 curated object, split memberships, audits and all fitted denoisers must remain byte-identical",
+  "sha256": {
+    "data\\processed\\hippo_curated.h5ad": "82d47b2d83ebf13be0d27f811ffd90155ad46cf9fb66251e640924fb23c54d35",
+    "outputs\\phase1_cell_split_manifest.parquet": "83a008bb48e83f363197b95c89a168dc948dffaafc546aea345d5855035bb264",
+    "outputs\\phase1_split_summary.json": "6d1a67d29a693b6d04948c7a04c2e5c8ff30517956d36b7eb1ca8a3cd3c94687",
+    "outputs\\phase2_split_audit.json": "a3928d294196e38d1b96bb773652da19edfae148d864d9430a1fd2324f70062e",
+    "outputs\\t01_graph_audit.json": "f3ce35f1045cfa6d2980ef5109605e45a1ce5e1c516cca5fe1bd251d82dc05e2",
+    "outputs\\denoisers\\GSM8449354.npz": "1d09f2c7e29a6acca8679209ec036ba620da45d1d7c208edecc19895ddbed0d9",
+    "outputs\\denoisers\\GSM9659883.npz": "c318f1f80c4c551596217bc987b72653308761f861fcbc09ba4e23144624011f",
+    "outputs\\denoisers\\GSM9659884.npz": "91313ec09b16ab37eed604818b27e048f9e4ae3d037f04cb75182532e0664280"
+  }
+}

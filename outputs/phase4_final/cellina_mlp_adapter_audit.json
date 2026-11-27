@@ -1,0 +1,35 @@
+{
+  "device": "cpu",
+  "model": "cellina_mlp",
+  "backbone": "t11",
+  "train_examples": 10000,
+  "train_mice": [
+    "GSM8449354",
+    "GSM9659884"
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "normalized_mse": 0.9945385365546504
+    },
+    {
+      "epoch": 2,
+      "normalized_mse": 0.7815703455405899
+    },
+    {
+      "epoch": 3,
+      "normalized_mse": 0.7751054220561739
+    }
+  ],
+  "paired_channels": 128,
+  "fit_seconds": 0.5579008999920916,
+  "wall_seconds": 21.50465710001299,
+  "initial_contact_pairs": 38,
+  "learned_length_um_range": [
+    13.07588005065918,
+    52.513999938964844
+  ],
+  "target": "train_ctrl frozen spatial posterior mean; z and decoder remain frozen",
+  "residual": "L1-penalized receptor-gated LR channels",
+  "checkpoint_sha256": "74b85ef977f4be9bab8a0f6b616fb70e2b520a724425c898206bc8af8c63129c"
+}

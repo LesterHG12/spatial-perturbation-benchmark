@@ -1,0 +1,4 @@
+mouse_id,n_rna_bins,eligible_rna_bins,author_annotated_eligible_bins,guide_positive_bins,eligible_single_guide_centers,eligible_ntc_centers,eligible_centers_with_5_clean_receivers,strict_30um_matched_control_candidates,clean_80um_observational_nodes,clean_80um_observational_edges,matched_center_count,matched_ntc_centers
+M001,273886,273884,206827,55598,46410,647,32453,34076,9142,112519,14498,133
+M002,358149,358147,194356,33337,28836,46,22978,58134,65425,882680,16455,38
+M003,488373,488371,343796,75699,58869,1004,44613,108846,76652,1048048,24396,337

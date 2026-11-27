@@ -1,0 +1,7 @@
+{
+  "training_complete": true,
+  "predictions_complete": true,
+  "n_model_fold_checkpoints": 9,
+  "n_prediction_files": 12,
+  "pod_teardown_deferred_until": "authorized Phase 3 completes or any error"
+}

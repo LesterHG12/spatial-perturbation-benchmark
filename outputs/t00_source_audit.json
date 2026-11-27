@@ -1,0 +1,72 @@
+{
+  "sources": [
+    {
+      "path": "data\\raw\\geo\\GSM8449354_C02943C3.adjusted.cellbin.gef",
+      "sample_id": "GSM8449354",
+      "source_chip_id": "C02943C3",
+      "n_cells": 39862,
+      "n_features_with_guides": 26280,
+      "empty_zero_count_gene_padding": 0,
+      "resolution_nm": 500,
+      "source_cell_type_labels": [
+        "default"
+      ],
+      "cell_type_ids": [
+        0
+      ],
+      "cluster_ids": [
+        0
+      ]
+    },
+    {
+      "path": "data\\raw\\geo\\GSM9659883_B03018A2.adjusted.cellbin.gef",
+      "sample_id": "GSM9659883",
+      "source_chip_id": "B03018A2",
+      "n_cells": 123921,
+      "n_features_with_guides": 28461,
+      "empty_zero_count_gene_padding": 832,
+      "resolution_nm": 500,
+      "source_cell_type_labels": [
+        "default"
+      ],
+      "cell_type_ids": [
+        0
+      ],
+      "cluster_ids": [
+        0
+      ]
+    },
+    {
+      "path": "data\\raw\\geo\\GSM9659884_A03599E2.adjusted.cellbin.gef",
+      "sample_id": "GSM9659884",
+      "source_chip_id": "A03599E2",
+      "n_cells": 65992,
+      "n_features_with_guides": 22865,
+      "empty_zero_count_gene_padding": 1431,
+      "resolution_nm": 500,
+      "source_cell_type_labels": [
+        "default"
+      ],
+      "cell_type_ids": [
+        0
+      ],
+      "cluster_ids": [
+        0
+      ]
+    }
+  ],
+  "n_cells": 229775,
+  "n_genes": 28990,
+  "count_nnz": 131233862,
+  "n_loci": 18,
+  "n_guide_positive_cells": 4755,
+  "n_multi_guide_cells": 1086,
+  "missing_annotation_columns": [
+    "mouse_id",
+    "section_id",
+    "cell_type",
+    "anatomical_region"
+  ],
+  "raw_anndata": "data\\raw\\hippo_stereoseq.h5ad",
+  "curation_complete": false
+}

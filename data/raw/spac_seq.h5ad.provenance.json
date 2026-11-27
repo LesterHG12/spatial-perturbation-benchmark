@@ -1,0 +1,141 @@
+{
+  "path": "data\\raw\\spac_seq.h5ad",
+  "n_bins": 1120408,
+  "n_genes": 19059,
+  "n_guide_features": 1520,
+  "n_guide_loci_including_ntc": 736,
+  "bytes": 1258885252,
+  "samples": [
+    {
+      "guide_rows": 273886,
+      "guide_rna_overlap": 273886,
+      "guide_positive_without_rna": 0,
+      "single_target_barcodes": 47657,
+      "multi_target_barcodes": 7274,
+      "ntc_only_barcodes": 667,
+      "sample": "Lung_Metastasis_M001",
+      "mouse_id": "M001",
+      "n_rna_bins": 273886,
+      "n_annotated_rna_bins": 206827,
+      "rna_nnz": 159256942,
+      "source_files": {
+        "rna": {
+          "sample": "Lung_Metastasis_M001",
+          "category": "transcriptome",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "5TEnwbik7uk",
+          "file": "filtered_gene_bc_matrix.h5",
+          "bytes": 1298508348,
+          "sha256": "35762e5dc7d2958126091be1e6a7d8382f9685ce3f2b0bb2553938047142f8ab"
+        },
+        "guides": {
+          "sample": "Lung_Metastasis_M001",
+          "category": "perturbation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "PMGVtkFV6Bo",
+          "file": "filtered_guide_bc_matrix.h5",
+          "bytes": 22891798,
+          "sha256": "d032bcf7e2ccae85af34dccb8a1ead7d2a975bae6d51402b5b4e13f144809877"
+        },
+        "annotation": {
+          "sample": "Lung_Metastasis_M001",
+          "category": "annotation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "DpkYZv6erGo",
+          "file": "lm992_cell_annotated.csv",
+          "bytes": 7360109,
+          "sha256": "cc5a250811211af1e12c0399bb3ef2205b4042f60302b8b59c6b9fe6c5dba46f"
+        }
+      }
+    },
+    {
+      "guide_rows": 358149,
+      "guide_rna_overlap": 358149,
+      "guide_positive_without_rna": 0,
+      "single_target_barcodes": 29817,
+      "multi_target_barcodes": 3468,
+      "ntc_only_barcodes": 52,
+      "sample": "Lung_Metastasis_M002",
+      "mouse_id": "M002",
+      "n_rna_bins": 358149,
+      "n_annotated_rna_bins": 194356,
+      "rna_nnz": 164828366,
+      "source_files": {
+        "rna": {
+          "sample": "Lung_Metastasis_M002",
+          "category": "transcriptome",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "5gtYBf27WDm",
+          "file": "filtered_gene_bc_matrix.h5",
+          "bytes": 1349874143,
+          "sha256": "de2137a6ed15d07a372e49a105202ef0b5964e4fb5334419166f90205df7d340"
+        },
+        "guides": {
+          "sample": "Lung_Metastasis_M002",
+          "category": "perturbation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "YoLrBMNv6Q5",
+          "file": "filtered_guide_bc_matrix.h5",
+          "bytes": 29483193,
+          "sha256": "90aeac82230c196a14935a95a16741dbaba871fd5cf5d912970876ddac449eed"
+        },
+        "annotation": {
+          "sample": "Lung_Metastasis_M002",
+          "category": "annotation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "8TDdSfGeNuB",
+          "file": "lm994_cell_annotated.csv",
+          "bytes": 7017190,
+          "sha256": "21931402dc17ba1bdf07e32b4ed3212ff77ec629d9cd41a4531031c3bc1f47e1"
+        }
+      }
+    },
+    {
+      "guide_rows": 488373,
+      "guide_rna_overlap": 488373,
+      "guide_positive_without_rna": 0,
+      "single_target_barcodes": 60092,
+      "multi_target_barcodes": 14582,
+      "ntc_only_barcodes": 1025,
+      "sample": "Lung_Metastasis_M003",
+      "mouse_id": "M003",
+      "n_rna_bins": 488373,
+      "n_annotated_rna_bins": 343796,
+      "rna_nnz": 277493716,
+      "source_files": {
+        "rna": {
+          "sample": "Lung_Metastasis_M003",
+          "category": "transcriptome",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "QdkQnKc74B2",
+          "file": "filtered_gene_bc_matrix.h5",
+          "bytes": 2262072895,
+          "sha256": "21248022fb48c9f05f0c28d1c40ca1947ef8a9b0c9471e71f43cdd0165e99514"
+        },
+        "guides": {
+          "sample": "Lung_Metastasis_M003",
+          "category": "perturbation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "pHtYVhx6ViC",
+          "file": "filtered_guide_bc_matrix.h5",
+          "bytes": 40494265,
+          "sha256": "b412c94b08eb98914c3a2cc47552b9a0b062f683c6f9aa1be1f50f0edf07c6f9"
+        },
+        "annotation": {
+          "sample": "Lung_Metastasis_M003",
+          "category": "annotation",
+          "portal": "https://spac.pku-genomics.org/#/download",
+          "public_share_id": "UUD78cP4r4m",
+          "file": "lm993_cell_annotated.csv",
+          "bytes": 12329927,
+          "sha256": "b9af471774c32c8a662ef05d727b9d09a029207b4565ecd270e614a1dd1c953b"
+        }
+      }
+    }
+  ],
+  "source_portal": "https://spac.pku-genomics.org/#/download",
+  "publication": "https://doi.org/10.1016/j.cell.2026.04.049",
+  "rna_units": "raw integer UMI counts",
+  "observation_unit": "8-um Visium HD bin",
+  "annotation_policy": "published labels; missing labels are Unannotated"
+}

@@ -1,0 +1,36 @@
+{
+  "device": "cpu",
+  "forward_seconds": 91.6439926000021,
+  "wall_seconds": 104.44912449998083,
+  "models": {
+    "vanilla": "6574c6edaf9063fab64da18b792972095fcb21db2db40b94bbd14f4848dd057f",
+    "t11": "99e80f2481f3264e6f5237f7254c55b32c38d5babaa478955b7ec602fb086955"
+  },
+  "broad_tcis_fit_sha256": "b5923f8751ceea2dd1a46ea389735237411df0976090b55cb1c06c73e03b6c21",
+  "fitted_cis_loci": [
+    "Cfap410",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Olig2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Tbk1",
+    "Trem2"
+  ],
+  "t12a_mask_gene_count": 1130,
+  "available_complex_pairs": 2648,
+  "t12b_channels": 128,
+  "receiver_gate": "train subtype receptor mean smoothed with three nearest training subtype profiles",
+  "gat_gate": null,
+  "gradient_sar": {
+    "lr_only_structural_fraction_if_nonzero": 1.0,
+    "scope": "fixed intrinsic receiver state and fixed subtype; excluded columns removed upstream of every spatial path",
+    "oracle_inside_mask_equality_verified": true
+  }
+}

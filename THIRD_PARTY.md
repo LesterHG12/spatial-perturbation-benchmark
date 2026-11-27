@@ -1,0 +1,9 @@
+# Study sources and upstream software
+
+Hippocampus Stereo-seq is from Shen et al., *Spatial Perturb-Seq: Single-Cell Functional Genomics within Intact Tissue Architecture*. The analysis uses GSM8449354, GSM9659883 and GSM9659884, with source coordinates in micrometres and the published guide count features. The supplementary dissociated prior uses GSE274058 and is distinct from the final directed and ridge comparisons. [Publication](https://doi.org/10.1038/s41467-026-69677-6) · [Stereo-seq data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274447) · [Dissociated data](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274058)
+
+SPAC-seq is from Zhang et al., *Uncovering spatially resolved functional genomics with CRISPR*. M001–M003 use the processed Visium HD transcriptome, guide count, and cell annotation files from the authors' portal. The nine receipts in `data/raw/spac_seq_source/` record their names, public share IDs, checksums, and byte lengths. [Publication](https://doi.org/10.1016/j.cell.2026.04.049) · [Data archive](https://spac.pku-genomics.org/#/download)
+
+Annotation and gene priors are credited to Allen Mouse Brain Atlas, LIANA, CellChatDB, CollecTRI, and HCOP. The exact downloaded inputs and release provenance are recorded under `data/raw/`. [LIANA](https://github.com/saezlab/liana-py) · [CellChat](https://github.com/jinworks/CellChat) · [CollecTRI archive](https://doi.org/10.5281/zenodo.8192729) · [HCOP](https://www.genenames.org/tools/hcop/)
+
+The separately fetched upstream implementations retain their own licenses. [Pinned revisions](external-lock.json) · [Cellina](https://github.com/PMBio/cellina) · [SpatialProp](https://github.com/abuendia/spatial-prop) · [CONCERT](https://github.com/mims-harvard/CONCERT) · [BANKSY](https://github.com/prabhakarlab/Banksy_py)

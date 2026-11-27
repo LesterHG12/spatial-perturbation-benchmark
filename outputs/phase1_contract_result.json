@@ -1,0 +1,16 @@
+{
+  "recorded_at_utc": "2026-11-14T02:36:01.181499+00:00",
+  "command": [
+    "python",
+    "verify_pipeline_contracts.py",
+    "--phase",
+    "1",
+    "--artifact_dir",
+    "./outputs"
+  ],
+  "exit_code": 0,
+  "stdout": "[PASS] Updated cell-level stratified T02 cis-QC gate verified.\n[PASS] Phase 1 contracts verified: clean niches, guide-free receivers, and >=3 high-tier loci.\n",
+  "stderr": "",
+  "n_high_reproducibility_loci": 12,
+  "gpu_provisioning_allowed": true
+}

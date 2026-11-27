@@ -1,0 +1,32 @@
+{
+  "n_train_ctrl": 96300,
+  "train_mice": [
+    "GSM8449354",
+    "GSM9659884"
+  ],
+  "ridge_loci": [
+    "Cfap410",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Tbk1",
+    "Trem2"
+  ],
+  "retained_collectri_tf": [
+    "Olig2",
+    "Srf"
+  ],
+  "top_k": 32,
+  "theta": 100.0,
+  "standardized_ridge": 0.5,
+  "target_selection": "top absolute residual correlation within sender subtype",
+  "interaction_prior": "No complete mouse OmniPath or STRING interaction graph located locally; LIANA intercell is not a substitute.",
+  "source_dose": "reduce to the lesser of input abundance and train subtype mean minus three Pearson-residual SD in normalized units, floored at zero",
+  "fit_seconds": 12.94616400002269
+}

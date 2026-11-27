@@ -1,0 +1,133 @@
+{
+  "status": "prepared",
+  "heldout_mouse": "GSM9659883",
+  "spectral_groups": [
+    {
+      "locus": "C9orf72",
+      "receiver_pool": "All",
+      "n_receiver_instances": 304,
+      "rank": 49,
+      "region_rank": 4
+    },
+    {
+      "locus": "Cfap410",
+      "receiver_pool": "Glial",
+      "n_receiver_instances": 119,
+      "rank": 49,
+      "region_rank": 3
+    },
+    {
+      "locus": "Clu",
+      "receiver_pool": "All",
+      "n_receiver_instances": 2272,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Dpp6",
+      "receiver_pool": "All",
+      "n_receiver_instances": 515,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Fasn",
+      "receiver_pool": "All",
+      "n_receiver_instances": 2688,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Flcn",
+      "receiver_pool": "All",
+      "n_receiver_instances": 1192,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Gfap",
+      "receiver_pool": "Neuronal",
+      "n_receiver_instances": 225,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Lrrk2",
+      "receiver_pool": "All",
+      "n_receiver_instances": 249,
+      "rank": 49,
+      "region_rank": 4
+    },
+    {
+      "locus": "Ndufaf2",
+      "receiver_pool": "All",
+      "n_receiver_instances": 753,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Olig2",
+      "receiver_pool": "All",
+      "n_receiver_instances": 2114,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Rbfox3",
+      "receiver_pool": "All",
+      "n_receiver_instances": 702,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Rraga",
+      "receiver_pool": "All",
+      "n_receiver_instances": 1035,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Sh3gl2",
+      "receiver_pool": "Neuronal",
+      "n_receiver_instances": 289,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Srf",
+      "receiver_pool": "Neuronal",
+      "n_receiver_instances": 96,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Stk39",
+      "receiver_pool": "All",
+      "n_receiver_instances": 2212,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Tbk1",
+      "receiver_pool": "Neuronal",
+      "n_receiver_instances": 96,
+      "rank": 49,
+      "region_rank": 5
+    },
+    {
+      "locus": "Trem2",
+      "receiver_pool": "Neuronal",
+      "n_receiver_instances": 463,
+      "rank": 49,
+      "region_rank": 5
+    }
+  ],
+  "basis": "paired sine/cosine RFFs: eight frequencies per band plus macro intercept; cycles per micrometre; successive orthogonal projections macro, meso, micro",
+  "basis_seed": 42,
+  "coordinates_used_for_model_training": false,
+  "strict_intracellular_annotation": "CellChat UniProt intracellular location and no extracellular/surface/transmembrane annotation; unknown/non-LIANA extracellular genes kept separate",
+  "oracle_profile_policy": "within-held-out-mouse, locus/subtype means over the verified single-target matched centers; empirical RNA used only by explicitly labeled oracle diagnostics",
+  "primary_evaluation_manifest_sha256": "eeee3ed75198531296284ee885b5a54f2ba1624392c8ce8f0fd1f4aedcef411f",
+  "output": "data\\processed\\phase3_input.h5",
+  "output_bytes": 10505030
+}

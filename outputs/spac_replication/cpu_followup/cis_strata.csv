@@ -1,0 +1,535 @@
+locus,mouse,cell_type,cases,controls,ntc_available,method
+Abca2,M001,B,1,42,6,strict_clean_fallback
+Agrn,M001,B,1,42,6,strict_clean_fallback
+Anxa2,M001,B,1,42,6,strict_clean_fallback
+Cav1,M001,B,2,42,6,strict_clean_fallback
+Ckb,M001,B,3,42,6,strict_clean_fallback
+Cxcl2,M001,B,1,42,6,strict_clean_fallback
+Dll4,M001,B,1,42,6,strict_clean_fallback
+Dsg2,M001,B,1,42,6,strict_clean_fallback
+Efna1,M001,B,2,42,6,strict_clean_fallback
+Egr1,M001,B,1,42,6,strict_clean_fallback
+Ephb3,M001,B,1,42,6,strict_clean_fallback
+F11r,M001,B,7,42,6,strict_clean_fallback
+Gtf2i,M001,B,4,42,6,strict_clean_fallback
+H1f0,M001,B,1,42,6,strict_clean_fallback
+Itgav,M001,B,11,42,6,strict_clean_fallback
+Laptm4b,M001,B,5,42,6,strict_clean_fallback
+Abca2,M001,DC,6,28,28,same_stratum_ntc
+Add1,M001,DC,27,28,28,same_stratum_ntc
+Agrn,M001,DC,2,28,28,same_stratum_ntc
+Cav1,M001,DC,3,28,28,same_stratum_ntc
+Cd74,M001,DC,3,28,28,same_stratum_ntc
+Cd9,M001,DC,3,28,28,same_stratum_ntc
+Cftr,M001,DC,1,28,28,same_stratum_ntc
+Ckb,M001,DC,16,28,28,same_stratum_ntc
+Cxcl2,M001,DC,6,28,28,same_stratum_ntc
+Dll4,M001,DC,2,28,28,same_stratum_ntc
+Dsg2,M001,DC,1,28,28,same_stratum_ntc
+Efna1,M001,DC,3,28,28,same_stratum_ntc
+Epha2,M001,DC,2,28,28,same_stratum_ntc
+F11r,M001,DC,20,28,28,same_stratum_ntc
+Flot1,M001,DC,1,28,28,same_stratum_ntc
+Gpr35,M001,DC,1,28,28,same_stratum_ntc
+Gtf2i,M001,DC,5,28,28,same_stratum_ntc
+Gucy2c,M001,DC,2,28,28,same_stratum_ntc
+H1f0,M001,DC,1,28,28,same_stratum_ntc
+Ifnar1,M001,DC,1,28,28,same_stratum_ntc
+Il6st,M001,DC,7,28,28,same_stratum_ntc
+Itgav,M001,DC,70,28,28,same_stratum_ntc
+Laptm4b,M001,DC,19,28,28,same_stratum_ntc
+Ldlr,M001,DC,3,28,28,same_stratum_ntc
+Lin7c,M001,DC,4,28,28,same_stratum_ntc
+Plscr1,M001,DC,2,28,28,same_stratum_ntc
+Psen1,M001,DC,5,28,28,same_stratum_ntc
+Abca2,M001,Macrophage,5,61,61,same_stratum_ntc
+Adam9,M001,Macrophage,1,61,61,same_stratum_ntc
+Add1,M001,Macrophage,28,61,61,same_stratum_ntc
+Agrn,M001,Macrophage,1,61,61,same_stratum_ntc
+Anxa2,M001,Macrophage,1,61,61,same_stratum_ntc
+Atp1b3,M001,Macrophage,1,61,61,same_stratum_ntc
+Canx,M001,Macrophage,1,61,61,same_stratum_ntc
+Cav1,M001,Macrophage,6,61,61,same_stratum_ntc
+Cd74,M001,Macrophage,3,61,61,same_stratum_ntc
+Cd9,M001,Macrophage,1,61,61,same_stratum_ntc
+Cftr,M001,Macrophage,3,61,61,same_stratum_ntc
+Ckb,M001,Macrophage,16,61,61,same_stratum_ntc
+Cxcl2,M001,Macrophage,15,61,61,same_stratum_ntc
+Dll4,M001,Macrophage,7,61,61,same_stratum_ntc
+Dsg2,M001,Macrophage,4,61,61,same_stratum_ntc
+Efna1,M001,Macrophage,4,61,61,same_stratum_ntc
+Egr1,M001,Macrophage,2,61,61,same_stratum_ntc
+Epha1,M001,Macrophage,1,61,61,same_stratum_ntc
+Epha2,M001,Macrophage,1,61,61,same_stratum_ntc
+Ephb3,M001,Macrophage,2,61,61,same_stratum_ntc
+F11r,M001,Macrophage,24,61,61,same_stratum_ntc
+Gnas,M001,Macrophage,3,61,61,same_stratum_ntc
+Gtf2i,M001,Macrophage,1,61,61,same_stratum_ntc
+Gucy2c,M001,Macrophage,6,61,61,same_stratum_ntc
+Il6st,M001,Macrophage,10,61,61,same_stratum_ntc
+Itgav,M001,Macrophage,104,61,61,same_stratum_ntc
+Laptm4b,M001,Macrophage,44,61,61,same_stratum_ntc
+Ldlr,M001,Macrophage,11,61,61,same_stratum_ntc
+Lin7c,M001,Macrophage,1,61,61,same_stratum_ntc
+Plscr1,M001,Macrophage,4,61,61,same_stratum_ntc
+Psen1,M001,Macrophage,18,61,61,same_stratum_ntc
+Tnfrsf11a,M001,Macrophage,1,61,61,same_stratum_ntc
+Tspan12,M001,Macrophage,1,61,61,same_stratum_ntc
+Add1,M001,Mast,3,39,4,strict_clean_fallback
+Bex3,M001,Mast,1,39,4,strict_clean_fallback
+Cftr,M001,Mast,1,39,4,strict_clean_fallback
+Ckb,M001,Mast,2,39,4,strict_clean_fallback
+Egr1,M001,Mast,1,39,4,strict_clean_fallback
+Itgav,M001,Mast,8,39,4,strict_clean_fallback
+Laptm4b,M001,Mast,5,39,4,strict_clean_fallback
+Ldlr,M001,Mast,1,39,4,strict_clean_fallback
+Plscr1,M001,Mast,1,39,4,strict_clean_fallback
+Abca2,M001,NK,1,7,1,strict_clean_fallback
+Add1,M001,NK,4,7,1,strict_clean_fallback
+Bex3,M001,NK,1,7,1,strict_clean_fallback
+Cav1,M001,NK,2,7,1,strict_clean_fallback
+Ckb,M001,NK,2,7,1,strict_clean_fallback
+Dll4,M001,NK,1,7,1,strict_clean_fallback
+Efna1,M001,NK,1,7,1,strict_clean_fallback
+Egr1,M001,NK,1,7,1,strict_clean_fallback
+F11r,M001,NK,4,7,1,strict_clean_fallback
+Gtf2i,M001,NK,2,7,1,strict_clean_fallback
+Gucy2c,M001,NK,2,7,1,strict_clean_fallback
+Il6st,M001,NK,2,7,1,strict_clean_fallback
+Itgav,M001,NK,18,7,1,strict_clean_fallback
+Laptm4b,M001,NK,6,7,1,strict_clean_fallback
+Ldlr,M001,NK,1,7,1,strict_clean_fallback
+Lin7c,M001,NK,1,7,1,strict_clean_fallback
+Plscr1,M001,NK,1,7,1,strict_clean_fallback
+Abca2,M001,Neutrophil,2,41,41,same_stratum_ntc
+Adam9,M001,Neutrophil,1,41,41,same_stratum_ntc
+Add1,M001,Neutrophil,23,41,41,same_stratum_ntc
+Agrn,M001,Neutrophil,3,41,41,same_stratum_ntc
+Atp1b3,M001,Neutrophil,2,41,41,same_stratum_ntc
+Bex3,M001,Neutrophil,1,41,41,same_stratum_ntc
+Cav1,M001,Neutrophil,9,41,41,same_stratum_ntc
+Cd74,M001,Neutrophil,1,41,41,same_stratum_ntc
+Cd9,M001,Neutrophil,3,41,41,same_stratum_ntc
+Cftr,M001,Neutrophil,1,41,41,same_stratum_ntc
+Ckb,M001,Neutrophil,11,41,41,same_stratum_ntc
+Cxcl2,M001,Neutrophil,11,41,41,same_stratum_ntc
+Dll4,M001,Neutrophil,2,41,41,same_stratum_ntc
+Efna1,M001,Neutrophil,5,41,41,same_stratum_ntc
+Egr1,M001,Neutrophil,2,41,41,same_stratum_ntc
+Epha2,M001,Neutrophil,1,41,41,same_stratum_ntc
+Ephb3,M001,Neutrophil,2,41,41,same_stratum_ntc
+F11r,M001,Neutrophil,25,41,41,same_stratum_ntc
+Gnas,M001,Neutrophil,1,41,41,same_stratum_ntc
+Gtf2i,M001,Neutrophil,2,41,41,same_stratum_ntc
+Gucy2c,M001,Neutrophil,2,41,41,same_stratum_ntc
+H1f0,M001,Neutrophil,1,41,41,same_stratum_ntc
+Ifnar1,M001,Neutrophil,1,41,41,same_stratum_ntc
+Il6st,M001,Neutrophil,10,41,41,same_stratum_ntc
+Itgav,M001,Neutrophil,58,41,41,same_stratum_ntc
+Itgb2,M001,Neutrophil,2,41,41,same_stratum_ntc
+Lamb3,M001,Neutrophil,2,41,41,same_stratum_ntc
+Laptm4b,M001,Neutrophil,38,41,41,same_stratum_ntc
+Ldlr,M001,Neutrophil,2,41,41,same_stratum_ntc
+Lin7c,M001,Neutrophil,4,41,41,same_stratum_ntc
+Plscr1,M001,Neutrophil,3,41,41,same_stratum_ntc
+Psen1,M001,Neutrophil,9,41,41,same_stratum_ntc
+Abca2,M001,Non-immune cell,55,476,476,same_stratum_ntc
+Adam9,M001,Non-immune cell,5,476,476,same_stratum_ntc
+Add1,M001,Non-immune cell,184,476,476,same_stratum_ntc
+Agrn,M001,Non-immune cell,11,476,476,same_stratum_ntc
+Anxa2,M001,Non-immune cell,5,476,476,same_stratum_ntc
+Atp1b3,M001,Non-immune cell,7,476,476,same_stratum_ntc
+Bex3,M001,Non-immune cell,18,476,476,same_stratum_ntc
+Canx,M001,Non-immune cell,3,476,476,same_stratum_ntc
+Cav1,M001,Non-immune cell,52,476,476,same_stratum_ntc
+Cd74,M001,Non-immune cell,17,476,476,same_stratum_ntc
+Cd9,M001,Non-immune cell,11,476,476,same_stratum_ntc
+Cftr,M001,Non-immune cell,12,476,476,same_stratum_ntc
+Ckb,M001,Non-immune cell,176,476,476,same_stratum_ntc
+Cxcl2,M001,Non-immune cell,167,476,476,same_stratum_ntc
+Dll4,M001,Non-immune cell,18,476,476,same_stratum_ntc
+Dsg2,M001,Non-immune cell,29,476,476,same_stratum_ntc
+Efna1,M001,Non-immune cell,13,476,476,same_stratum_ntc
+Egr1,M001,Non-immune cell,26,476,476,same_stratum_ntc
+Epha1,M001,Non-immune cell,2,476,476,same_stratum_ntc
+Epha2,M001,Non-immune cell,9,476,476,same_stratum_ntc
+Ephb3,M001,Non-immune cell,20,476,476,same_stratum_ntc
+F11r,M001,Non-immune cell,180,476,476,same_stratum_ntc
+Fgfrl1,M001,Non-immune cell,1,476,476,same_stratum_ntc
+Flot1,M001,Non-immune cell,4,476,476,same_stratum_ntc
+Gnas,M001,Non-immune cell,14,476,476,same_stratum_ntc
+Gpr35,M001,Non-immune cell,5,476,476,same_stratum_ntc
+Gtf2i,M001,Non-immune cell,24,476,476,same_stratum_ntc
+Gucy2c,M001,Non-immune cell,25,476,476,same_stratum_ntc
+H1f0,M001,Non-immune cell,7,476,476,same_stratum_ntc
+Ifnar1,M001,Non-immune cell,4,476,476,same_stratum_ntc
+Il6st,M001,Non-immune cell,81,476,476,same_stratum_ntc
+Itgav,M001,Non-immune cell,537,476,476,same_stratum_ntc
+Itgb2,M001,Non-immune cell,3,476,476,same_stratum_ntc
+Lamb3,M001,Non-immune cell,8,476,476,same_stratum_ntc
+Laptm4b,M001,Non-immune cell,614,476,476,same_stratum_ntc
+Ldlr,M001,Non-immune cell,36,476,476,same_stratum_ntc
+Lin7c,M001,Non-immune cell,38,476,476,same_stratum_ntc
+Plscr1,M001,Non-immune cell,28,476,476,same_stratum_ntc
+Psen1,M001,Non-immune cell,170,476,476,same_stratum_ntc
+Tnfrsf11a,M001,Non-immune cell,20,476,476,same_stratum_ntc
+Tspan12,M001,Non-immune cell,4,476,476,same_stratum_ntc
+Abca2,M001,T,8,30,30,same_stratum_ntc
+Adam9,M001,T,3,30,30,same_stratum_ntc
+Add1,M001,T,21,30,30,same_stratum_ntc
+Agrn,M001,T,3,30,30,same_stratum_ntc
+Anxa2,M001,T,1,30,30,same_stratum_ntc
+Cav1,M001,T,8,30,30,same_stratum_ntc
+Cd74,M001,T,2,30,30,same_stratum_ntc
+Cd9,M001,T,1,30,30,same_stratum_ntc
+Cftr,M001,T,1,30,30,same_stratum_ntc
+Ckb,M001,T,22,30,30,same_stratum_ntc
+Cxcl2,M001,T,6,30,30,same_stratum_ntc
+Dsg2,M001,T,1,30,30,same_stratum_ntc
+Egr1,M001,T,3,30,30,same_stratum_ntc
+F11r,M001,T,22,30,30,same_stratum_ntc
+Gucy2c,M001,T,7,30,30,same_stratum_ntc
+H1f0,M001,T,1,30,30,same_stratum_ntc
+Il6st,M001,T,7,30,30,same_stratum_ntc
+Itgav,M001,T,100,30,30,same_stratum_ntc
+Itgb2,M001,T,2,30,30,same_stratum_ntc
+Laptm4b,M001,T,14,30,30,same_stratum_ntc
+Ldlr,M001,T,4,30,30,same_stratum_ntc
+Lin7c,M001,T,3,30,30,same_stratum_ntc
+Psen1,M001,T,5,30,30,same_stratum_ntc
+Tnfrsf11a,M001,T,1,30,30,same_stratum_ntc
+Bex3,M002,B,2,108,0,strict_clean_fallback
+Canx,M002,B,1,108,0,strict_clean_fallback
+Cxcl2,M002,B,1,108,0,strict_clean_fallback
+Dll4,M002,B,2,108,0,strict_clean_fallback
+F11r,M002,B,3,108,0,strict_clean_fallback
+Fgfrl1,M002,B,3,108,0,strict_clean_fallback
+Flot1,M002,B,2,108,0,strict_clean_fallback
+Gnas,M002,B,7,108,0,strict_clean_fallback
+Gpr35,M002,B,1,108,0,strict_clean_fallback
+Anxa2,M002,DC,5,178,3,strict_clean_fallback
+Bex3,M002,DC,2,178,3,strict_clean_fallback
+Cav1,M002,DC,1,178,3,strict_clean_fallback
+Cd9,M002,DC,1,178,3,strict_clean_fallback
+Cxcl2,M002,DC,1,178,3,strict_clean_fallback
+Dll4,M002,DC,12,178,3,strict_clean_fallback
+Ephb3,M002,DC,4,178,3,strict_clean_fallback
+F11r,M002,DC,3,178,3,strict_clean_fallback
+Fgfrl1,M002,DC,9,178,3,strict_clean_fallback
+Flot1,M002,DC,3,178,3,strict_clean_fallback
+Gnas,M002,DC,34,178,3,strict_clean_fallback
+Gpr35,M002,DC,1,178,3,strict_clean_fallback
+H1f0,M002,DC,1,178,3,strict_clean_fallback
+Tspan12,M002,DC,7,178,3,strict_clean_fallback
+Agrn,M002,Macrophage,2,241,1,strict_clean_fallback
+Anxa2,M002,Macrophage,7,241,1,strict_clean_fallback
+Bex3,M002,Macrophage,1,241,1,strict_clean_fallback
+Cd9,M002,Macrophage,3,241,1,strict_clean_fallback
+Ckb,M002,Macrophage,1,241,1,strict_clean_fallback
+Cxcl2,M002,Macrophage,2,241,1,strict_clean_fallback
+Dll4,M002,Macrophage,10,241,1,strict_clean_fallback
+Egr1,M002,Macrophage,2,241,1,strict_clean_fallback
+Epha1,M002,Macrophage,1,241,1,strict_clean_fallback
+Ephb3,M002,Macrophage,3,241,1,strict_clean_fallback
+F11r,M002,Macrophage,3,241,1,strict_clean_fallback
+Fgfrl1,M002,Macrophage,9,241,1,strict_clean_fallback
+Flot1,M002,Macrophage,3,241,1,strict_clean_fallback
+Gnas,M002,Macrophage,41,241,1,strict_clean_fallback
+Gpr35,M002,Macrophage,1,241,1,strict_clean_fallback
+Ifnar1,M002,Macrophage,3,241,1,strict_clean_fallback
+Itgav,M002,Macrophage,1,241,1,strict_clean_fallback
+Ldlr,M002,Macrophage,1,241,1,strict_clean_fallback
+Tspan12,M002,Macrophage,8,241,1,strict_clean_fallback
+Agrn,M002,Mast,1,211,0,strict_clean_fallback
+Anxa2,M002,Mast,1,211,0,strict_clean_fallback
+Fgfrl1,M002,Mast,1,211,0,strict_clean_fallback
+Flot1,M002,Mast,1,211,0,strict_clean_fallback
+Gnas,M002,Mast,4,211,0,strict_clean_fallback
+Tspan12,M002,Mast,1,211,0,strict_clean_fallback
+Cxcl2,M002,NK,1,44,2,strict_clean_fallback
+Dll4,M002,NK,1,44,2,strict_clean_fallback
+Efna1,M002,NK,1,44,2,strict_clean_fallback
+Fgfrl1,M002,NK,2,44,2,strict_clean_fallback
+Flot1,M002,NK,1,44,2,strict_clean_fallback
+Gnas,M002,NK,13,44,2,strict_clean_fallback
+Tspan12,M002,NK,1,44,2,strict_clean_fallback
+Agrn,M002,Neutrophil,1,212,0,strict_clean_fallback
+Anxa2,M002,Neutrophil,3,212,0,strict_clean_fallback
+Canx,M002,Neutrophil,1,212,0,strict_clean_fallback
+Cd9,M002,Neutrophil,5,212,0,strict_clean_fallback
+Cxcl2,M002,Neutrophil,4,212,0,strict_clean_fallback
+Dll4,M002,Neutrophil,20,212,0,strict_clean_fallback
+Egr1,M002,Neutrophil,1,212,0,strict_clean_fallback
+Epha2,M002,Neutrophil,1,212,0,strict_clean_fallback
+Ephb3,M002,Neutrophil,1,212,0,strict_clean_fallback
+F11r,M002,Neutrophil,3,212,0,strict_clean_fallback
+Fgfrl1,M002,Neutrophil,1,212,0,strict_clean_fallback
+Flot1,M002,Neutrophil,2,212,0,strict_clean_fallback
+Gnas,M002,Neutrophil,44,212,0,strict_clean_fallback
+Gpr35,M002,Neutrophil,1,212,0,strict_clean_fallback
+Gtf2i,M002,Neutrophil,1,212,0,strict_clean_fallback
+Tspan12,M002,Neutrophil,5,212,0,strict_clean_fallback
+Abca2,M002,Non-immune cell,3,36,36,same_stratum_ntc
+Adam9,M002,Non-immune cell,2,36,36,same_stratum_ntc
+Add1,M002,Non-immune cell,4,36,36,same_stratum_ntc
+Agrn,M002,Non-immune cell,8,36,36,same_stratum_ntc
+Anxa2,M002,Non-immune cell,80,36,36,same_stratum_ntc
+Atp1b3,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Bex3,M002,Non-immune cell,13,36,36,same_stratum_ntc
+Canx,M002,Non-immune cell,26,36,36,same_stratum_ntc
+Cav1,M002,Non-immune cell,9,36,36,same_stratum_ntc
+Cd74,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Cd9,M002,Non-immune cell,19,36,36,same_stratum_ntc
+Cftr,M002,Non-immune cell,3,36,36,same_stratum_ntc
+Ckb,M002,Non-immune cell,8,36,36,same_stratum_ntc
+Cxcl2,M002,Non-immune cell,23,36,36,same_stratum_ntc
+Dll4,M002,Non-immune cell,101,36,36,same_stratum_ntc
+Dsg2,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Efna1,M002,Non-immune cell,4,36,36,same_stratum_ntc
+Egr1,M002,Non-immune cell,39,36,36,same_stratum_ntc
+Epha1,M002,Non-immune cell,2,36,36,same_stratum_ntc
+Epha2,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Ephb3,M002,Non-immune cell,42,36,36,same_stratum_ntc
+F11r,M002,Non-immune cell,45,36,36,same_stratum_ntc
+Fgfrl1,M002,Non-immune cell,106,36,36,same_stratum_ntc
+Flot1,M002,Non-immune cell,27,36,36,same_stratum_ntc
+Gnas,M002,Non-immune cell,484,36,36,same_stratum_ntc
+Gpr35,M002,Non-immune cell,10,36,36,same_stratum_ntc
+Gtf2i,M002,Non-immune cell,7,36,36,same_stratum_ntc
+Gucy2c,M002,Non-immune cell,2,36,36,same_stratum_ntc
+H1f0,M002,Non-immune cell,5,36,36,same_stratum_ntc
+Ifnar1,M002,Non-immune cell,46,36,36,same_stratum_ntc
+Il6st,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Itgav,M002,Non-immune cell,5,36,36,same_stratum_ntc
+Itgb2,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Lamb3,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Laptm4b,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Ldlr,M002,Non-immune cell,5,36,36,same_stratum_ntc
+Lin7c,M002,Non-immune cell,2,36,36,same_stratum_ntc
+Plscr1,M002,Non-immune cell,4,36,36,same_stratum_ntc
+Psen1,M002,Non-immune cell,2,36,36,same_stratum_ntc
+Tnfrsf11a,M002,Non-immune cell,1,36,36,same_stratum_ntc
+Tspan12,M002,Non-immune cell,71,36,36,same_stratum_ntc
+Add1,M002,T,1,122,4,strict_clean_fallback
+Anxa2,M002,T,2,122,4,strict_clean_fallback
+Atp1b3,M002,T,1,122,4,strict_clean_fallback
+Bex3,M002,T,2,122,4,strict_clean_fallback
+Cav1,M002,T,1,122,4,strict_clean_fallback
+Cd9,M002,T,3,122,4,strict_clean_fallback
+Dll4,M002,T,8,122,4,strict_clean_fallback
+Egr1,M002,T,1,122,4,strict_clean_fallback
+Ephb3,M002,T,1,122,4,strict_clean_fallback
+F11r,M002,T,7,122,4,strict_clean_fallback
+Fgfrl1,M002,T,20,122,4,strict_clean_fallback
+Flot1,M002,T,4,122,4,strict_clean_fallback
+Gnas,M002,T,27,122,4,strict_clean_fallback
+Ifnar1,M002,T,1,122,4,strict_clean_fallback
+Laptm4b,M002,T,1,122,4,strict_clean_fallback
+Ldlr,M002,T,1,122,4,strict_clean_fallback
+Tspan12,M002,T,10,122,4,strict_clean_fallback
+Abca2,M003,B,3,16,16,same_stratum_ntc
+Agrn,M003,B,1,16,16,same_stratum_ntc
+Bex3,M003,B,4,16,16,same_stratum_ntc
+Cd74,M003,B,73,16,16,same_stratum_ntc
+Cftr,M003,B,1,16,16,same_stratum_ntc
+Ckb,M003,B,1,16,16,same_stratum_ntc
+Cxcl2,M003,B,1,16,16,same_stratum_ntc
+Dll4,M003,B,1,16,16,same_stratum_ntc
+Dsg2,M003,B,56,16,16,same_stratum_ntc
+Egr1,M003,B,2,16,16,same_stratum_ntc
+Epha2,M003,B,2,16,16,same_stratum_ntc
+F11r,M003,B,2,16,16,same_stratum_ntc
+Fgfrl1,M003,B,3,16,16,same_stratum_ntc
+Gnas,M003,B,2,16,16,same_stratum_ntc
+Gpr35,M003,B,1,16,16,same_stratum_ntc
+Ifnar1,M003,B,1,16,16,same_stratum_ntc
+Itgb2,M003,B,10,16,16,same_stratum_ntc
+Lamb3,M003,B,1,16,16,same_stratum_ntc
+Lin7c,M003,B,1,16,16,same_stratum_ntc
+Plscr1,M003,B,3,16,16,same_stratum_ntc
+Tnfrsf11a,M003,B,3,16,16,same_stratum_ntc
+Abca2,M003,DC,18,64,64,same_stratum_ntc
+Add1,M003,DC,1,64,64,same_stratum_ntc
+Bex3,M003,DC,20,64,64,same_stratum_ntc
+Cd74,M003,DC,108,64,64,same_stratum_ntc
+Cftr,M003,DC,15,64,64,same_stratum_ntc
+Ckb,M003,DC,7,64,64,same_stratum_ntc
+Cxcl2,M003,DC,4,64,64,same_stratum_ntc
+Dsg2,M003,DC,117,64,64,same_stratum_ntc
+Egr1,M003,DC,13,64,64,same_stratum_ntc
+Epha1,M003,DC,2,64,64,same_stratum_ntc
+Epha2,M003,DC,4,64,64,same_stratum_ntc
+F11r,M003,DC,19,64,64,same_stratum_ntc
+Gnas,M003,DC,2,64,64,same_stratum_ntc
+Gucy2c,M003,DC,15,64,64,same_stratum_ntc
+Itgav,M003,DC,1,64,64,same_stratum_ntc
+Itgb2,M003,DC,69,64,64,same_stratum_ntc
+Lamb3,M003,DC,2,64,64,same_stratum_ntc
+Lin7c,M003,DC,3,64,64,same_stratum_ntc
+Plscr1,M003,DC,19,64,64,same_stratum_ntc
+Psen1,M003,DC,1,64,64,same_stratum_ntc
+Tnfrsf11a,M003,DC,3,64,64,same_stratum_ntc
+Tspan12,M003,DC,2,64,64,same_stratum_ntc
+Abca2,M003,Macrophage,19,82,82,same_stratum_ntc
+Adam9,M003,Macrophage,2,82,82,same_stratum_ntc
+Add1,M003,Macrophage,3,82,82,same_stratum_ntc
+Agrn,M003,Macrophage,2,82,82,same_stratum_ntc
+Anxa2,M003,Macrophage,1,82,82,same_stratum_ntc
+Atp1b3,M003,Macrophage,1,82,82,same_stratum_ntc
+Bex3,M003,Macrophage,33,82,82,same_stratum_ntc
+Cd74,M003,Macrophage,246,82,82,same_stratum_ntc
+Cftr,M003,Macrophage,18,82,82,same_stratum_ntc
+Ckb,M003,Macrophage,30,82,82,same_stratum_ntc
+Cxcl2,M003,Macrophage,6,82,82,same_stratum_ntc
+Dsg2,M003,Macrophage,439,82,82,same_stratum_ntc
+Efna1,M003,Macrophage,1,82,82,same_stratum_ntc
+Egr1,M003,Macrophage,22,82,82,same_stratum_ntc
+Epha1,M003,Macrophage,2,82,82,same_stratum_ntc
+Epha2,M003,Macrophage,9,82,82,same_stratum_ntc
+Ephb3,M003,Macrophage,12,82,82,same_stratum_ntc
+F11r,M003,Macrophage,15,82,82,same_stratum_ntc
+Fgfrl1,M003,Macrophage,3,82,82,same_stratum_ntc
+Flot1,M003,Macrophage,1,82,82,same_stratum_ntc
+Gnas,M003,Macrophage,5,82,82,same_stratum_ntc
+Gpr35,M003,Macrophage,1,82,82,same_stratum_ntc
+Gucy2c,M003,Macrophage,12,82,82,same_stratum_ntc
+Itgav,M003,Macrophage,3,82,82,same_stratum_ntc
+Itgb2,M003,Macrophage,116,82,82,same_stratum_ntc
+Lamb3,M003,Macrophage,9,82,82,same_stratum_ntc
+Laptm4b,M003,Macrophage,2,82,82,same_stratum_ntc
+Lin7c,M003,Macrophage,21,82,82,same_stratum_ntc
+Plscr1,M003,Macrophage,18,82,82,same_stratum_ntc
+Tnfrsf11a,M003,Macrophage,22,82,82,same_stratum_ntc
+Abca2,M003,Mast,3,256,7,strict_clean_fallback
+Bex3,M003,Mast,3,256,7,strict_clean_fallback
+Cd74,M003,Mast,11,256,7,strict_clean_fallback
+Cftr,M003,Mast,1,256,7,strict_clean_fallback
+Ckb,M003,Mast,2,256,7,strict_clean_fallback
+Cxcl2,M003,Mast,1,256,7,strict_clean_fallback
+Dsg2,M003,Mast,17,256,7,strict_clean_fallback
+Egr1,M003,Mast,1,256,7,strict_clean_fallback
+Ephb3,M003,Mast,1,256,7,strict_clean_fallback
+F11r,M003,Mast,1,256,7,strict_clean_fallback
+Fgfrl1,M003,Mast,1,256,7,strict_clean_fallback
+Gnas,M003,Mast,1,256,7,strict_clean_fallback
+H1f0,M003,Mast,1,256,7,strict_clean_fallback
+Itgb2,M003,Mast,10,256,7,strict_clean_fallback
+Lin7c,M003,Mast,1,256,7,strict_clean_fallback
+Plscr1,M003,Mast,1,256,7,strict_clean_fallback
+Abca2,M003,NK,6,14,14,same_stratum_ntc
+Adam9,M003,NK,1,14,14,same_stratum_ntc
+Atp1b3,M003,NK,1,14,14,same_stratum_ntc
+Bex3,M003,NK,8,14,14,same_stratum_ntc
+Cd74,M003,NK,40,14,14,same_stratum_ntc
+Cftr,M003,NK,8,14,14,same_stratum_ntc
+Ckb,M003,NK,1,14,14,same_stratum_ntc
+Cxcl2,M003,NK,3,14,14,same_stratum_ntc
+Dsg2,M003,NK,44,14,14,same_stratum_ntc
+Egr1,M003,NK,1,14,14,same_stratum_ntc
+Epha2,M003,NK,1,14,14,same_stratum_ntc
+Ifnar1,M003,NK,1,14,14,same_stratum_ntc
+Itgav,M003,NK,1,14,14,same_stratum_ntc
+Itgb2,M003,NK,27,14,14,same_stratum_ntc
+Lin7c,M003,NK,1,14,14,same_stratum_ntc
+Plscr1,M003,NK,4,14,14,same_stratum_ntc
+Abca2,M003,Neutrophil,12,69,69,same_stratum_ntc
+Add1,M003,Neutrophil,1,69,69,same_stratum_ntc
+Agrn,M003,Neutrophil,1,69,69,same_stratum_ntc
+Anxa2,M003,Neutrophil,3,69,69,same_stratum_ntc
+Atp1b3,M003,Neutrophil,1,69,69,same_stratum_ntc
+Bex3,M003,Neutrophil,33,69,69,same_stratum_ntc
+Cd74,M003,Neutrophil,116,69,69,same_stratum_ntc
+Cftr,M003,Neutrophil,18,69,69,same_stratum_ntc
+Ckb,M003,Neutrophil,9,69,69,same_stratum_ntc
+Cxcl2,M003,Neutrophil,8,69,69,same_stratum_ntc
+Dll4,M003,Neutrophil,1,69,69,same_stratum_ntc
+Dsg2,M003,Neutrophil,152,69,69,same_stratum_ntc
+Egr1,M003,Neutrophil,3,69,69,same_stratum_ntc
+Epha1,M003,Neutrophil,5,69,69,same_stratum_ntc
+Epha2,M003,Neutrophil,6,69,69,same_stratum_ntc
+Ephb3,M003,Neutrophil,3,69,69,same_stratum_ntc
+F11r,M003,Neutrophil,11,69,69,same_stratum_ntc
+Fgfrl1,M003,Neutrophil,3,69,69,same_stratum_ntc
+Flot1,M003,Neutrophil,1,69,69,same_stratum_ntc
+Gpr35,M003,Neutrophil,1,69,69,same_stratum_ntc
+Gucy2c,M003,Neutrophil,2,69,69,same_stratum_ntc
+Itgav,M003,Neutrophil,1,69,69,same_stratum_ntc
+Itgb2,M003,Neutrophil,54,69,69,same_stratum_ntc
+Lamb3,M003,Neutrophil,1,69,69,same_stratum_ntc
+Laptm4b,M003,Neutrophil,3,69,69,same_stratum_ntc
+Lin7c,M003,Neutrophil,3,69,69,same_stratum_ntc
+Plscr1,M003,Neutrophil,18,69,69,same_stratum_ntc
+Psen1,M003,Neutrophil,1,69,69,same_stratum_ntc
+Tnfrsf11a,M003,Neutrophil,2,69,69,same_stratum_ntc
+Tspan12,M003,Neutrophil,1,69,69,same_stratum_ntc
+Abca2,M003,Non-immune cell,278,654,654,same_stratum_ntc
+Adam9,M003,Non-immune cell,4,654,654,same_stratum_ntc
+Add1,M003,Non-immune cell,25,654,654,same_stratum_ntc
+Agrn,M003,Non-immune cell,15,654,654,same_stratum_ntc
+Anxa2,M003,Non-immune cell,8,654,654,same_stratum_ntc
+Atp1b3,M003,Non-immune cell,12,654,654,same_stratum_ntc
+Bex3,M003,Non-immune cell,169,654,654,same_stratum_ntc
+Canx,M003,Non-immune cell,2,654,654,same_stratum_ntc
+Cav1,M003,Non-immune cell,3,654,654,same_stratum_ntc
+Cd74,M003,Non-immune cell,803,654,654,same_stratum_ntc
+Cd9,M003,Non-immune cell,8,654,654,same_stratum_ntc
+Cftr,M003,Non-immune cell,149,654,654,same_stratum_ntc
+Ckb,M003,Non-immune cell,220,654,654,same_stratum_ntc
+Cxcl2,M003,Non-immune cell,75,654,654,same_stratum_ntc
+Dll4,M003,Non-immune cell,8,654,654,same_stratum_ntc
+Dsg2,M003,Non-immune cell,1902,654,654,same_stratum_ntc
+Efna1,M003,Non-immune cell,5,654,654,same_stratum_ntc
+Egr1,M003,Non-immune cell,320,654,654,same_stratum_ntc
+Epha1,M003,Non-immune cell,45,654,654,same_stratum_ntc
+Epha2,M003,Non-immune cell,24,654,654,same_stratum_ntc
+Ephb3,M003,Non-immune cell,52,654,654,same_stratum_ntc
+F11r,M003,Non-immune cell,161,654,654,same_stratum_ntc
+Fgfrl1,M003,Non-immune cell,50,654,654,same_stratum_ntc
+Flot1,M003,Non-immune cell,7,654,654,same_stratum_ntc
+Gnas,M003,Non-immune cell,52,654,654,same_stratum_ntc
+Gpr35,M003,Non-immune cell,2,654,654,same_stratum_ntc
+Gtf2i,M003,Non-immune cell,1,654,654,same_stratum_ntc
+Gucy2c,M003,Non-immune cell,55,654,654,same_stratum_ntc
+H1f0,M003,Non-immune cell,2,654,654,same_stratum_ntc
+Ifnar1,M003,Non-immune cell,6,654,654,same_stratum_ntc
+Il6st,M003,Non-immune cell,2,654,654,same_stratum_ntc
+Itgav,M003,Non-immune cell,22,654,654,same_stratum_ntc
+Itgb2,M003,Non-immune cell,975,654,654,same_stratum_ntc
+Lamb3,M003,Non-immune cell,17,654,654,same_stratum_ntc
+Laptm4b,M003,Non-immune cell,16,654,654,same_stratum_ntc
+Ldlr,M003,Non-immune cell,3,654,654,same_stratum_ntc
+Lin7c,M003,Non-immune cell,52,654,654,same_stratum_ntc
+Plscr1,M003,Non-immune cell,126,654,654,same_stratum_ntc
+Psen1,M003,Non-immune cell,3,654,654,same_stratum_ntc
+Tnfrsf11a,M003,Non-immune cell,47,654,654,same_stratum_ntc
+Tspan12,M003,Non-immune cell,5,654,654,same_stratum_ntc
+Abca2,M003,T,20,98,98,same_stratum_ntc
+Adam9,M003,T,1,98,98,same_stratum_ntc
+Atp1b3,M003,T,2,98,98,same_stratum_ntc
+Bex3,M003,T,31,98,98,same_stratum_ntc
+Cd74,M003,T,215,98,98,same_stratum_ntc
+Cd9,M003,T,1,98,98,same_stratum_ntc
+Cftr,M003,T,21,98,98,same_stratum_ntc
+Ckb,M003,T,5,98,98,same_stratum_ntc
+Cxcl2,M003,T,7,98,98,same_stratum_ntc
+Dll4,M003,T,1,98,98,same_stratum_ntc
+Dsg2,M003,T,192,98,98,same_stratum_ntc
+Efna1,M003,T,2,98,98,same_stratum_ntc
+Egr1,M003,T,21,98,98,same_stratum_ntc
+Epha1,M003,T,2,98,98,same_stratum_ntc
+Epha2,M003,T,6,98,98,same_stratum_ntc
+Ephb3,M003,T,1,98,98,same_stratum_ntc
+F11r,M003,T,15,98,98,same_stratum_ntc
+Fgfrl1,M003,T,9,98,98,same_stratum_ntc
+Flot1,M003,T,5,98,98,same_stratum_ntc
+Gnas,M003,T,6,98,98,same_stratum_ntc
+Gucy2c,M003,T,6,98,98,same_stratum_ntc
+Ifnar1,M003,T,1,98,98,same_stratum_ntc
+Itgav,M003,T,5,98,98,same_stratum_ntc
+Itgb2,M003,T,187,98,98,same_stratum_ntc
+Lamb3,M003,T,5,98,98,same_stratum_ntc
+Laptm4b,M003,T,1,98,98,same_stratum_ntc
+Lin7c,M003,T,3,98,98,same_stratum_ntc
+Plscr1,M003,T,20,98,98,same_stratum_ntc
+Tnfrsf11a,M003,T,1,98,98,same_stratum_ntc
+Tspan12,M003,T,1,98,98,same_stratum_ntc

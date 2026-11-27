@@ -1,0 +1,36 @@
+{
+  "scope": "matched, capped three-mouse sample, common centers and common locus family in all three graphs",
+  "sampling": "up to six centers per target and 24 NTCs per animal, before evaluating ring support",
+  "ring_support": "at least five guide-negative case receivers and one guide-negative receiver for each matched control",
+  "bounds": {
+    "contact_um": [
+      0.0,
+      25.0
+    ],
+    "paracrine_um": [
+      25.0,
+      80.0
+    ]
+  },
+  "results": [
+    {
+      "graph": "juxtacrine_ring_um",
+      "n_loci": 41,
+      "n_high": 20,
+      "median_split_rho": 0.1279652570316289
+    },
+    {
+      "graph": "knn_15",
+      "n_loci": 41,
+      "n_high": 34,
+      "median_split_rho": 0.20998004610262075
+    },
+    {
+      "graph": "paracrine_ring_um",
+      "n_loci": 41,
+      "n_high": 24,
+      "median_split_rho": 0.14241632009453617
+    }
+  ],
+  "wall_seconds": 71.94077380001545
+}

@@ -1,0 +1,89 @@
+{
+  "task": "T07",
+  "status": "completed",
+  "heldout_mouse": "GSM9659883",
+  "models": [
+    "cellina_mlp",
+    "cellina_gat",
+    "spatialprop_raw"
+  ],
+  "n_output_genes": 28990,
+  "primary_loci": [
+    "Cfap410",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Ndufaf2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Tbk1",
+    "Trem2"
+  ],
+  "supplementary_loci": [
+    "C9orf72",
+    "Cfap410",
+    "Clu",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Olig2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Stk39",
+    "Tbk1",
+    "Trem2"
+  ],
+  "centroid_loci": [
+    "C9orf72",
+    "Cfap410",
+    "Clu",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Lrrk2",
+    "Ndufaf2",
+    "Olig2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Stk39",
+    "Tbk1",
+    "Trem2"
+  ],
+  "Lrrk2_reported": true,
+  "normalizer_scope": "approved full-cohort sqrt(rho_full); Mouse 2-only scoring is a mechanistic diagnostic, not the all-animal primary benchmark",
+  "score_panels": "unchanged frozen T03 discovery panels and weights",
+  "oracle_improvement_tests": [
+    {
+      "model": "cellina_gat",
+      "paired_locus_wilcoxon_two_sided_p": 0.02685546875,
+      "oracle_gain_positive": true
+    },
+    {
+      "model": "cellina_mlp",
+      "paired_locus_wilcoxon_two_sided_p": 0.04248046875,
+      "oracle_gain_positive": true
+    },
+    {
+      "model": "spatialprop_raw",
+      "paired_locus_wilcoxon_two_sided_p": 0.04248046875,
+      "oracle_gain_positive": true
+    },
+    {
+      "model": "spatialprop_tempered",
+      "paired_locus_wilcoxon_two_sided_p": 0.02685546875,
+      "oracle_gain_positive": true
+    }
+  ],
+  "hypothesis_policy": "Report signed measured gains, including unsupported hypotheses; never force improvement"
+}

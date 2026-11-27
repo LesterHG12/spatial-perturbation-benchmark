@@ -1,0 +1,32 @@
+{
+  "task": "T06",
+  "status": "passed",
+  "n_matched_centers": 1807,
+  "n_prediction_loci_including_ntc": 18,
+  "primary_loci": [
+    "Cfap410",
+    "Dpp6",
+    "Fasn",
+    "Flcn",
+    "Gfap",
+    "Ndufaf2",
+    "Rbfox3",
+    "Rraga",
+    "Sh3gl2",
+    "Srf",
+    "Tbk1",
+    "Trem2"
+  ],
+  "extra_diagnostic_locus": "Lrrk2",
+  "n_output_genes": 28990,
+  "n_models": 9,
+  "n_interventions": 3,
+  "all_predictions_out_of_animal": true,
+  "score_gene_panels": "frozen T03 discovery-half Top-200 panels/weights; full-cohort out-of-animal model and true pseudobulks; equal average across panels",
+  "sign_precision": "frozen discovery-half working FDR<0.05 masks, recomputed with the exact T03 delta-method formula",
+  "ceiling_normalization": "rho_model / approved sqrt(rho_full), never clipped; ci_verified_11 is sensitivity only",
+  "null_metric_policy": "Spearman is mathematically undefined for a constant prediction; operational score is zero, explicitly flagged",
+  "response_label_baseline": "systema_pan_centroid is test-derived diagnostic only and cancels exactly under Systema centering",
+  "prediction_aggregation": "mean linear-normalized receiver change anchored to exact T02 matched-control pool means, clipped nonnegative, precision-pooled before log2FC",
+  "primary_evaluation_manifest_sha256_unchanged": "eeee3ed75198531296284ee885b5a54f2ba1624392c8ce8f0fd1f4aedcef411f"
+}

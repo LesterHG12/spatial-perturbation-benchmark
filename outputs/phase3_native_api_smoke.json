@@ -1,0 +1,20 @@
+[
+  {
+    "model": "cellina_mlp",
+    "exact_full_jacobian_parity": true,
+    "input_features": 10,
+    "output_genes": 20
+  },
+  {
+    "model": "cellina_gat",
+    "exact_full_jacobian_parity": true,
+    "input_features": 10,
+    "output_genes": 20
+  },
+  {
+    "model": "spatialprop",
+    "exact_full_jacobian_parity": true,
+    "input_features": 10,
+    "output_genes": 20
+  }
+]

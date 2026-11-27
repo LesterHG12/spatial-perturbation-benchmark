@@ -1,0 +1,9 @@
+{
+  "archive_sha256": "7f480f2a6166d5d3bc695bbcfd377c7556d596fddc5783d178ac8def4e0917f2",
+  "checkpoint_sha256": "6574c6edaf9063fab64da18b792972095fcb21db2db40b94bbd14f4848dd057f",
+  "validation_reconstruction_pearson": 0.984067186849407,
+  "best_epoch": 4,
+  "training_epochs": 20,
+  "verified": "checkpoint code, phase 3 seal, model dimensions and state, feature indices, audits and score tables",
+  "limitation": "receiver deltas were retained on Colab Drive and not replayed or independently rescored locally"
+}

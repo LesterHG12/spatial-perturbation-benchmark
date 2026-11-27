@@ -1,0 +1,51 @@
+{
+  "model": "cellina_mlp",
+  "selected_trial": "lambda_5",
+  "selected_validation": {
+    "epoch": 1,
+    "train_loss": 479.3957525917402,
+    "train_orthogonality": 7.866585828359253,
+    "train_twin_mse": 1.0001228476808575,
+    "val_loss": 3325.731305876628,
+    "val_recon_pearson": 0.9669682730852144,
+    "val_orthogonality": 4.568000793457031
+  },
+  "checkpoint_sha256": "e4e11aa71f298f1b1386960e6bd2b9ae5be1d2acfaa8968ecb4ce91e287d8d1d",
+  "n_centers": 1408,
+  "n_receiver_instances": 19611,
+  "tcis": {
+    "edited_expression_used_as_sender_input": false,
+    "scope": "restricted-panel pilot, excluded loci are non-estimable",
+    "shift_application": "fitted change from the training mean added to matched sender log1p profiles, then clipped at zero",
+    "source_lower_tail": 0,
+    "sanity_gate_locus": "Srf",
+    "sanity_gate_passed": true,
+    "srf_downstream_lr_shift_l2": 0.00020298129659890332,
+    "n_srf_fitted_lr_targets": 19,
+    "fitted_loci": [
+      "Olig2",
+      "Srf"
+    ],
+    "non_estimable_loci": [
+      "C9orf72",
+      "Cfap410",
+      "Clu",
+      "Dpp6",
+      "Fasn",
+      "Flcn",
+      "Gfap",
+      "Lrrk2",
+      "Ndufaf2",
+      "Rbfox3",
+      "Rraga",
+      "Sh3gl2",
+      "Stk39",
+      "Tbk1",
+      "Trem2"
+    ],
+    "pilot_panel_sha256": "f9ff463bf56d6562c717ab1079d1819ae96b9a756268dd6ba7b02daf5672db13"
+  },
+  "raw_coordinates_used_by_model": false,
+  "spectral": "same receiver-level RFF basis and energy ratios as T08",
+  "checkpoint_selection": "fixed penalty for post-hoc diagnostic, subject to clean validation eligibility"
+}

@@ -1,0 +1,9 @@
+{
+  "sample": "Lung_Metastasis_M001",
+  "category": "transcriptome",
+  "portal": "https://spac.pku-genomics.org/#/download",
+  "public_share_id": "5TEnwbik7uk",
+  "file": "filtered_gene_bc_matrix.h5",
+  "bytes": 1298508348,
+  "sha256": "35762e5dc7d2958126091be1e6a7d8382f9685ce3f2b0bb2553938047142f8ab"
+}

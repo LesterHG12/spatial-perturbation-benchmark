@@ -1,0 +1,9 @@
+{
+  "mouse_lr_pairs_filtered": 2762,
+  "mouse_regulon_edges": 43462,
+  "lr_source": "LIANA mouseconsensus; CellChat UniProt extracellular/surface location filter",
+  "orthology": "HCOP >=3 supporting resources; <=5 orthologs; no symbol-case conversion",
+  "collectri_source": "Zenodo 8192729; source->target direction and signed weight preserved",
+  "Lrrk2_outgoing_collectri_edges": 0,
+  "note": "A non-TF lacking outgoing CollecTRI edges must not be given fabricated cis edges."
+}

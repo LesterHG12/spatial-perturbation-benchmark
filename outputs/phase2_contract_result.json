@@ -1,0 +1,7 @@
+{
+  "command": "python verify_pipeline_contracts.py --phase 2 --artifact_dir ./outputs",
+  "exit_code": 0,
+  "stdout": "[PASS] Phase 2 scientific contracts: clean animal-blocked splits, nine models, three interventions, reconstruction >=0.85, zone probes logged.\n[PASS] Pod teardown verified.\n",
+  "stderr": "",
+  "recorded_at_utc": "2026-11-15T07:34:30.595455+00:00"
+}

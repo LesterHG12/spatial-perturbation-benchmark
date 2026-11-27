@@ -1,0 +1,96 @@
+{
+  "fit_mice": [
+    "M001",
+    "M002"
+  ],
+  "heldout_mouse": "M003",
+  "device": "cpu",
+  "clean_training_nodes": 74567,
+  "clean_training_examples_for_modules": 4096,
+  "clean_validation_nodes": 76652,
+  "clean_validation_examples_for_t11_selection": 1024,
+  "evaluation_centers": 226,
+  "high_tier_centers": 162,
+  "receiver_instances": 2335,
+  "collecTRI_sha256": "ee5c06520bb2602f92979f6ed894fc2c180bf289ea5e48de7ab370ef678caf34",
+  "lr_reference_sha256": "34d86352349e200c7796b380c71b2e0de52e5dc57907a2039b8dc099ac5ab806",
+  "macro_graphs": {
+    "M001": {
+      "n_nodes": 9142,
+      "n_landmarks": 384,
+      "spectral_modes": [
+        1.8389779294560856e-09,
+        0.0003067350007631353,
+        0.0006537460921599582,
+        0.001078729343373058,
+        0.001277502962862783,
+        0.0021772651020451885,
+        0.0025401327461147555,
+        0.0029854218069747755,
+        0.003935402397460181,
+        0.0058593021706134195,
+        0.007149459437431056,
+        0.007220740053746338,
+        0.007670721599921625,
+        0.007847935006645745,
+        0.009770816367189102,
+        0.01473209623347484
+      ],
+      "n_directed_edges": 112519
+    },
+    "M002": {
+      "n_nodes": 65425,
+      "n_landmarks": 384,
+      "spectral_modes": [
+        6.167065611901677e-06,
+        0.00018437777410139323,
+        0.0002188802403323618,
+        0.00035302921462352873,
+        0.000504166475011497,
+        0.0005701871341970417,
+        0.0007583912537782532,
+        0.0008488305906698755,
+        0.0011429810864119364,
+        0.0011571594563833604,
+        0.0016280028853235145,
+        0.001665622847559176,
+        0.001671358758199226,
+        0.001723006736871843,
+        0.0018248488553091688,
+        0.001851239021386721
+      ],
+      "n_directed_edges": 882680
+    },
+    "M003": {
+      "n_nodes": 124325,
+      "n_landmarks": 384,
+      "spectral_modes": [
+        5.388003854504917e-09,
+        4.64270528734898e-05,
+        9.322064892483328e-05,
+        0.00016169356980714689,
+        0.00017349305621568585,
+        0.00023065814138804546,
+        0.0002826793601032784,
+        0.0003255708037472128,
+        0.000406070912587754,
+        0.00044863588153497915,
+        0.0005136787138370038,
+        0.0007146058801797428,
+        0.0007978959016897392,
+        0.0008978859246315073,
+        0.0010105970009572337,
+        0.0010920891404427545
+      ],
+      "n_directed_edges": 1663924
+    }
+  },
+  "macro_coordinates": "Euclidean distances only; frozen encoder and decoder weights",
+  "macro_latent": "weighted 16-mode Galerkin graph-Laplacian projection of 75/150 um subtype anchors plus 150 um fractions",
+  "local_twins": 3945,
+  "test_time_mask_channels": 1114,
+  "lr_matching_complexes": 2611,
+  "lr_fitted_complexes": 128,
+  "contrast": "counterfactual versus identically processed wild-type input on the same case ring",
+  "wall_seconds": 121.74156950000906
+}

@@ -1,0 +1,13 @@
+{
+  "n_loci": 41,
+  "modeled_panel_size": 2787,
+  "n_used_expression_rows": 17452,
+  "scope": "41 common checkpoint-addressable high-tier loci; source bins not conditioned on successful trans matching",
+  "method": "tie-corrected van Elteren on library-normalized counts, mouse and published bin label strata",
+  "control_rule": ">=10 same-stratum NTCs, else up to 256 guide-negative >80 um clean bins",
+  "tested_rule": ">=5% detection in case/control union; BH within locus over the fixed modeled panel",
+  "n_target_tested": 24,
+  "n_target_lfc_negative": 25,
+  "n_negative_target_fdr10": 1,
+  "wall_seconds": 34.755233300005784
+}

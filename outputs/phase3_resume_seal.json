@@ -1,0 +1,39 @@
+{
+  "created_at_utc": "2026-11-15T07:46:17.210228+00:00",
+  "phase2_contract_exit_code": 0,
+  "files": {
+    "outputs/phase2_contract_result.json": "bb34cf94df5aa98f9a003c672608e7f6b74c73686559c6d7c77dbdeb6c991f7c",
+    "outputs/phase2_zero_shot_metrics.csv": "ad19f8bf14bbacdefba68a87de031917e0ad7adabf35a12f5b75f8c1b8bd9c27",
+    "outputs/phase2_benchmark_summary.csv": "0ba262b22b22e8a67a068a2c2ee64d709bae9b023a7d6885cee2b78aa177f3fe",
+    "outputs/phase3_primary_checkpoints.json": "1d440a989aef63ef58f643b7fb8062236d2156e8d3dec9eee2c91e225b64a4cb",
+    "outputs/phase3_naive_mouse2_reference.h5": "70c92524b96ef243f4c32086894df74d04c28690d12fc9abd03119f3168280da",
+    "outputs/primary_evaluation_loci.json": "eeee3ed75198531296284ee885b5a54f2ba1624392c8ce8f0fd1f4aedcef411f",
+    "outputs/phase2_split_audit.json": "a3928d294196e38d1b96bb773652da19edfae148d864d9430a1fd2324f70062e",
+    "outputs/phase2_input_audit.json": "7b8984e578592c13f54c9a8ddc66737f6b79fb756ddc383cf786587372f2fd40",
+    "outputs/phase3_input_audit.json": "1934ee4b9ac8ea6e95f411a36550631bf3b413fd814eb76a0ce35e81850eef8f",
+    "outputs/phase1_center_trans_profiles.h5": "6f9eedefee3ddbd5140790aa438bbc2aef09f64110c80cc4c26a5a79d5ec8473",
+    "outputs/phase1_split_half_ceiling.csv": "69516ea59cabc1904e146457fdfe4ed1b4d9d7983d649a1276ff7b1eb17f89f0",
+    "outputs/t03_discovery_gene_panels.csv": "00ab044b6e98db2df82f51bc7770215a04b024d9fd5b2de3e25b7bd9fd94b01e",
+    "data/processed/phase2_input.h5": "08da1ff83eb3845ae7c88484a8a38b766e8590f0a932470731c963930de72ff9",
+    "data/processed/phase3_input.h5": "1327fc22a1395ea69bdbe4df01afba6c9d290248d34aa43093c72e0abf312a1a",
+    "data/processed/phase2_graphs/evaluation.npz": "5de9160f1bca595695367e880d1ff274655ab1a54032a46905b67fbaa7049f6f",
+    "data/processed/phase2_graphs/GSM9659883_val.npz": "c23c1c1642e743707d280cd7ca61f7bebb0584b8285285337bc476438625a351",
+    "outputs/phase2_baselines/GSM9659883.npz": "50ca6f4ddebdebd2ab4f03d20a7f526996646678f4f4e749905b192d63f6fe94",
+    "outputs/phase2_checkpoints/cellina_mlp_GSM9659883.pt": "13699139c4755874893e2033e00af5bd232d6e0b25b4f32718a7b95bbab5a2fd",
+    "outputs/phase2_training/cellina_mlp_GSM9659883_audit.json": "ac8193d1f44beb3e384561d4c8a750a7e2ebe4e7161954a29758ec8fb6836fea",
+    "outputs/phase3_spectral_raw/cellina_mlp_GSM9659883.csv": "0a11c311fda446b734ace8b13be2a8b31a926363feac2023da621237d0672df9",
+    "outputs/phase2_checkpoints/cellina_gat_GSM9659883.pt": "73dcf7df09ff5577d959609df6a3fc25a5f8d31ba2676565085e1eb6d00ebc6e",
+    "outputs/phase2_training/cellina_gat_GSM9659883_audit.json": "709a5af820ef705dc812dd9faca79cb9bfff452904d73cff1d47b2f6fab1a481",
+    "outputs/phase3_spectral_raw/cellina_gat_GSM9659883.csv": "86877e8f191d4026d2decf10d5f027f81cf371fcffd06b4d5c99200e74819576",
+    "outputs/phase2_checkpoints/spatialprop_GSM9659883.pt": "3fb4f29c5ca1a0c6d4a7e502e6223ac1c2c25069746adb12d6cf78b8abba84bb",
+    "outputs/phase2_training/spatialprop_GSM9659883_audit.json": "72a72b09f306428626a7b0beba78ca399d4262b7bbaac633bf727aa2b72a2f2a",
+    "outputs/phase3_spectral_raw/spatialprop_GSM9659883.csv": "df5441084553ec8c75628102f14bc219bfb4b8d694de280399f27cf53f746bbe"
+  },
+  "original_naive_prediction_sources": {
+    "outputs/phase2_receiver_deltas/cellina_mlp_GSM9659883.h5": "c8dbacebf32192be08eed5ca93a6305a9e7ccfbe9c610f830df4fa052492ae94",
+    "outputs/phase2_receiver_deltas/cellina_gat_GSM9659883.h5": "cabb7ae32610b588c1580cb0648160eef1dbcdb60d4dae0f592c384370671e4d",
+    "outputs/phase2_receiver_deltas/spatialprop_GSM9659883.h5": "4a71b735f5f8d24242ce49cae7183fd6758bff7ee0cce9a20753be8dc1305665"
+  },
+  "all_nine_checkpoints_retained_locally": true,
+  "policy": "Phase 3-only resumption. Original GPU predictions are pooled on CPU without inference; models, truth, frozen panels and control splits are unchanged."
+}

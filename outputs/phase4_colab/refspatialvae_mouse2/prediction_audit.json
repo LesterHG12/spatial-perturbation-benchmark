@@ -1,0 +1,59 @@
+{
+  "task": "T10_reference_prediction",
+  "model": "refspatialvae",
+  "heldout_mouse": "GSM9659883",
+  "n_case_centers": 1408,
+  "n_receiver_instances": 19611,
+  "n_output_genes": 28990,
+  "state_audit": {
+    "edited_expression_used_as_sender_input": false,
+    "scope": "restricted-panel pilot, excluded loci are non-estimable",
+    "shift_application": "fitted change from the training mean added to matched sender log1p profiles, then clipped at zero",
+    "source_lower_tail": 0,
+    "sanity_gate_locus": "Srf",
+    "sanity_gate_passed": true,
+    "srf_downstream_lr_shift_l2": 0.00020298129659890332,
+    "n_srf_fitted_lr_targets": 19,
+    "fitted_loci": [
+      "Olig2",
+      "Srf"
+    ],
+    "non_estimable_loci": [
+      "C9orf72",
+      "Cfap410",
+      "Clu",
+      "Dpp6",
+      "Fasn",
+      "Flcn",
+      "Gfap",
+      "Lrrk2",
+      "Ndufaf2",
+      "Rbfox3",
+      "Rraga",
+      "Sh3gl2",
+      "Stk39",
+      "Tbk1",
+      "Trem2"
+    ],
+    "pilot_panel_sha256": "f9ff463bf56d6562c717ab1079d1819ae96b9a756268dd6ba7b02daf5672db13"
+  },
+  "prediction_units": "mean change in linear-normalized receiver expression; downstream pooling anchored to the exact T02 matched control receiver means",
+  "posterior_policy": "deterministic posterior means, identical factual/counterfactual receiver state and library",
+  "spatialprop_tempering": null,
+  "Lrrk2_centers_predicted": 17,
+  "all_17_targeting_loci_predicted": true,
+  "elapsed_seconds": 42.15869426727295,
+  "output": "/content/drive/MyDrive/spatial-phase3/phase4/refspatialvae_mouse2/refspatialvae_GSM9659883.h5",
+  "checkpoint_epoch": 4,
+  "checkpoint_run_id": {
+    "heldout_mouse": "GSM9659883",
+    "batch_size": 256,
+    "seal_sha256": "d6452adc005f6c755704b18d9d0c31fd4af81303add0a4afdc6ae183743d4275",
+    "code_sha256": {
+      "ref_spatial_vae.py": "794a46f4cc14970b05b7b3c9d4b3e8ef749a6f08dbc4d7383b8fcb60d0328a7c",
+      "train_ref_spatial_vae.py": "3038a9d15845ab987fb7d775cddd1451564081f327b2fb4752fc7d8baa7ea1f2",
+      "phase2_runtime.py": "4e81e9f0c7c383e66331bd821ef9d56397ae20f002343948373db3cd9a3aca60",
+      "t05_train_observational_models.py": "73381a36f2976b23c39e852c376b19de640f9f144f9c854195ddb656078cd31f"
+    }
+  }
+}

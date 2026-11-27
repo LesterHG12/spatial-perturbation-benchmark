@@ -1,0 +1,51 @@
+{
+  "task": "T05_reference_for_T10",
+  "model": "refspatialvae",
+  "heldout_mouse": "GSM9659883",
+  "status": "passed",
+  "validation": {
+    "val_loss": 3230.0003979364183,
+    "val_recon_pearson": 0.984067186849407,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.4338924000684068,
+    "n_validation_cells": 77816
+  },
+  "quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "training_sanity_rule": "aggregate full-gene validation reconstruction Pearson >= 0.85; zone probe is non-gating",
+  "run_id": {
+    "heldout_mouse": "GSM9659883",
+    "batch_size": 256,
+    "seal_sha256": "d6452adc005f6c755704b18d9d0c31fd4af81303add0a4afdc6ae183743d4275",
+    "code_sha256": {
+      "ref_spatial_vae.py": "794a46f4cc14970b05b7b3c9d4b3e8ef749a6f08dbc4d7383b8fcb60d0328a7c",
+      "train_ref_spatial_vae.py": "3038a9d15845ab987fb7d775cddd1451564081f327b2fb4752fc7d8baa7ea1f2",
+      "phase2_runtime.py": "4e81e9f0c7c383e66331bd821ef9d56397ae20f002343948373db3cd9a3aca60",
+      "t05_train_observational_models.py": "73381a36f2976b23c39e852c376b19de640f9f144f9c854195ddb656078cd31f"
+    }
+  },
+  "zone_probe_is_gating": false,
+  "probe": {
+    "metric": "resolved-zone balanced accuracy; linear probes fit to train_ctrl, evaluated on val_ctrl",
+    "z_balanced_accuracy": 0.6027561535344929,
+    "zs_balanced_accuracy": 0.8486771606419719,
+    "relative_zone_accuracy_drop": 0.2897697952911269,
+    "train_probe_cells": 18035,
+    "val_probe_cells": 13445
+  },
+  "diagnostic_flags": {
+    "zone_probe_drop_ge_40pct": false
+  },
+  "best_epoch": 4,
+  "epochs_run": 20,
+  "checkpoint": "/content/drive/MyDrive/spatial-phase3/phase4/refspatialvae_mouse2/refspatialvae_GSM9659883.pt",
+  "train_cells": 96300,
+  "validation_cells": 77816,
+  "train_targeting_cells": 0,
+  "train_graph_nodes_all_clean": true,
+  "validation_use": "clean control loss for early stopping and reconstruction check",
+  "architecture": "one-hop mean graph pooling, independent 32D z and 16D s encoders, full-gene NB decoder",
+  "precision": "FP32",
+  "macro_basis_in_vanilla": false
+}

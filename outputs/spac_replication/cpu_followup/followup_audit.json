@@ -1,0 +1,95 @@
+{
+  "status": "focused_frozen_cpu_diagnostics_complete",
+  "n_loci": 41,
+  "cis": {
+    "n_loci": 41,
+    "modeled_panel_size": 2787,
+    "n_used_expression_rows": 17452,
+    "scope": "41 common checkpoint-addressable high-tier loci; source bins not conditioned on successful trans matching",
+    "method": "tie-corrected van Elteren on library-normalized counts, mouse and published bin label strata",
+    "control_rule": ">=10 same-stratum NTCs, else up to 256 guide-negative >80 um clean bins",
+    "tested_rule": ">=5% detection in case/control union; BH within locus over the fixed modeled panel",
+    "n_target_tested": 24,
+    "n_target_lfc_negative": 25,
+    "n_negative_target_fdr10": 1,
+    "wall_seconds": 34.755233300005784,
+    "n_tested_target_lfc_negative": 15
+  },
+  "multiring": {
+    "scope": "matched, capped three-mouse sample, common centers and common locus family in all three graphs",
+    "sampling": "up to six centers per target and 24 NTCs per animal, before evaluating ring support",
+    "ring_support": "at least five guide-negative case receivers and one guide-negative receiver for each matched control",
+    "bounds": {
+      "contact_um": [
+        0.0,
+        25.0
+      ],
+      "paracrine_um": [
+        25.0,
+        80.0
+      ]
+    },
+    "results": [
+      {
+        "graph": "juxtacrine_ring_um",
+        "n_loci": 41,
+        "n_high": 20,
+        "median_split_rho": 0.1279652570316289
+      },
+      {
+        "graph": "knn_15",
+        "n_loci": 41,
+        "n_high": 34,
+        "median_split_rho": 0.20998004610262075
+      },
+      {
+        "graph": "paracrine_ring_um",
+        "n_loci": 41,
+        "n_high": 24,
+        "median_split_rho": 0.14241632009453617
+      }
+    ],
+    "wall_seconds": 71.94077380001545
+  },
+  "spectral": [
+    {
+      "model": "cellina_mlp",
+      "wall_seconds": 51.19268730000476,
+      "n_genes": 17257,
+      "scope": "same 41 loci and previously sampled M003 centers; exact ring means",
+      "centering": "Subtract gene and spatial-feature means separately within each locus",
+      "permutation": "Shuffle center positions only within their locus; preserve receiver rings and outcome rows",
+      "pooling": "Energy is pooled across locus-centered rows; stronger ring shifts contribute more"
+    },
+    {
+      "model": "cellina_gat",
+      "wall_seconds": 81.70021849998739,
+      "n_genes": 17257,
+      "scope": "same 41 loci and previously sampled M003 centers; exact ring means",
+      "centering": "Subtract gene and spatial-feature means separately within each locus",
+      "permutation": "Shuffle center positions only within their locus; preserve receiver rings and outcome rows",
+      "pooling": "Energy is pooled across locus-centered rows; stronger ring shifts contribute more"
+    },
+    {
+      "model": "refspatialvae",
+      "wall_seconds": 31.80580109998118,
+      "n_genes": 17257,
+      "scope": "same 41 loci and previously sampled M003 centers; exact ring means",
+      "centering": "Subtract gene and spatial-feature means separately within each locus",
+      "permutation": "Shuffle center positions only within their locus; preserve receiver rings and outcome rows",
+      "pooling": "Energy is pooled across locus-centered rows; stronger ring shifts contribute more"
+    }
+  ],
+  "jacobian": {
+    "device": "cpu",
+    "mouse": "M003",
+    "exact_per_edge": true,
+    "edges_per_model": 96,
+    "sampling": "uniform over guide-negative clean receivers with a clean 15-NN edge; one random sender per receiver",
+    "fixed": "receiver RNA and library, graph topology, frozen checkpoint parameters, and absent assay features",
+    "scope": "native unmasked models; exact Jacobian Gram contraction on the common expressed output axis",
+    "min_endpoint_target_distance_um": 80.39900496896712,
+    "wall_seconds": 46.077146299998276
+  },
+  "T10_lock_verified": true
+}

@@ -1,0 +1,9 @@
+{
+  "sample": "Lung_Metastasis_M001",
+  "category": "annotation",
+  "portal": "https://spac.pku-genomics.org/#/download",
+  "public_share_id": "DpkYZv6erGo",
+  "file": "lm992_cell_annotated.csv",
+  "bytes": 7360109,
+  "sha256": "cc5a250811211af1e12c0399bb3ef2205b4042f60302b8b59c6b9fe6c5dba46f"
+}

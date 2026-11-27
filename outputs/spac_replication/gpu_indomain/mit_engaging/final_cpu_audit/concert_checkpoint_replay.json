@@ -1,0 +1,8 @@
+{
+  "cpu_archived_directed_delta_correlation": 0.9990808447953758,
+  "sign_agreement_abs_delta_above_0p001": 1.0,
+  "n_sign_entries": 454506,
+  "n_centers": 226,
+  "ntc_max_abs": 0.0,
+  "cpu_seconds": 4.033158100035507
+}

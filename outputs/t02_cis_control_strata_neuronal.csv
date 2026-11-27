@@ -1,0 +1,9 @@
+locus,mouse_id,cell_type,n_cases,n_controls,n_safe_available,control_source
+Lrrk2_neuronal,GSM8449354,CA3_Pyr,1,3094,2,clean_control_fallback
+Lrrk2_neuronal,GSM8449354,Interneuron,1,5766,1,clean_control_fallback
+Lrrk2_neuronal,GSM9659883,CA1_Pyr,2,1401,6,clean_control_fallback
+Lrrk2_neuronal,GSM9659883,CA3_Pyr,14,46,46,safe_harbour
+Lrrk2_neuronal,GSM9659883,DG_Granule,2,1027,3,clean_control_fallback
+Lrrk2_neuronal,GSM9659883,Interneuron,7,13,13,safe_harbour
+Lrrk2_neuronal,GSM9659884,CA3_Pyr,2,4867,3,clean_control_fallback
+Lrrk2_neuronal,GSM9659884,Interneuron,1,7102,1,clean_control_fallback

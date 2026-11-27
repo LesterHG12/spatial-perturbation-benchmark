@@ -1,0 +1,210 @@
+{
+  "device": "cpu",
+  "heldout_mouse": "GSM9659883",
+  "architectures": [
+    "cellina_mlp",
+    "cellina_gat",
+    "refspatialvae"
+  ],
+  "T10_locked_sha256": {
+    "outputs/phase4_cpu_audits/t10_broad_ridge.csv": "b5923f8751ceea2dd1a46ea389735237411df0976090b55cb1c06c73e03b6c21",
+    "outputs/phase4_cpu_audits/t10_cis_validation.csv": "9521c105d820189ed30c26fe4788a40db9f1fb37e6274b4e37a05bf9b748100d",
+    "outputs/phase4_cpu_audits/t10_broad_trans_pairs.csv": "0f9f1285fd490e79d02710d3fb44c17d613615e445bed468ffba5935519a9664",
+    "outputs/phase4_colab/pilot_results/t10_pilot_fit.npz": "65c8dc3871e1be1a53922a156a7efc3c263dced9f9ed63dae13d18b165284e25"
+  },
+  "discovery_panel_mice": [
+    "GSM8449354",
+    "GSM9659884"
+  ],
+  "scoring_expressed_genes": 25556,
+  "r_ceil_scope": "original continuity ceiling; independent correlations are reported without ceiling normalization",
+  "I_g": "within-subtype WT expression variance times RMS covariance with non-self LIANA ligands; 2x factor for supported TFs is a sensitivity",
+  "T12b_scope": "Cellina MLP and RefSpatialVAE, on saved T11 backbones",
+  "cross_tissue_replication": {
+    "status": "matched_lung_reference_and_frozen_transfer_complete",
+    "expected_path": "data/raw/spac_seq.h5ad",
+    "audit_path": "outputs/spac_replication/completion_audit.json",
+    "full_within_tissue_ladder_complete": false,
+    "covered_by_hippocampal_contract": false
+  },
+  "timings": {
+    "cellina_mlp": {
+      "device": "cpu",
+      "forward_seconds": 133.8963136000093,
+      "wall_seconds": 152.2213109000004,
+      "models": {
+        "vanilla": "13699139c4755874893e2033e00af5bd232d6e0b25b4f32718a7b95bbab5a2fd",
+        "t11": "74b85ef977f4be9bab8a0f6b616fb70e2b520a724425c898206bc8af8c63129c"
+      },
+      "broad_tcis_fit_sha256": "b5923f8751ceea2dd1a46ea389735237411df0976090b55cb1c06c73e03b6c21",
+      "fitted_cis_loci": [
+        "Cfap410",
+        "Dpp6",
+        "Fasn",
+        "Flcn",
+        "Gfap",
+        "Lrrk2",
+        "Ndufaf2",
+        "Olig2",
+        "Rbfox3",
+        "Rraga",
+        "Sh3gl2",
+        "Srf",
+        "Tbk1",
+        "Trem2"
+      ],
+      "t12a_mask_gene_count": 1130,
+      "available_complex_pairs": 2648,
+      "t12b_channels": 128,
+      "receiver_gate": "train subtype receptor mean smoothed with three nearest training subtype profiles",
+      "gat_gate": null,
+      "gradient_sar": {
+        "lr_only_structural_fraction_if_nonzero": 1.0,
+        "scope": "fixed intrinsic receiver state and fixed subtype; excluded columns removed upstream of every spatial path",
+        "oracle_inside_mask_equality_verified": true
+      },
+      "adapter": {
+        "device": "cpu",
+        "model": "cellina_mlp",
+        "backbone": "t11",
+        "train_examples": 10000,
+        "train_mice": [
+          "GSM8449354",
+          "GSM9659884"
+        ],
+        "history": [
+          {
+            "epoch": 1,
+            "normalized_mse": 0.9945385365546504
+          },
+          {
+            "epoch": 2,
+            "normalized_mse": 0.7815703455405899
+          },
+          {
+            "epoch": 3,
+            "normalized_mse": 0.7751054220561739
+          }
+        ],
+        "paired_channels": 128,
+        "fit_seconds": 0.5579008999920916,
+        "wall_seconds": 21.50465710001299,
+        "initial_contact_pairs": 38,
+        "learned_length_um_range": [
+          13.07588005065918,
+          52.513999938964844
+        ],
+        "target": "train_ctrl frozen spatial posterior mean; z and decoder remain frozen",
+        "residual": "L1-penalized receptor-gated LR channels",
+        "checkpoint_sha256": "74b85ef977f4be9bab8a0f6b616fb70e2b520a724425c898206bc8af8c63129c"
+      }
+    },
+    "cellina_gat": {
+      "device": "cpu",
+      "forward_seconds": 250.52968999999575,
+      "wall_seconds": 264.75064720000955,
+      "models": {
+        "vanilla": "73dcf7df09ff5577d959609df6a3fc25a5f8d31ba2676565085e1eb6d00ebc6e",
+        "t11": "05fa1b5ce0c876f146fbfb4cbd53d237a4fdfd4454a5e8aa4b95ef81ee89917b"
+      },
+      "broad_tcis_fit_sha256": "b5923f8751ceea2dd1a46ea389735237411df0976090b55cb1c06c73e03b6c21",
+      "fitted_cis_loci": [
+        "Cfap410",
+        "Dpp6",
+        "Fasn",
+        "Flcn",
+        "Gfap",
+        "Lrrk2",
+        "Ndufaf2",
+        "Olig2",
+        "Rbfox3",
+        "Rraga",
+        "Sh3gl2",
+        "Srf",
+        "Tbk1",
+        "Trem2"
+      ],
+      "t12a_mask_gene_count": 1130,
+      "available_complex_pairs": 2648,
+      "t12b_channels": 0,
+      "receiver_gate": "train subtype receptor mean smoothed with three nearest training subtype profiles",
+      "gat_gate": "one gate per root applied throughout its two-hop subgraph",
+      "gradient_sar": {
+        "lr_only_structural_fraction_if_nonzero": 1.0,
+        "scope": "fixed intrinsic receiver state and fixed subtype; excluded columns removed upstream of every spatial path",
+        "oracle_inside_mask_equality_verified": true
+      }
+    },
+    "refspatialvae": {
+      "device": "cpu",
+      "forward_seconds": 91.6439926000021,
+      "wall_seconds": 104.44912449998083,
+      "models": {
+        "vanilla": "6574c6edaf9063fab64da18b792972095fcb21db2db40b94bbd14f4848dd057f",
+        "t11": "99e80f2481f3264e6f5237f7254c55b32c38d5babaa478955b7ec602fb086955"
+      },
+      "broad_tcis_fit_sha256": "b5923f8751ceea2dd1a46ea389735237411df0976090b55cb1c06c73e03b6c21",
+      "fitted_cis_loci": [
+        "Cfap410",
+        "Dpp6",
+        "Fasn",
+        "Flcn",
+        "Gfap",
+        "Lrrk2",
+        "Ndufaf2",
+        "Olig2",
+        "Rbfox3",
+        "Rraga",
+        "Sh3gl2",
+        "Srf",
+        "Tbk1",
+        "Trem2"
+      ],
+      "t12a_mask_gene_count": 1130,
+      "available_complex_pairs": 2648,
+      "t12b_channels": 128,
+      "receiver_gate": "train subtype receptor mean smoothed with three nearest training subtype profiles",
+      "gat_gate": null,
+      "gradient_sar": {
+        "lr_only_structural_fraction_if_nonzero": 1.0,
+        "scope": "fixed intrinsic receiver state and fixed subtype; excluded columns removed upstream of every spatial path",
+        "oracle_inside_mask_equality_verified": true
+      },
+      "adapter": {
+        "device": "cpu",
+        "model": "refspatialvae",
+        "backbone": "t11",
+        "train_examples": 10000,
+        "train_mice": [
+          "GSM8449354",
+          "GSM9659884"
+        ],
+        "history": [
+          {
+            "epoch": 1,
+            "normalized_mse": 1.0906456275076806
+          },
+          {
+            "epoch": 2,
+            "normalized_mse": 0.9106668275368365
+          },
+          {
+            "epoch": 3,
+            "normalized_mse": 0.9109228721147851
+          }
+        ],
+        "paired_channels": 128,
+        "fit_seconds": 0.5309494999819435,
+        "wall_seconds": 15.79538739999407,
+        "initial_contact_pairs": 38,
+        "learned_length_um_range": [
+          12.435469627380371,
+          50.89531707763672
+        ],
+        "target": "train_ctrl frozen spatial posterior mean; z and decoder remain frozen",
+        "residual": "L1-penalized receptor-gated LR channels",
+        "checkpoint_sha256": "99e80f2481f3264e6f5237f7254c55b32c38d5babaa478955b7ec602fb086955"
+      }
+    }
+  }
+}

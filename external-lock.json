@@ -1,0 +1,26 @@
+{
+  "Banksy_py": {
+    "url": "https://github.com/prabhakarlab/Banksy_py.git",
+    "rev": "9278996c39e376277d57ef95278000447ba6c57c"
+  },
+  "CausalInteractionBench": {
+    "url": "https://github.com/sunericd/CausalInteractionBench.git",
+    "rev": "df8b293ca8d6ee1c25579ff7e2dbf68cff162d57"
+  },
+  "cellina": {
+    "url": "https://github.com/PMBio/cellina.git",
+    "rev": "add4da9f2a580cd2301037eae0b5e0caeeb197e7"
+  },
+  "CONCERT": {
+    "url": "https://github.com/mims-harvard/CONCERT.git",
+    "rev": "52d6ab560361fed2016ad8257a44a6b4a14e427b"
+  },
+  "spatial-prop": {
+    "url": "https://github.com/abuendia/spatial-prop.git",
+    "rev": "6a81e05acf84d31235e446b022922f77040d8c4a"
+  },
+  "spatialperturbseq": {
+    "url": "https://github.com/kimberle9/spatialperturbseq.git",
+    "rev": "86d283ff703b45fd1f2862ae4d42555150e06cbe"
+  }
+}

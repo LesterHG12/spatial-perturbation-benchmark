@@ -1,0 +1,205 @@
+locus,model,intervention,receiver_pool,spearman_de_weighted,ceiling_normalized_score,r_ceil_full,cohort
+Cfap410,vanilla_cellina,hard_zero,Glial,-0.2877321641940696,-0.4421283966711025,0.6507886993020093,all-animal LOMO
+Dpp6,vanilla_cellina,hard_zero,All,0.4445922259359749,0.6964068550696194,0.6384087443991764,all-animal LOMO
+Fasn,vanilla_cellina,hard_zero,All,0.450297692349094,0.8369651965664475,0.5380124456744295,all-animal LOMO
+Flcn,vanilla_cellina,hard_zero,All,0.460673658450154,0.6545664155209212,0.703784440397141,all-animal LOMO
+Gfap,vanilla_cellina,hard_zero,Neuronal,0.1421809516766077,0.2792498694785351,0.5091531535614081,all-animal LOMO
+Ndufaf2,vanilla_cellina,hard_zero,All,0.6667681786553837,0.95632082497825,0.6972222723169793,all-animal LOMO
+Rbfox3,vanilla_cellina,hard_zero,All,0.4479871820544491,0.792823152007171,0.5650531028518667,all-animal LOMO
+Rraga,vanilla_cellina,hard_zero,All,0.5547418658465771,0.9128492111584732,0.6077037248491113,all-animal LOMO
+Sh3gl2,vanilla_cellina,hard_zero,Neuronal,-0.0496416173107527,-0.0943926363822328,0.525905613121498,all-animal LOMO
+Srf,vanilla_cellina,hard_zero,Neuronal,0.4353682854503407,0.7005634504601275,0.6214544666359519,all-animal LOMO
+Tbk1,vanilla_cellina,hard_zero,Neuronal,0.4551428155626589,0.6804546543914907,0.6688804501891149,all-animal LOMO
+Trem2,vanilla_cellina,hard_zero,Neuronal,0.3228942550257812,0.5754946024476738,0.5610726037263574,all-animal LOMO
+Cfap410,vanilla_cellina_gat,hard_zero,Glial,-0.2339540332679327,-0.359493078965347,0.6507886993020093,all-animal LOMO
+Dpp6,vanilla_cellina_gat,hard_zero,All,0.5105842530759986,0.7997764090097531,0.6384087443991764,all-animal LOMO
+Fasn,vanilla_cellina_gat,hard_zero,All,0.332354048859383,0.6177441647149224,0.5380124456744295,all-animal LOMO
+Flcn,vanilla_cellina_gat,hard_zero,All,0.4243551945973218,0.602961887531729,0.703784440397141,all-animal LOMO
+Gfap,vanilla_cellina_gat,hard_zero,Neuronal,0.3321744887833396,0.6524058359647901,0.5091531535614081,all-animal LOMO
+Ndufaf2,vanilla_cellina_gat,hard_zero,All,0.5916468028601485,0.848577026798087,0.6972222723169793,all-animal LOMO
+Rbfox3,vanilla_cellina_gat,hard_zero,All,0.4885386616505431,0.8645889371898866,0.5650531028518667,all-animal LOMO
+Rraga,vanilla_cellina_gat,hard_zero,All,0.6707580600138315,1.1037583489888534,0.6077037248491113,all-animal LOMO
+Sh3gl2,vanilla_cellina_gat,hard_zero,Neuronal,0.6226288098186604,1.1839174070097191,0.525905613121498,all-animal LOMO
+Srf,vanilla_cellina_gat,hard_zero,Neuronal,0.4996973471447485,0.8040771673099443,0.6214544666359519,all-animal LOMO
+Tbk1,vanilla_cellina_gat,hard_zero,Neuronal,0.5614848002093812,0.8394396936711644,0.6688804501891149,all-animal LOMO
+Trem2,vanilla_cellina_gat,hard_zero,Neuronal,0.2080943224210679,0.3708866215156682,0.5610726037263574,all-animal LOMO
+Cfap410,global_mean,hard_zero,Glial,0.0,0.0,0.6507886993020093,all-animal LOMO
+Dpp6,global_mean,hard_zero,All,0.0,0.0,0.6384087443991764,all-animal LOMO
+Fasn,global_mean,hard_zero,All,0.0,0.0,0.5380124456744295,all-animal LOMO
+Flcn,global_mean,hard_zero,All,0.0,0.0,0.703784440397141,all-animal LOMO
+Gfap,global_mean,hard_zero,Neuronal,0.0,0.0,0.5091531535614081,all-animal LOMO
+Ndufaf2,global_mean,hard_zero,All,0.0,0.0,0.6972222723169793,all-animal LOMO
+Rbfox3,global_mean,hard_zero,All,0.0,0.0,0.5650531028518667,all-animal LOMO
+Rraga,global_mean,hard_zero,All,0.0,0.0,0.6077037248491113,all-animal LOMO
+Sh3gl2,global_mean,hard_zero,Neuronal,0.0,0.0,0.525905613121498,all-animal LOMO
+Srf,global_mean,hard_zero,Neuronal,0.0,0.0,0.6214544666359519,all-animal LOMO
+Tbk1,global_mean,hard_zero,Neuronal,0.0,0.0,0.6688804501891149,all-animal LOMO
+Trem2,global_mean,hard_zero,Neuronal,0.0,0.0,0.5610726037263574,all-animal LOMO
+Cfap410,receiver_type_mean,hard_zero,Glial,0.0,0.0,0.6507886993020093,all-animal LOMO
+Dpp6,receiver_type_mean,hard_zero,All,0.0,0.0,0.6384087443991764,all-animal LOMO
+Fasn,receiver_type_mean,hard_zero,All,0.0,0.0,0.5380124456744295,all-animal LOMO
+Flcn,receiver_type_mean,hard_zero,All,0.0,0.0,0.703784440397141,all-animal LOMO
+Gfap,receiver_type_mean,hard_zero,Neuronal,0.0,0.0,0.5091531535614081,all-animal LOMO
+Ndufaf2,receiver_type_mean,hard_zero,All,0.0,0.0,0.6972222723169793,all-animal LOMO
+Rbfox3,receiver_type_mean,hard_zero,All,0.0,0.0,0.5650531028518667,all-animal LOMO
+Rraga,receiver_type_mean,hard_zero,All,0.0,0.0,0.6077037248491113,all-animal LOMO
+Sh3gl2,receiver_type_mean,hard_zero,Neuronal,0.0,0.0,0.525905613121498,all-animal LOMO
+Srf,receiver_type_mean,hard_zero,Neuronal,0.0,0.0,0.6214544666359519,all-animal LOMO
+Tbk1,receiver_type_mean,hard_zero,Neuronal,0.0,0.0,0.6688804501891149,all-animal LOMO
+Trem2,receiver_type_mean,hard_zero,Neuronal,0.0,0.0,0.5610726037263574,all-animal LOMO
+Cfap410,systema_pan_centroid,hard_zero,Glial,0.0,0.0,0.6507886993020093,all-animal LOMO
+Dpp6,systema_pan_centroid,hard_zero,All,0.0,0.0,0.6384087443991764,all-animal LOMO
+Fasn,systema_pan_centroid,hard_zero,All,0.0,0.0,0.5380124456744295,all-animal LOMO
+Flcn,systema_pan_centroid,hard_zero,All,0.0,0.0,0.703784440397141,all-animal LOMO
+Gfap,systema_pan_centroid,hard_zero,Neuronal,0.0,0.0,0.5091531535614081,all-animal LOMO
+Ndufaf2,systema_pan_centroid,hard_zero,All,0.0,0.0,0.6972222723169793,all-animal LOMO
+Rbfox3,systema_pan_centroid,hard_zero,All,0.0,0.0,0.5650531028518667,all-animal LOMO
+Rraga,systema_pan_centroid,hard_zero,All,0.0,0.0,0.6077037248491113,all-animal LOMO
+Sh3gl2,systema_pan_centroid,hard_zero,Neuronal,0.0,0.0,0.525905613121498,all-animal LOMO
+Srf,systema_pan_centroid,hard_zero,Neuronal,0.0,0.0,0.6214544666359519,all-animal LOMO
+Tbk1,systema_pan_centroid,hard_zero,Neuronal,0.0,0.0,0.6688804501891149,all-animal LOMO
+Trem2,systema_pan_centroid,hard_zero,Neuronal,0.0,0.0,0.5610726037263574,all-animal LOMO
+Cfap410,linear_ncem,hard_zero,Glial,0.0,0.0,0.6507886993020093,all-animal LOMO
+Dpp6,linear_ncem,hard_zero,All,0.0,0.0,0.6384087443991764,all-animal LOMO
+Fasn,linear_ncem,hard_zero,All,0.0,0.0,0.5380124456744295,all-animal LOMO
+Flcn,linear_ncem,hard_zero,All,0.0,0.0,0.703784440397141,all-animal LOMO
+Gfap,linear_ncem,hard_zero,Neuronal,0.0,0.0,0.5091531535614081,all-animal LOMO
+Ndufaf2,linear_ncem,hard_zero,All,0.0,0.0,0.6972222723169793,all-animal LOMO
+Rbfox3,linear_ncem,hard_zero,All,0.0,0.0,0.5650531028518667,all-animal LOMO
+Rraga,linear_ncem,hard_zero,All,0.0,0.0,0.6077037248491113,all-animal LOMO
+Sh3gl2,linear_ncem,hard_zero,Neuronal,0.0,0.0,0.525905613121498,all-animal LOMO
+Srf,linear_ncem,hard_zero,Neuronal,0.0,0.0,0.6214544666359519,all-animal LOMO
+Tbk1,linear_ncem,hard_zero,Neuronal,0.0,0.0,0.6688804501891149,all-animal LOMO
+Trem2,linear_ncem,hard_zero,Neuronal,0.0,0.0,0.5610726037263574,all-animal LOMO
+Dpp6,cellina_mlp,oracle_full,All,0.7058286052605279,1.1056061049489574,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,cellina_mlp,oracle_full,All,0.6471260265922196,1.2028086558128035,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,cellina_mlp,oracle_full,All,0.763817402050137,1.085300211552162,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,cellina_mlp,oracle_full,All,0.61179429222028,0.8774738222105145,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,cellina_mlp,oracle_full,All,0.6180443757723819,1.0937810493439717,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,cellina_mlp,oracle_full,All,0.7274618018315463,1.1970665508297982,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,cellina_mlp,oracle_secretome_surfaceome,All,0.6244006923550033,0.9780578631369524,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,cellina_mlp,oracle_secretome_surfaceome,All,0.6902773021514857,1.2830136323076755,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,cellina_mlp,oracle_secretome_surfaceome,All,0.695287090303879,0.98792620352836,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,cellina_mlp,oracle_secretome_surfaceome,All,0.6314182562386941,0.9056197446768186,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,cellina_mlp,oracle_secretome_surfaceome,All,0.6189867765839222,1.0954488586291236,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,cellina_mlp,oracle_secretome_surfaceome,All,0.6924237638112659,1.1394101031439128,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,cellina_gat,oracle_full,All,0.7168897792430946,1.1229322679747735,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,cellina_gat,oracle_full,All,0.6406089575981325,1.1906954248894603,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,cellina_gat,oracle_full,All,0.7663791501853549,1.088940172864424,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,cellina_gat,oracle_full,All,0.5904151938014115,0.8468105756853821,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,cellina_gat,oracle_full,All,0.6386107817039613,1.1301783469214546,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,cellina_gat,oracle_full,All,0.7196928154963297,1.1842823831218483,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,cellina_gat,oracle_secretome_surfaceome,All,0.6414249885887945,1.004724628564505,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,cellina_gat,oracle_secretome_surfaceome,All,0.6340512676797814,1.1785066921360186,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,cellina_gat,oracle_secretome_surfaceome,All,0.7026323448745977,0.998362999440719,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,cellina_gat,oracle_secretome_surfaceome,All,0.5576816509411763,0.799862071370601,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,cellina_gat,oracle_secretome_surfaceome,All,0.6018921738360951,1.065195767969946,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,cellina_gat,oracle_secretome_surfaceome,All,0.7169606211858571,1.179786451636237,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,spatialprop_raw,oracle_full,All,0.5274004965718823,0.8261172817553322,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,spatialprop_raw,oracle_full,All,0.5384673646333024,1.0008455547125914,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,spatialprop_raw,oracle_full,All,0.5659586749226341,0.8041648016589671,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,spatialprop_raw,oracle_full,All,0.5030287051024499,0.7214753817757519,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,spatialprop_raw,oracle_full,All,0.5446867843913692,0.9639568062581956,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,spatialprop_raw,oracle_full,All,0.561350502764981,0.9237239789905196,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,spatialprop_raw,oracle_secretome_surfaceome,All,0.5427481243867257,0.850157722851244,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,spatialprop_raw,oracle_secretome_surfaceome,All,0.4526715816748911,0.841377528186065,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,spatialprop_raw,oracle_secretome_surfaceome,All,0.5540054275161035,0.7871805565969628,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,spatialprop_raw,oracle_secretome_surfaceome,All,0.4334146567086041,0.6216305386635155,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,spatialprop_raw,oracle_secretome_surfaceome,All,0.4798215965206804,0.8491619532730352,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,spatialprop_raw,oracle_secretome_surfaceome,All,0.533837385994117,0.8784500804675259,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,spatialprop_tempered,oracle_full,All,0.5210884217452935,0.8162300819292564,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,spatialprop_tempered,oracle_full,All,0.6178241329214981,1.1483454293460071,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,spatialprop_tempered,oracle_full,All,0.6724332180943953,0.9554533739264618,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,spatialprop_tempered,oracle_full,All,0.5867602887052558,0.8415684811033919,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,spatialprop_tempered,oracle_full,All,0.618634643369794,1.094825672573953,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,spatialprop_tempered,oracle_full,All,0.6705004113191183,1.1033343780895848,0.6077037248491113,Mouse 2 oracle diagnostic
+Dpp6,spatialprop_tempered,oracle_secretome_surfaceome,All,0.5075300512349328,0.7949923237855756,0.6384087443991764,Mouse 2 oracle diagnostic
+Fasn,spatialprop_tempered,oracle_secretome_surfaceome,All,0.5819954174423626,1.0817508444675437,0.5380124456744295,Mouse 2 oracle diagnostic
+Flcn,spatialprop_tempered,oracle_secretome_surfaceome,All,0.6298031205096878,0.8948807111369128,0.703784440397141,Mouse 2 oracle diagnostic
+Ndufaf2,spatialprop_tempered,oracle_secretome_surfaceome,All,0.535136602359856,0.7675265458481596,0.6972222723169793,Mouse 2 oracle diagnostic
+Rbfox3,spatialprop_tempered,oracle_secretome_surfaceome,All,0.6067269319932079,1.0737520578703317,0.5650531028518667,Mouse 2 oracle diagnostic
+Rraga,spatialprop_tempered,oracle_secretome_surfaceome,All,0.6748691812889217,1.1105233581651768,0.6077037248491113,Mouse 2 oracle diagnostic
+Gfap,cellina_mlp,oracle_full,Neuronal,0.7274570621169533,1.4287588263542317,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,cellina_mlp,oracle_full,Neuronal,0.748947974000827,1.4241110102542305,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,cellina_mlp,oracle_full,Neuronal,0.5172728827855487,0.8323584599619062,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,cellina_mlp,oracle_full,Neuronal,0.6369416442362479,0.952250352146132,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,cellina_mlp,oracle_full,Neuronal,0.3415441033371471,0.6087342370110139,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,cellina_mlp,oracle_secretome_surfaceome,Neuronal,0.6492903957668376,1.2752359309280556,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,cellina_mlp,oracle_secretome_surfaceome,Neuronal,0.6809287813298949,1.2947737471145464,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,cellina_mlp,oracle_secretome_surfaceome,Neuronal,0.6628854950102727,1.0666678422935707,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,cellina_mlp,oracle_secretome_surfaceome,Neuronal,0.3692841153006893,0.5520928518635585,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,cellina_mlp,oracle_secretome_surfaceome,Neuronal,0.3798449147262892,0.6769977935182604,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,cellina_gat,oracle_full,Neuronal,0.7577185933393379,1.4881938529483167,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,cellina_gat,oracle_full,Neuronal,0.5925757735832212,1.1267721028227944,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,cellina_gat,oracle_full,Neuronal,0.7912529973819207,1.2732276294756069,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,cellina_gat,oracle_full,Neuronal,0.7961669120392489,1.1902977756550457,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,cellina_gat,oracle_full,Neuronal,0.4882275286355725,0.87016818392667,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,cellina_gat,oracle_secretome_surfaceome,Neuronal,0.7159518760905735,1.406162116610015,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,cellina_gat,oracle_secretome_surfaceome,Neuronal,0.6283623526066112,1.1948196347952709,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,cellina_gat,oracle_secretome_surfaceome,Neuronal,0.719794171255019,1.1582412065543564,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,cellina_gat,oracle_secretome_surfaceome,Neuronal,0.8211028430963028,1.2275778771290886,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,cellina_gat,oracle_secretome_surfaceome,Neuronal,0.6574852331407824,1.1718362806775835,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,spatialprop_raw,oracle_full,Neuronal,0.5969182583070238,1.1723746659167662,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,spatialprop_raw,oracle_full,Neuronal,0.110634373955422,0.2103692586560444,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,spatialprop_raw,oracle_full,Neuronal,0.1460896798671766,0.2350770453996205,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,spatialprop_raw,oracle_full,Neuronal,0.4853432944802471,0.7256054416645371,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,spatialprop_raw,oracle_full,Neuronal,0.5278843005163907,0.9408484695393308,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,spatialprop_raw,oracle_secretome_surfaceome,Neuronal,0.3587953751138921,0.70469047005641,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,spatialprop_raw,oracle_secretome_surfaceome,Neuronal,0.0648066999526686,0.1232287664092617,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,spatialprop_raw,oracle_secretome_surfaceome,Neuronal,0.4832529394070541,0.7776160046334396,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,spatialprop_raw,oracle_secretome_surfaceome,Neuronal,0.3977417127248041,0.5946379694792234,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,spatialprop_raw,oracle_secretome_surfaceome,Neuronal,0.4832416819263278,0.8612819066853089,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,spatialprop_tempered,oracle_full,Neuronal,0.7160042562749028,1.4062649936794445,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,spatialprop_tempered,oracle_full,Neuronal,0.1288893862242641,0.2450808339147491,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,spatialprop_tempered,oracle_full,Neuronal,0.3886620626478437,0.625407143264644,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,spatialprop_tempered,oracle_full,Neuronal,0.6427819539172528,0.9609818222905404,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,spatialprop_tempered,oracle_full,Neuronal,0.6826376941322155,1.2166655252786984,0.5610726037263574,Mouse 2 oracle diagnostic
+Gfap,spatialprop_tempered,oracle_secretome_surfaceome,Neuronal,-0.0360248303594279,-0.07075440878141,0.5091531535614081,Mouse 2 oracle diagnostic
+Sh3gl2,spatialprop_tempered,oracle_secretome_surfaceome,Neuronal,0.1211412935549606,0.2303479760102385,0.525905613121498,Mouse 2 oracle diagnostic
+Srf,spatialprop_tempered,oracle_secretome_surfaceome,Neuronal,0.4255505791518581,0.6847655009311336,0.6214544666359519,Mouse 2 oracle diagnostic
+Tbk1,spatialprop_tempered,oracle_secretome_surfaceome,Neuronal,0.4335508563586646,0.6481739094573405,0.6688804501891149,Mouse 2 oracle diagnostic
+Trem2,spatialprop_tempered,oracle_secretome_surfaceome,Neuronal,0.4922543751099534,0.8773452345394368,0.5610726037263574,Mouse 2 oracle diagnostic
+Cfap410,cellina_mlp,oracle_full,Glial,-0.6333688473308028,-0.9732327067297114,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,cellina_mlp,oracle_secretome_surfaceome,Glial,-0.1606567177557011,-0.2468646396718479,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,cellina_gat,oracle_full,Glial,-0.1781377438479903,-0.2737259329165495,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,cellina_gat,oracle_secretome_surfaceome,Glial,0.0850033820040403,0.1306159466124858,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,spatialprop_raw,oracle_full,Glial,0.082787845975572,0.1272115604717237,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,spatialprop_raw,oracle_secretome_surfaceome,Glial,0.1524101139918906,0.2341929325990988,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,spatialprop_tempered,oracle_full,Glial,-0.3493625258374561,-0.5368294289869477,0.6507886993020093,Mouse 2 oracle diagnostic
+Cfap410,spatialprop_tempered,oracle_secretome_surfaceome,Glial,0.0090336020628685,0.0138810063428533,0.6507886993020093,Mouse 2 oracle diagnostic
+Dpp6,cellina_mlp,hard_zero,All,0.521175585374523,0.8163666145660573,0.6384087443991764,Mouse 2 saved checkpoints
+Fasn,cellina_mlp,hard_zero,All,0.4530992377520575,0.8421724095695808,0.5380124456744295,Mouse 2 saved checkpoints
+Flcn,cellina_mlp,hard_zero,All,0.4680564490908946,0.6650565460452257,0.703784440397141,Mouse 2 saved checkpoints
+Ndufaf2,cellina_mlp,hard_zero,All,0.6560252172718143,0.9409125946188428,0.6972222723169793,Mouse 2 saved checkpoints
+Rbfox3,cellina_mlp,hard_zero,All,0.4741666641753472,0.8391541640638577,0.5650531028518667,Mouse 2 saved checkpoints
+Rraga,cellina_mlp,hard_zero,All,0.5756213045622087,0.9472071356895692,0.6077037248491113,Mouse 2 saved checkpoints
+Gfap,cellina_mlp,hard_zero,Neuronal,-0.0389991407995361,-0.0765960900502063,0.5091531535614081,Mouse 2 saved checkpoints
+Sh3gl2,cellina_mlp,hard_zero,Neuronal,-0.0853952293111845,-0.1623774821575369,0.525905613121498,Mouse 2 saved checkpoints
+Srf,cellina_mlp,hard_zero,Neuronal,0.4488972832936627,0.7223333444260636,0.6214544666359519,Mouse 2 saved checkpoints
+Tbk1,cellina_mlp,hard_zero,Neuronal,-0.1400122507308063,-0.2093232814492039,0.6688804501891149,Mouse 2 saved checkpoints
+Trem2,cellina_mlp,hard_zero,Neuronal,0.357793301921895,0.6376951922899369,0.5610726037263574,Mouse 2 saved checkpoints
+Cfap410,cellina_mlp,hard_zero,Glial,0.1671086087064495,0.2567785963180962,0.6507886993020093,Mouse 2 saved checkpoints
+Dpp6,cellina_gat,hard_zero,All,0.6149773331573108,0.9632971643207716,0.6384087443991764,Mouse 2 saved checkpoints
+Fasn,cellina_gat,hard_zero,All,0.5385712932727204,1.001038726153612,0.5380124456744295,Mouse 2 saved checkpoints
+Flcn,cellina_gat,hard_zero,All,0.4377618123877207,0.622011211473636,0.703784440397141,Mouse 2 saved checkpoints
+Ndufaf2,cellina_gat,hard_zero,All,0.5369228965147568,0.7700885611850544,0.6972222723169793,Mouse 2 saved checkpoints
+Rbfox3,cellina_gat,hard_zero,All,0.53510027152292,0.946991121404745,0.5650531028518667,Mouse 2 saved checkpoints
+Rraga,cellina_gat,hard_zero,All,0.5941214626995125,0.9776498619405845,0.6077037248491113,Mouse 2 saved checkpoints
+Gfap,cellina_gat,hard_zero,Neuronal,0.1767560889108143,0.3471570148872624,0.5091531535614081,Mouse 2 saved checkpoints
+Sh3gl2,cellina_gat,hard_zero,Neuronal,0.5350572005799904,1.017401577830998,0.525905613121498,Mouse 2 saved checkpoints
+Srf,cellina_gat,hard_zero,Neuronal,0.4929450818696876,0.7932119058345346,0.6214544666359519,Mouse 2 saved checkpoints
+Tbk1,cellina_gat,hard_zero,Neuronal,0.7675200218605762,1.1474696586565991,0.6688804501891149,Mouse 2 saved checkpoints
+Trem2,cellina_gat,hard_zero,Neuronal,0.2192570377525108,0.3907819349872327,0.5610726037263574,Mouse 2 saved checkpoints
+Cfap410,cellina_gat,hard_zero,Glial,0.3544093523653285,0.5445843677762741,0.6507886993020093,Mouse 2 saved checkpoints
+Dpp6,refspatialvae,hard_zero,All,0.3344829981950873,0.5239323570197622,0.6384087443991764,Mouse 2 saved checkpoints
+Fasn,refspatialvae,hard_zero,All,0.4784139031578127,0.8892246025240055,0.5380124456744295,Mouse 2 saved checkpoints
+Flcn,refspatialvae,hard_zero,All,0.3910279393795466,0.555607536817512,0.703784440397141,Mouse 2 saved checkpoints
+Ndufaf2,refspatialvae,hard_zero,All,0.4203316409102296,0.6028660552013082,0.6972222723169793,Mouse 2 saved checkpoints
+Rbfox3,refspatialvae,hard_zero,All,0.4822503056295637,0.8534601494896836,0.5650531028518667,Mouse 2 saved checkpoints
+Rraga,refspatialvae,hard_zero,All,0.4003245360769177,0.6587495184044093,0.6077037248491113,Mouse 2 saved checkpoints
+Gfap,refspatialvae,hard_zero,Neuronal,-0.0753872231315794,-0.1480639422622905,0.5091531535614081,Mouse 2 saved checkpoints
+Sh3gl2,refspatialvae,hard_zero,Neuronal,0.1756624529490722,0.3340189733028949,0.525905613121498,Mouse 2 saved checkpoints
+Srf,refspatialvae,hard_zero,Neuronal,0.2850535300168208,0.4586877161891978,0.6214544666359519,Mouse 2 saved checkpoints
+Tbk1,refspatialvae,hard_zero,Neuronal,0.07082801447971,0.1058903941050819,0.6688804501891149,Mouse 2 saved checkpoints
+Trem2,refspatialvae,hard_zero,Neuronal,0.293849869933676,0.5237287794522054,0.5610726037263574,Mouse 2 saved checkpoints
+Cfap410,refspatialvae,hard_zero,Glial,0.4632608004913628,0.7118451826041604,0.6507886993020093,Mouse 2 saved checkpoints

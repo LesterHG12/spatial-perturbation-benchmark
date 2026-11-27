@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "n_actual_receiver_control_records": 761960,
+  "receiver_guide_umi_nonzero": 0,
+  "receiver_is_perturbed_true": 0,
+  "control_distance_min_um": 100.0,
+  "control_distance_max_um": 249.99249267578125,
+  "control_niche_perturbed_count_nonzero": 0,
+  "BH_verification": "Independent statsmodels cross-check passed for all 18 loci",
+  "phase1_contract_status": "not run; T02 upstream QC failed; T03 ceiling has not been computed"
+}

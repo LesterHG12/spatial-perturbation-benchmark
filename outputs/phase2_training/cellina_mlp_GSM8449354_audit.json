@@ -1,0 +1,54 @@
+{
+  "task": "T05",
+  "model": "cellina_mlp",
+  "heldout_mouse": "GSM8449354",
+  "status": "passed",
+  "quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "validation": {
+    "val_loss": 1811.3835496816812,
+    "val_recon_pearson": 0.9901044754011239,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.32122043388174504,
+    "n_validation_cells": 36520
+  },
+  "probe": {
+    "metric": "resolved-zone balanced accuracy; linear probes fit to train_ctrl, evaluated on val_ctrl",
+    "z_balanced_accuracy": 0.43506673019707903,
+    "zs_balanced_accuracy": 0.5702132633740213,
+    "relative_zone_accuracy_drop": 0.23701050441595095,
+    "train_probe_cells": 19688,
+    "val_probe_cells": 7392
+  },
+  "best_epoch": 63,
+  "epochs_run": 76,
+  "train_cells": 137596,
+  "validation_cells": 36520,
+  "train_targeting_cells": 0,
+  "train_graph_nodes_all_clean": true,
+  "input_features": 3041,
+  "output_genes": 28990,
+  "native_initialization_seed": 42,
+  "latent_dimensions": {
+    "z": 32,
+    "s": 16
+  },
+  "native_modules": "pinned external repository modules; encoder input dimensions and full-gene readout dimensions explicitly adapted",
+  "disentanglement": "native-style normalized adversarial CE on z and supervised CE on s for composite cell_type|anatomical_region; lambda=1; no coordinate/macro/orthogonality fix",
+  "loss": "native NB + warmup KL",
+  "checkpoint": "outputs/phase2_checkpoints/cellina_mlp_GSM8449354.pt",
+  "elapsed_seconds": 709.4065361022949,
+  "spatialprop_execution": null,
+  "legacy_status": "failed_quality_gate",
+  "legacy_quality_gates": {
+    "val_reconstruction_passed": true,
+    "adversarial_zone_forgetting_passed": false
+  },
+  "zone_probe_is_gating": false,
+  "training_sanity_rule": "aggregate full-gene validation reconstruction Pearson >= 0.85; zone probe is non-gating",
+  "diagnostic_flags": {
+    "zone_probe_drop_ge_40pct": false
+  },
+  "calibration_source": "Explicit user instruction: reconstruction >=0.85 is the sole T05 sanity gate; retain fitted checkpoints"
+}

@@ -1,0 +1,103 @@
+experiment:
+  name: "audit_diagnose_fix_spatial_perturb"
+  target_venue: "ICML"
+  random_seed: 42
+  precision: "float32"
+
+datasets:
+  primary_hippocampus:
+    path: "data/raw/hippo_stereoseq.h5ad"
+    curated_path: "data/processed/hippo_curated.h5ad"
+    expected_cells: 229775
+    expected_loci: 18
+    safe_harbour_label: "NTC_safe_harbour"
+    unassigned_label: "Unassigned"
+    hvg_count: 2000
+    spatial_graphs:
+      primary_knn: 15
+      contact_radius_um: 15.0
+      paracrine_min_um: 15.0
+      paracrine_max_um: 80.0
+    tropism_matching:
+      annulus_min_um: 100.0
+      annulus_max_um: 250.0
+      fallback_max_um: 250.0
+      trans_clean_niche_exclusion_um: 30.0
+      observational_split_exclusion_um: 80.0
+      matches_per_cell: 10
+      min_clean_ring_neighbors: 5
+  secondary_spacseq:
+    path: "data/raw/spac_seq.h5ad"
+    curated_path: "data/processed/spac_curated.h5ad"
+    primary_knn: 15
+
+ceiling_and_metrics:
+  bootstrap_splits: 50
+  high_reproducibility_rho_full_threshold: 0.25
+  high_reproducibility_rho_split_exclusive_floor: 0.08
+  receiver_pools: ["All", "Neuronal", "Glial"]
+  gate_rule: "same animal-disjoint pool rho_full>=0.25 AND rho_split>0.08; any pool qualifies"
+  min_high_repro_loci_go_gate: 3
+  eval_gene_sets:
+    - "top_200_niche_degs"
+    - "top_2000_hvgs"
+  apply_systema_centering: true
+  apply_ntc_subtraction: true
+  spearman_brown_correction: true
+
+models:
+  cellina:
+    repo: "PMBio/cellina"
+    z_dim: 32
+    s_dim: 16
+    macro_basis_dim: 32
+    adv_weight: 1.0
+    orth_weight_grid: [0.1, 1.0, 5.0]
+    lr: 1.0e-3
+    epochs: 100
+    batch_size: 1024
+  spatialprop:
+    repo: "abuendia/spatial-prop"
+    hidden_dim: 128
+    num_layers: 2
+    lr: 1.0e-3
+    epochs: 100
+  ref_spatial_vae:
+    z_dim: 32
+    s_dim: 16
+    macro_basis_dim: 32
+    orth_weight: 1.0
+    contrastive_weight: 0.5
+    twin_annulus_um: 150.0
+    lr: 1.0e-3
+    epochs: 100
+    batch_size: 1024
+
+fixes:
+  fix1_tcis:
+    intervention_kappa_sigma: 3.0
+    use_denoised_layer: true
+    use_collectri_directed_mask: true
+    graphical_lasso_alphas: 10
+  fix2_basal_deconfound:
+    laplacian_eigenvectors: 16
+    laplacian_bandwidth_um: 100.0
+    composition_smoothing_um: 150.0
+    freeze_macro_basis: true
+  fix3_lr_bottleneck:
+    receptor_gate_temperature: 0.25
+    init_juxtacrine_lengthscale_um: 15.0
+    init_secreted_lengthscale_um: 50.0
+    learnable_lengthscale: true
+
+ablation_ladder:
+  - stage: "0_vanilla"
+    fixes: []
+  - stage: "1_plus_tcis"
+    fixes: ["fix1_tcis"]
+  - stage: "2_plus_deconfound"
+    fixes: ["fix1_tcis", "fix2_basal_deconfound"]
+  - stage: "3_full_causal_wrapper"
+    fixes: ["fix1_tcis", "fix2_basal_deconfound", "fix3_lr_bottleneck"]
+  - stage: "4_oracle_cis_upper_bound"
+    fixes: ["oracle_cis", "fix2_basal_deconfound", "fix3_lr_bottleneck"]

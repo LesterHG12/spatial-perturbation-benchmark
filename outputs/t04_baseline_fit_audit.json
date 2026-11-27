@@ -1,0 +1,44 @@
+{
+  "task": "T04",
+  "status": "fitted",
+  "folds": [
+    {
+      "heldout_mouse": "GSM8449354",
+      "train_nodes": 137596,
+      "val_nodes": 36520,
+      "ncem_alpha": 100.0,
+      "cis_alpha": 100.0,
+      "val_global_r2": -0.013438876787531084,
+      "val_ncem_r2": -0.005714435373781468,
+      "n_donor_clusters": 179,
+      "train_targeting_guide_cells": 0
+    },
+    {
+      "heldout_mouse": "GSM9659883",
+      "train_nodes": 96300,
+      "val_nodes": 77816,
+      "ncem_alpha": 0.1,
+      "cis_alpha": 10.0,
+      "val_global_r2": -0.08842129353058747,
+      "val_ncem_r2": -0.06154032774104912,
+      "n_donor_clusters": 182,
+      "train_targeting_guide_cells": 0
+    },
+    {
+      "heldout_mouse": "GSM9659884",
+      "train_nodes": 114336,
+      "val_nodes": 59780,
+      "ncem_alpha": 10.0,
+      "cis_alpha": 100.0,
+      "val_global_r2": -0.12957830415075233,
+      "val_ncem_r2": -0.07804352603384435,
+      "n_donor_clusters": 156,
+      "train_targeting_guide_cells": 0
+    }
+  ],
+  "fit_scope": "train_ctrl only in each animal-blocked rotation; alpha selected using val_ctrl unperturbed reconstruction only",
+  "constant_baselines": "global/type means and unchanged NCEM composition imply zero response to RNA-only interventions",
+  "linear_cis_operator": "within-receiver-subtype observational covariance slope transferred using the focal sender target-gene dose; no spatial response labels",
+  "type_swap": "nearest train-only subtype cluster with lower target expression, Euclidean distance excluding the target; no-op if no lower-target donor exists",
+  "systema_pan_centroid": "explicit test-derived diagnostic null; common pan-guide vector cancels under the mandated centering"
+}

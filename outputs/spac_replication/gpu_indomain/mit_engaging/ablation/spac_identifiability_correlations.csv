@@ -1,0 +1,17 @@
+predictor,endpoint,metric,n_loci,spearman,nominal_p
+I_g,naive,de_weighted_primary,34,0.5349121466768525,0.001116704343870923
+I_g_regulon_sensitivity,naive,de_weighted_primary,34,0.5257448433919022,0.001406892077945049
+I_g,oracle_gap,de_weighted_primary,34,-0.4346829640947288,0.01020054928056193
+I_g_regulon_sensitivity,oracle_gap,de_weighted_primary,34,-0.45760122230710465,0.006506009407452367
+I_g,naive,all_gene_systema_rho,34,0.4111535523300229,0.015706790148970577
+I_g_regulon_sensitivity,naive,all_gene_systema_rho,34,0.40718105423987777,0.01684609566116334
+I_g,oracle_gap,all_gene_systema_rho,34,-0.3384262796027502,0.050260765449918816
+I_g_regulon_sensitivity,oracle_gap,all_gene_systema_rho,34,-0.36134453781512604,0.03575471326395752
+I_g,naive,out_of_mouse_de_rho,34,0.37754010695187157,0.027717383884347406
+I_g_regulon_sensitivity,naive,out_of_mouse_de_rho,34,0.37448433919022156,0.029108104689162417
+I_g,oracle_gap,out_of_mouse_de_rho,34,-0.3943468296409473,0.021009030699995684
+I_g_regulon_sensitivity,oracle_gap,out_of_mouse_de_rho,34,-0.41298701298701296,0.015203138165494571
+I_g,naive,ceiling_normalized_score,34,0.5486631016042781,0.0007799066705529435
+I_g_regulon_sensitivity,naive,ceiling_normalized_score,34,0.5407181054239877,0.0009614434667241292
+I_g,oracle_gap,ceiling_normalized_score,34,-0.439877769289534,0.009236060586697074
+I_g_regulon_sensitivity,oracle_gap,ceiling_normalized_score,34,-0.4640183346065698,0.005704915809235637

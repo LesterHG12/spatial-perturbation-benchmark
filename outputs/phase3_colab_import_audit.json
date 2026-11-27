@@ -1,0 +1,36 @@
+{
+  "recorded_at_utc": "2026-11-21T20:59:19.333204+00:00",
+  "source": "user-provided Colab T4 results",
+  "archive": "phase3_result_tables.zip",
+  "archive_sha256": "e74ba237c2700747b9b40f3d9c8c0415b73adf5c8237fabd715786773754a1ff",
+  "staging_contract_exit_code": 0,
+  "artifact_sha256": {
+    "phase3_diagnostics_summary.json": "1a7c6a9174a434abdb98547c4ee449000b6aad9a84b10a7fb25ce1bb0bd1bcde",
+    "phase3_jacobian/cellina_gat_audit.json": "e7df9c54fb4066c604790a01f448dfe5b85776ef5153a726323b4a31e96ca5d0",
+    "phase3_jacobian/cellina_gat_edges.csv": "bc022cdf15561ad55bca4850267ddbea0c01547996eab7c85f8ecbeedd3a8b2d",
+    "phase3_jacobian/cellina_gat_genes.csv": "542bbadbb5b5392ecbc54dfef239a33c2ecd163f060c31ad6d4303e7112a3177",
+    "phase3_jacobian/cellina_mlp_audit.json": "ad920c30364f27708e62ca732422a1d16083822fa5baf420962566528b32cf9d",
+    "phase3_jacobian/cellina_mlp_edges.csv": "ac0541e7fc832a4f9c8334a2f71f5db9cc3a31f51e869c265d6fc999d5d37bd6",
+    "phase3_jacobian/cellina_mlp_genes.csv": "6843d6d22aa8123a13020ca9bd79bfea3869a92d72a2cbdd5ea7e47b4f64ceb6",
+    "phase3_jacobian/spatialprop_audit.json": "1723f9a7713211f4fbe1ed69a951baafb9e4a7bf3f0763d484d81385430efea4",
+    "phase3_jacobian/spatialprop_edges.csv": "f2bd94103f23e90d73cd5d45e4af3d070cd388af3d4cd7505976dc07edd8c306",
+    "phase3_jacobian/spatialprop_genes.csv": "b849bed980fcf6b5a764efe049d7aebdbce010608fc60c6e46b24d232c97843d",
+    "phase3_native_api_smoke.json": "922ea15391bf57f4aa3e0c39cc1fa2f4ae7fb13fca5e076643d36776d58f7617",
+    "phase3_oracle_cis_results.csv": "384918a0c063289022a4f3dd8f790c59ffeaac4a5a293535b6d0c52bff1b3ade",
+    "phase3_oracle_summary.csv": "45dfb29afd2384400712ba8b7c0fbda04eac1d0d4539ef9556b9d6c4b091c94a",
+    "phase3_spectral_collapse.csv": "1e623df5e42c535f78edad4c2e4e7bace397c426c5b6fd337441c068cc0e1285",
+    "phase3_t07_audit.json": "a46cd9552b65ebd80eed71f6cdca84141d0f9646e63fe14af81d63bd460c20c9",
+    "phase3_t08_audit.json": "f748d432823de051c55853bac2f1f183da72cdec58cc620ffada3814388bd514"
+  },
+  "n_oracle_rows": 464,
+  "n_spectral_rows": 221,
+  "n_jacobian_edges_per_model": 2000,
+  "max_cpu_cuda_macro_fraction_difference": 2.7755575615628914e-16,
+  "reconciliation": [
+    "frozen evaluation manifest SHA-256",
+    "Oracle-Cis row and summary arithmetic",
+    "CPU and CUDA spectral agreement",
+    "Jacobian mass, edge pairing and AUROC"
+  ],
+  "stage_files": ".cache\\phase3_colab_e74ba237c270"
+}

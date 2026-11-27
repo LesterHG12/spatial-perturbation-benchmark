@@ -1,0 +1,14 @@
+{
+  "primary_trans_centers_including_safe_harbour": 1390,
+  "primary_trans_targeting_centers": 1355,
+  "safe_harbour_reference_centers": 35,
+  "multi_target_primary_trans_centers": 0,
+  "cis_primary_rule": "n_targeting_guides == 1",
+  "BH_check": "PASS independently reproduced with statsmodels, 17 filtered gene families",
+  "trans_hashes_unchanged": {
+    "data\\processed\\ground_truth_trans.parquet": "aeeff796d6cdce29e1beb96f346bb6ade641a2f625765e45187451b1ebbbed44",
+    "data\\processed\\ground_truth_trans_deconvolved.parquet": "098823ef250c834c641713e0d54110567d73c983575b73c2f6fa0bc12b4b98c5",
+    "outputs\\phase1_pair_manifest.parquet": "2ff05ce523d25145ee2ee51d00bd068354a0dd7f9a7db6389d4795cfbb707200",
+    "outputs\\phase1_section_pseudobulk.h5": "201728e77d13149f1b94daa77a991cad9db98b632bf3129f39568e180087ca82"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "device": "cpu",
+  "mouse": "M003",
+  "exact_per_edge": true,
+  "edges_per_model": 96,
+  "sampling": "uniform over guide-negative clean receivers with a clean 15-NN edge; one random sender per receiver",
+  "fixed": "receiver RNA and library, graph topology, frozen checkpoint parameters, and absent assay features",
+  "scope": "native unmasked models; exact Jacobian Gram contraction on the common expressed output axis",
+  "min_endpoint_target_distance_um": 80.39900496896712,
+  "wall_seconds": 46.077146299998276
+}

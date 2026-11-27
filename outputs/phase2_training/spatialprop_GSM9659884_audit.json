@@ -1,0 +1,38 @@
+{
+  "task": "T05",
+  "model": "spatialprop",
+  "heldout_mouse": "GSM9659884",
+  "status": "passed",
+  "quality_gates": {
+    "val_reconstruction_passed": true
+  },
+  "zone_probe_is_gating": false,
+  "training_sanity_rule": "aggregate full-gene validation reconstruction Pearson >= 0.85; zone probe is non-gating",
+  "diagnostic_flags": {
+    "zone_probe_drop_ge_40pct": null
+  },
+  "validation": {
+    "val_loss": 0.07205874728728752,
+    "val_recon_pearson": 0.9552371228640759,
+    "val_recon_definition": "Pearson of full-gene validation pseudobulk means in linear-normalized units",
+    "val_mean_cell_lognorm_pearson": 0.3067575757820178,
+    "n_validation_cells": 59780
+  },
+  "probe": null,
+  "best_epoch": 11,
+  "epochs_run": 24,
+  "train_cells": 114336,
+  "validation_cells": 59780,
+  "train_targeting_cells": 0,
+  "train_graph_nodes_all_clean": true,
+  "input_features": 3040,
+  "output_genes": 28990,
+  "native_initialization_seed": 444,
+  "latent_dimensions": null,
+  "native_modules": "pinned external repository modules; encoder input dimensions and full-gene readout dimensions explicitly adapted",
+  "disentanglement": "native-style normalized adversarial CE on z and supervised CE on s for composite cell_type|anatomical_region; lambda=1; no coordinate/macro/orthogonality fix",
+  "loss": "native GIN neighborhood reconstruction MSE on log1p normalized expression, focal node masked",
+  "checkpoint": "outputs/phase2_checkpoints/spatialprop_GSM9659884.pt",
+  "elapsed_seconds": 262.90581917762756,
+  "spatialprop_execution": "native GIN fused torch CSR aggregation in FP32; same graph, parameters, loss and batch size"
+}

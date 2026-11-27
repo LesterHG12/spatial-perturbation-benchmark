@@ -1,0 +1,1205 @@
+{
+  "status": "annotated",
+  "section_derivation": {
+    "radius_um": 150.0,
+    "all_component_sizes": [
+      21462,
+      18399,
+      1
+    ],
+    "isolates": [
+      {
+        "cell_id": "GSM8449354:34511",
+        "nearest_tissue_distance_um": 196.01020381602586,
+        "rule": "retain raw cell, assign nearest main tissue component, exclude from analysis"
+      }
+    ],
+    "section_counts": {
+      "GSM9659883_section1": 123921,
+      "GSM9659884_section1": 65992,
+      "GSM8449354_section1": 21462,
+      "GSM8449354_section2": 18400
+    },
+    "mouse_block_counts": {
+      "GSM9659883": 123921,
+      "GSM9659884": 65992,
+      "GSM8449354": 39862
+    }
+  },
+  "reference": "Allen Mouse Whole Cortex and Hippocampus 10x (official trimmed means)",
+  "reference_reason": "GSE274058 file list contains unlabeled feature/barcode matrices only",
+  "label_transfer": "rank-correlation nearest cell-type centroid; 100 specific reference genes per type, filled to 2000 by reference variance; validation markers withheld",
+  "reference_alias_to_celltype": {
+    "108_Pvalb": "Interneuron",
+    "229_L6 IT CTX": "Cortical_Pyr",
+    "26_Ntng1 HPF": "Interneuron",
+    "67_Sst": "Interneuron",
+    "6_Lamp5 Lhx6": "Interneuron",
+    "111_Pvalb": "Interneuron",
+    "359_CA2-IG-FC": "Cortical_Pyr",
+    "238_Car3": "Cortical_Pyr",
+    "347_CA1-do": "CA1_Pyr",
+    "219_L6 IT CTX": "Cortical_Pyr",
+    "30_Ntng1 HPF": "Interneuron",
+    "174_IT HATA": "Cortical_Pyr",
+    "227_L6 IT CTX": "Cortical_Pyr",
+    "374_Oligo": "Oligo",
+    "102_Sst HPF": "Interneuron",
+    "117_Pvalb": "Interneuron",
+    "123_Pvalb Vipr2": "Interneuron",
+    "351_CA3-ve": "CA3_Pyr",
+    "66_Sst": "Interneuron",
+    "223_L6 IT CTX": "Cortical_Pyr",
+    "28_Ntng1 HPF": "Interneuron",
+    "13_Lamp5": "Interneuron",
+    "86_Sst": "Interneuron",
+    "202_L5 IT CTX": "Cortical_Pyr",
+    "303_L6b CTX": "Cortical_Pyr",
+    "218_L6 IT CTX": "Cortical_Pyr",
+    "145_L2/3 IT PAR": "Cortical_Pyr",
+    "279_L6 CT CTX": "Cortical_Pyr",
+    "354_CA3-ve": "CA3_Pyr",
+    "228_L6 IT CTX": "Cortical_Pyr",
+    "262_L4 RSP-ACA": "Cortical_Pyr",
+    "211_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "253_L5 PT CTX": "Cortical_Pyr",
+    "32_Sncg": "Interneuron",
+    "271_NP SUB": "Subiculum_Pyr",
+    "59_Vip Igfbp6": "Interneuron",
+    "75_Sst": "Interneuron",
+    "344_CA1": "CA1_Pyr",
+    "62_Vip Igfbp6": "Interneuron",
+    "372_Oligo": "Oligo",
+    "118_Pvalb": "Interneuron",
+    "137_L3 IT ENTm": "Cortical_Pyr",
+    "144_L2/3 IT PAR": "Cortical_Pyr",
+    "387_Micro-PVM": "Microglia",
+    "120_Pvalb": "Interneuron",
+    "251_L5 PT CTX": "Cortical_Pyr",
+    "29_Ntng1 HPF": "Interneuron",
+    "331_CA1-ProS": "CA1_Pyr",
+    "71_Sst": "Interneuron",
+    "322_ProS": "Subiculum_Pyr",
+    "84_Sst": "Interneuron",
+    "127_L2 IT APr": "Cortical_Pyr",
+    "80_Sst": "Interneuron",
+    "257_L5 PT CTX": "Cortical_Pyr",
+    "300_L6b ENT": "Cortical_Pyr",
+    "46_Vip": "Interneuron",
+    "169_L2/3 IT CTX": "Cortical_Pyr",
+    "85_Sst": "Interneuron",
+    "132_L2 IT RSPv-POST-PRE": "Cortical_Pyr",
+    "222_L6 IT CTX": "Cortical_Pyr",
+    "328_ProS": "Subiculum_Pyr",
+    "368_Oligo": "Oligo",
+    "384_VLMC": "VLMC",
+    "114_Pvalb": "Interneuron",
+    "8_Lamp5 Lhx6": "Interneuron",
+    "126_L2 IT APr": "Cortical_Pyr",
+    "65_Sst Chodl": "Interneuron",
+    "234_L6 IT ENTl": "Cortical_Pyr",
+    "239_L5 PT CTX": "Cortical_Pyr",
+    "277_NP PPP": "Cortical_Pyr",
+    "316_L6b CTX": "Cortical_Pyr",
+    "363_DG": "DG_Granule",
+    "11_Lamp5": "Interneuron",
+    "307_L6b CTX": "Cortical_Pyr",
+    "52_Vip": "Interneuron",
+    "199_L5 IT CTX": "Cortical_Pyr",
+    "221_L6 IT CTX": "Cortical_Pyr",
+    "320_SUB": "Subiculum_Pyr",
+    "256_L5 PT CTX": "Cortical_Pyr",
+    "179_L4 IT CTX": "Cortical_Pyr",
+    "186_L4/5 IT CTX": "Cortical_Pyr",
+    "334_CA1-ve": "CA1_Pyr",
+    "64_Sst Chodl": "Interneuron",
+    "31_Sncg": "Interneuron",
+    "273_NP SUB": "Subiculum_Pyr",
+    "35_Sncg": "Interneuron",
+    "133_L2 IT RSPv-POST-PRE": "Cortical_Pyr",
+    "197_L5 IT CTX": "Cortical_Pyr",
+    "317_L6b CTX": "Cortical_Pyr",
+    "134_L2 IT RSP-ACA": "Cortical_Pyr",
+    "56_Vip HPF": "Interneuron",
+    "313_L6b CTX": "Cortical_Pyr",
+    "100_Sst": "Interneuron",
+    "43_Vip": "Interneuron",
+    "19_Pax6": "Interneuron",
+    "224_L6 IT CTX": "Cortical_Pyr",
+    "286_L6 CT CTX": "Cortical_Pyr",
+    "287_L6 CT CTX": "Cortical_Pyr",
+    "61_Vip Igfbp6": "Interneuron",
+    "185_L4/5 IT CTX": "Cortical_Pyr",
+    "308_L6b RHP": "Cortical_Pyr",
+    "14_Lamp5": "Interneuron",
+    "37_Sncg": "Interneuron",
+    "83_Sst": "Interneuron",
+    "119_Pvalb": "Interneuron",
+    "198_L5 IT CTX": "Cortical_Pyr",
+    "27_Ntng1 HPF": "Interneuron",
+    "296_CT SUB": "Subiculum_Pyr",
+    "12_Lamp5": "Interneuron",
+    "301_L6b ENT": "Cortical_Pyr",
+    "272_NP SUB": "Subiculum_Pyr",
+    "293_L6 CT CTX": "Cortical_Pyr",
+    "15_Lamp5": "Interneuron",
+    "162_L2/3 IT CTX": "Cortical_Pyr",
+    "213_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "3_Meis2": "Interneuron",
+    "115_Pvalb": "Interneuron",
+    "17_Lamp5": "Interneuron",
+    "143_L2/3 IT PAR": "Cortical_Pyr",
+    "209_L5/6 IT CTX": "Cortical_Pyr",
+    "358_CA3-do": "CA3_Pyr",
+    "175_IT HATA": "Cortical_Pyr",
+    "326_ProS": "Subiculum_Pyr",
+    "189_L4/5 IT CTX": "Cortical_Pyr",
+    "371_Oligo": "Oligo",
+    "246_L5 PT CTX": "Cortical_Pyr",
+    "283_L6 CT CTX": "Cortical_Pyr",
+    "352_CA3-ve": "CA3_Pyr",
+    "378_Astro": "Astrocyte",
+    "68_Sst": "Interneuron",
+    "60_Vip Igfbp6": "Interneuron",
+    "159_L2/3 IT AI": "Cortical_Pyr",
+    "176_IT HATA": "Cortical_Pyr",
+    "2_Meis2": "Interneuron",
+    "337_CA1": "CA1_Pyr",
+    "140_L3 IT ENTl": "Cortical_Pyr",
+    "173_L2/3 IT ProS": "Subiculum_Pyr",
+    "304_L6b CTX": "Cortical_Pyr",
+    "41_Vip": "Interneuron",
+    "103_Sst HPF": "Interneuron",
+    "78_Sst HPF": "Interneuron",
+    "121_Pvalb": "Interneuron",
+    "131_L2/3 IT POST-PRE": "Cortical_Pyr",
+    "138_L3 IT ENTm": "Cortical_Pyr",
+    "195_L5 IT RSP-ACA": "Cortical_Pyr",
+    "36_Sncg": "Interneuron",
+    "166_L2/3 IT CTX": "Cortical_Pyr",
+    "242_L5 PT CTX": "Cortical_Pyr",
+    "290_L6 CT CTX": "Cortical_Pyr",
+    "57_Vip Igfbp6": "Interneuron",
+    "177_IT HATA": "Cortical_Pyr",
+    "18_Lamp5": "Interneuron",
+    "255_L5 PT CTX": "Cortical_Pyr",
+    "154_L2/3 IT ENTl": "Cortical_Pyr",
+    "168_L2/3 IT CTX": "Cortical_Pyr",
+    "215_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "240_L5 PT CTX": "Cortical_Pyr",
+    "76_Sst": "Interneuron",
+    "116_Pvalb": "Interneuron",
+    "1_CR": "Interneuron",
+    "210_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "245_L5 PT CTX": "Cortical_Pyr",
+    "297_CT SUB": "Subiculum_Pyr",
+    "96_Sst": "Interneuron",
+    "129_L2/3 IT POST-PRE": "Cortical_Pyr",
+    "236_Car3": "Cortical_Pyr",
+    "55_Vip HPF": "Interneuron",
+    "21_Sncg": "Interneuron",
+    "258_L5 PT CTX": "Cortical_Pyr",
+    "330_CA1-ProS": "CA1_Pyr",
+    "110_Pvalb": "Interneuron",
+    "188_L4/5 IT CTX": "Cortical_Pyr",
+    "243_L5 PT CTX": "Cortical_Pyr",
+    "268_L5/6 NP CTX": "Cortical_Pyr",
+    "311_L6b CTX": "Cortical_Pyr",
+    "7_Lamp5 Lhx6": "Interneuron",
+    "353_CA3-ve": "CA3_Pyr",
+    "149_L2 IT ENTm": "Cortical_Pyr",
+    "375_Oligo": "Oligo",
+    "105_Sst HPF": "Interneuron",
+    "10_Lamp5": "Interneuron",
+    "142_L2/3 IT PAR": "Cortical_Pyr",
+    "233_L6 IT ENTl": "Cortical_Pyr",
+    "20_Pax6": "Interneuron",
+    "94_Sst": "Interneuron",
+    "155_L2/3 IT ENTl": "Cortical_Pyr",
+    "265_L5/6 NP CTX": "Cortical_Pyr",
+    "157_L2/3 IT ENTl": "Cortical_Pyr",
+    "220_L6 IT CTX": "Cortical_Pyr",
+    "335_CA1-ve": "CA1_Pyr",
+    "104_Sst HPF": "Interneuron",
+    "274_NP SUB": "Subiculum_Pyr",
+    "385_VLMC": "VLMC",
+    "40_Vip": "Interneuron",
+    "193_L4/5 IT CTX": "Cortical_Pyr",
+    "135_L3 IT ENTm": "Cortical_Pyr",
+    "370_Oligo": "Oligo",
+    "165_L2/3 IT CTX": "Cortical_Pyr",
+    "237_Car3": "Cortical_Pyr",
+    "254_L5 PT CTX": "Cortical_Pyr",
+    "232_L6 IT CTX": "Cortical_Pyr",
+    "74_Sst": "Interneuron",
+    "225_L6 IT CTX": "Cortical_Pyr",
+    "292_L6 CT CTX": "Cortical_Pyr",
+    "181_L4 IT CTX": "Cortical_Pyr",
+    "380_SMC-Peri": "Pericyte",
+    "45_Vip": "Interneuron",
+    "87_Sst": "Interneuron",
+    "184_L4/5 IT CTX": "Cortical_Pyr",
+    "82_Sst": "Interneuron",
+    "327_ProS": "Subiculum_Pyr",
+    "163_L2/3 IT CTX": "Cortical_Pyr",
+    "187_L4/5 IT CTX": "Cortical_Pyr",
+    "192_L4/5 IT CTX": "Cortical_Pyr",
+    "266_L5/6 NP CTX": "Cortical_Pyr",
+    "95_Sst": "Interneuron",
+    "172_L2/3 IT ProS": "Subiculum_Pyr",
+    "356_CA3-do": "CA3_Pyr",
+    "98_Sst": "Interneuron",
+    "106_Sst HPF": "Interneuron",
+    "147_L2 IT ENTm": "Cortical_Pyr",
+    "289_L6 CT CTX": "Cortical_Pyr",
+    "383_VLMC": "VLMC",
+    "24_Sncg": "Interneuron",
+    "338_CA1": "CA1_Pyr",
+    "369_Oligo": "Oligo",
+    "196_L5 IT CTX": "Cortical_Pyr",
+    "38_Sncg": "Interneuron",
+    "107_Sst HPF": "Interneuron",
+    "269_L5/6 NP CTX": "Cortical_Pyr",
+    "231_L6 IT CTX": "Cortical_Pyr",
+    "261_L4 RSP-ACA": "Cortical_Pyr",
+    "360_CA2-IG-FC": "Cortical_Pyr",
+    "70_Sst": "Interneuron",
+    "79_Sst": "Interneuron",
+    "88_Sst": "Interneuron",
+    "180_L4 IT CTX": "Cortical_Pyr",
+    "252_L5 PT CTX": "Cortical_Pyr",
+    "295_CT SUB": "Subiculum_Pyr",
+    "58_Vip Igfbp6": "Interneuron",
+    "9_Lamp5 Lhx6": "Interneuron",
+    "101_Sst": "Interneuron",
+    "355_CA3-ve": "CA3_Pyr",
+    "128_L2 IT APr": "Cortical_Pyr",
+    "130_L2/3 IT POST-PRE": "Cortical_Pyr",
+    "158_L2/3 IT AI": "Cortical_Pyr",
+    "25_Sncg": "Interneuron",
+    "281_L6 CT CTX": "Cortical_Pyr",
+    "33_Sncg": "Interneuron",
+    "309_L6b RHP": "Cortical_Pyr",
+    "230_L6 IT CTX": "Cortical_Pyr",
+    "148_L2 IT ENTm": "Cortical_Pyr",
+    "54_Vip HPF": "Interneuron",
+    "206_L5/6 IT CTX": "Cortical_Pyr",
+    "23_Sncg": "Interneuron",
+    "278_L6 CT CTX": "Cortical_Pyr",
+    "183_L4/5 IT CTX": "Cortical_Pyr",
+    "204_L5/6 IT CTX": "Cortical_Pyr",
+    "336_CA1-ve": "CA1_Pyr",
+    "341_CA1": "CA1_Pyr",
+    "141_L2/3 IT PAR": "Cortical_Pyr",
+    "212_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "362_DG": "DG_Granule",
+    "136_L3 IT ENTm": "Cortical_Pyr",
+    "312_L6b CTX": "Cortical_Pyr",
+    "97_Sst": "Interneuron",
+    "161_L2/3 IT ENTl": "Cortical_Pyr",
+    "164_L2/3 IT CTX": "Cortical_Pyr",
+    "93_Sst": "Interneuron",
+    "366_Oligo": "OPC",
+    "340_CA1": "CA1_Pyr",
+    "122_Pvalb Vipr2": "Interneuron",
+    "69_Sst": "Interneuron",
+    "77_Sst HPF": "Interneuron",
+    "150_L2 IT ENTm": "Cortical_Pyr",
+    "339_CA1": "CA1_Pyr",
+    "44_Vip": "Interneuron",
+    "109_Pvalb": "Interneuron",
+    "275_NP PPP": "Cortical_Pyr",
+    "5_Lamp5 Lhx6": "Interneuron",
+    "267_L5/6 NP CTX": "Cortical_Pyr",
+    "22_Sncg": "Interneuron",
+    "191_L4/5 IT CTX": "Cortical_Pyr",
+    "325_ProS": "Subiculum_Pyr",
+    "49_Vip": "Interneuron",
+    "4_Meis2 HPF": "Interneuron",
+    "205_L5/6 IT CTX": "Cortical_Pyr",
+    "16_Lamp5": "Interneuron",
+    "63_Sst Chodl": "Interneuron",
+    "318_SUB": "Subiculum_Pyr",
+    "203_L5/6 IT CTX": "Cortical_Pyr",
+    "319_SUB": "Subiculum_Pyr",
+    "350_Mossy": "Cortical_Pyr",
+    "361_DG": "DG_Granule",
+    "276_NP PPP": "Cortical_Pyr",
+    "73_Sst": "Interneuron",
+    "263_L5 PPP": "Cortical_Pyr",
+    "291_L6 CT CTX": "Cortical_Pyr",
+    "373_Oligo": "Oligo",
+    "160_L2/3 IT ENTl": "Cortical_Pyr",
+    "367_Oligo": "Oligo",
+    "299_L6 CT ENT": "Cortical_Pyr",
+    "323_ProS": "Subiculum_Pyr",
+    "146_L2 IT ENTm": "Cortical_Pyr",
+    "153_L2/3 IT ENTl": "Cortical_Pyr",
+    "208_L5/6 IT CTX": "Cortical_Pyr",
+    "388_Micro-PVM": "Microglia",
+    "47_Vip": "Interneuron",
+    "264_L5/6 NP CTX": "Cortical_Pyr",
+    "280_L6 CT CTX": "Cortical_Pyr",
+    "91_Sst": "Interneuron",
+    "349_Mossy": "Cortical_Pyr",
+    "89_Sst": "Interneuron",
+    "348_CA1-do": "CA1_Pyr",
+    "333_CA1-ProS": "CA1_Pyr",
+    "152_L2/3 IT ENTl": "Cortical_Pyr",
+    "386_Micro-PVM": "Microglia",
+    "42_Vip": "Interneuron",
+    "310_L6b RHP": "Cortical_Pyr",
+    "343_CA1": "CA1_Pyr",
+    "51_Vip": "Interneuron",
+    "151_L2 IT ENTl": "Cortical_Pyr",
+    "170_L2/3 IT CTX": "Cortical_Pyr",
+    "182_L4/5 IT CTX": "Cortical_Pyr",
+    "270_L5/6 NP CT CTX": "Cortical_Pyr",
+    "249_L5 PT CTX": "Cortical_Pyr",
+    "285_L6 CT CTX": "Cortical_Pyr",
+    "302_L6b ENT": "Cortical_Pyr",
+    "34_Sncg": "Interneuron",
+    "113_Pvalb": "Interneuron",
+    "124_L2 IT APr": "Cortical_Pyr",
+    "214_L5/6 IT PFC": "Cortical_Pyr",
+    "247_L5 PT CTX": "Cortical_Pyr",
+    "346_CA1-do": "CA1_Pyr",
+    "305_L6b CTX": "Cortical_Pyr",
+    "250_L5 PT CTX": "Cortical_Pyr",
+    "194_L5 IT RSP-ACA": "Cortical_Pyr",
+    "282_L6 CT CTX": "Cortical_Pyr",
+    "48_Vip": "Interneuron",
+    "244_L5 PT CTX": "Cortical_Pyr",
+    "259_L5 PT CTX": "Cortical_Pyr",
+    "332_CA1-ProS": "CA1_Pyr",
+    "345_CA1": "CA1_Pyr",
+    "306_L6b CTX": "Cortical_Pyr",
+    "92_Sst": "Interneuron",
+    "112_Pvalb": "Interneuron",
+    "156_L2/3 IT ENTl": "Cortical_Pyr",
+    "241_L5 PT CTX": "Cortical_Pyr",
+    "364_DG": "DG_Granule",
+    "379_Endo": "Endothelial",
+    "53_Vip": "Interneuron",
+    "171_L2/3 IT CTX": "Cortical_Pyr",
+    "357_CA3-do": "CA3_Pyr",
+    "382_SMC-Peri": "Pericyte",
+    "90_Sst": "Interneuron",
+    "248_L5 PT CTX": "Cortical_Pyr",
+    "365_Oligo": "OPC",
+    "125_L2 IT APr": "Cortical_Pyr",
+    "314_L6b CTX": "Cortical_Pyr",
+    "315_L6b CTX": "Cortical_Pyr",
+    "235_L6 IT ENTl": "Cortical_Pyr",
+    "167_L2/3 IT CTX": "Cortical_Pyr",
+    "216_L5/6 IT TPE-ENT": "Cortical_Pyr",
+    "329_CA1-ProS": "CA1_Pyr",
+    "81_Sst": "Interneuron",
+    "39_Sncg": "Interneuron",
+    "139_L3 IT ENTl": "Cortical_Pyr",
+    "321_SUB": "Subiculum_Pyr",
+    "99_Sst": "Interneuron",
+    "72_Sst": "Interneuron",
+    "201_L5 IT CTX": "Cortical_Pyr",
+    "200_L5 IT CTX": "Cortical_Pyr",
+    "226_L6 IT CTX": "Cortical_Pyr",
+    "288_L6 CT CTX": "Cortical_Pyr",
+    "294_CT SUB": "Subiculum_Pyr",
+    "376_Astro": "Astrocyte",
+    "217_L6 IT CTX": "Cortical_Pyr",
+    "50_Vip": "Interneuron",
+    "190_L4/5 IT CTX": "Cortical_Pyr",
+    "207_L5/6 IT CTX": "Cortical_Pyr",
+    "342_CA1": "CA1_Pyr",
+    "260_L5 PT CTX": "Cortical_Pyr",
+    "324_ProS": "Subiculum_Pyr",
+    "178_L4 IT CTX": "Cortical_Pyr",
+    "284_L6 CT CTX": "Cortical_Pyr",
+    "377_Astro": "Astrocyte",
+    "298_L6 CT ENT": "Cortical_Pyr"
+  },
+  "marker_validation": {
+    "Slc17a7": {
+      "expected_type": "Excitatory",
+      "n_control_cells": 116637,
+      "mean_expected": 0.9271459579467773,
+      "mean_other": 0.28314438462257385,
+      "pass": true
+    },
+    "Gad1": {
+      "expected_type": "Interneuron",
+      "n_control_cells": 25837,
+      "mean_expected": 0.5982322096824646,
+      "mean_other": 0.2723293602466583,
+      "pass": true
+    },
+    "Aqp4": {
+      "expected_type": "Astrocyte",
+      "n_control_cells": 49856,
+      "mean_expected": 0.2756267786026001,
+      "mean_other": 0.09937082231044769,
+      "pass": true
+    },
+    "Plp1": {
+      "expected_type": "Oligo",
+      "n_control_cells": 19833,
+      "mean_expected": 3.968945026397705,
+      "mean_other": 1.447404146194458,
+      "pass": true
+    },
+    "Pdgfra": {
+      "expected_type": "OPC",
+      "n_control_cells": 874,
+      "mean_expected": 0.08999750763177872,
+      "mean_other": 0.03290054574608803,
+      "pass": true
+    },
+    "Cx3cr1": {
+      "expected_type": "Microglia",
+      "n_control_cells": 2540,
+      "mean_expected": 0.1468038409948349,
+      "mean_other": 0.05375811085104942,
+      "pass": true
+    },
+    "Cldn5": {
+      "expected_type": "Endothelial",
+      "n_control_cells": 1232,
+      "mean_expected": 0.34048983454704285,
+      "mean_other": 0.13834255933761597,
+      "pass": true
+    }
+  },
+  "celltype_counts": {
+    "Cortical_Pyr": 78373,
+    "Astrocyte": 50374,
+    "Interneuron": 26162,
+    "CA3_Pyr": 25210,
+    "Oligo": 19945,
+    "VLMC": 7423,
+    "CA1_Pyr": 6310,
+    "DG_Granule": 5539,
+    "Subiculum_Pyr": 4957,
+    "Microglia": 2547,
+    "Endothelial": 1235,
+    "OPC": 876,
+    "Pericyte": 824
+  },
+  "low_confidence_cells": 161139,
+  "n_cells": 229775,
+  "n_sections": 4,
+  "n_mouse_blocks": 3,
+  "domains": [
+    {
+      "section": "GSM8449354_section1",
+      "domain": "0",
+      "n_cells": 1163,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.09504567086696625,
+        "CA3": -0.2063915878534317,
+        "DG": -0.11053609848022461,
+        "White_Matter": -0.6729506850242615
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "1",
+      "n_cells": 813,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.07831678539514542,
+        "CA3": -0.11295796185731888,
+        "DG": 0.028910567983984947,
+        "White_Matter": -0.11991451680660248
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "10",
+      "n_cells": 352,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.0018279931973665953,
+        "CA3": -0.2372085154056549,
+        "DG": -0.11461932957172394,
+        "White_Matter": -0.36714527010917664
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "11",
+      "n_cells": 650,
+      "region": "DG",
+      "marker_zscores": {
+        "CA1": 0.014761977829039097,
+        "CA3": 0.02667298913002014,
+        "DG": 1.096397042274475,
+        "White_Matter": -0.8107812404632568
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "12",
+      "n_cells": 733,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.036916736513376236,
+        "CA3": 1.1880601644515991,
+        "DG": -0.08592662960290909,
+        "White_Matter": -0.6417815685272217
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "13",
+      "n_cells": 750,
+      "region": "CA1",
+      "marker_zscores": {
+        "CA1": 0.6566997766494751,
+        "CA3": -0.2241770476102829,
+        "DG": -0.07804672420024872,
+        "White_Matter": -0.30550941824913025
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "14",
+      "n_cells": 2348,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.029609819874167442,
+        "CA3": 0.24455326795578003,
+        "DG": 0.08508353680372238,
+        "White_Matter": -0.08440987765789032
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "2",
+      "n_cells": 903,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.06634929031133652,
+        "CA3": -0.15067805349826813,
+        "DG": -0.08272768557071686,
+        "White_Matter": -0.48776865005493164
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "3",
+      "n_cells": 2310,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.05708637833595276,
+        "CA3": -0.14558081328868866,
+        "DG": -0.1066046878695488,
+        "White_Matter": -0.19113393127918243
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "4",
+      "n_cells": 3922,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.06380333006381989,
+        "CA3": -0.21181166172027588,
+        "DG": -0.025744840502738953,
+        "White_Matter": 0.9073166847229004
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "5",
+      "n_cells": 825,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.024571634829044342,
+        "CA3": -0.12984588742256165,
+        "DG": -0.09450485557317734,
+        "White_Matter": -0.32027313113212585
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "6",
+      "n_cells": 1506,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.08458811789751053,
+        "CA3": -0.010390684939920902,
+        "DG": -0.09045818448066711,
+        "White_Matter": -0.4767571985721588
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "7",
+      "n_cells": 1191,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": 0.02641095593571663,
+        "CA3": -0.161723330616951,
+        "DG": -0.03683280199766159,
+        "White_Matter": 0.4483937621116638
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "8",
+      "n_cells": 2823,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.018381452187895775,
+        "CA3": 0.23004408180713654,
+        "DG": -0.006890378426760435,
+        "White_Matter": 0.1555275022983551
+      }
+    },
+    {
+      "section": "GSM8449354_section1",
+      "domain": "9",
+      "n_cells": 1173,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.0022928493563085794,
+        "CA3": 0.07685422897338867,
+        "DG": 0.045974001288414,
+        "White_Matter": -0.19882068037986755
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "0",
+      "n_cells": 603,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.03085082396864891,
+        "CA3": -0.15416838228702545,
+        "DG": -0.06196597218513489,
+        "White_Matter": -0.6039115786552429
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "1",
+      "n_cells": 1332,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.0240913275629282,
+        "CA3": -0.012484351173043251,
+        "DG": -0.0806104987859726,
+        "White_Matter": -0.5408804416656494
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "10",
+      "n_cells": 613,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.012562740594148636,
+        "CA3": 0.011754362843930721,
+        "DG": 0.056624334305524826,
+        "White_Matter": -0.17803066968917847
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "11",
+      "n_cells": 2798,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.032387875020504,
+        "CA3": -0.018203388899564743,
+        "DG": -0.05270830914378166,
+        "White_Matter": -0.08239944279193878
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "12",
+      "n_cells": 554,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.07219219207763672,
+        "CA3": -0.008865563198924065,
+        "DG": -0.06605065613985062,
+        "White_Matter": -0.5159635543823242
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "13",
+      "n_cells": 670,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.02894858829677105,
+        "CA3": 0.9777990579605103,
+        "DG": -0.0345393605530262,
+        "White_Matter": -0.3728121519088745
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "2",
+      "n_cells": 1645,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.11944573372602463,
+        "CA3": -0.14576977491378784,
+        "DG": -0.07758066803216934,
+        "White_Matter": -0.3330312669277191
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "3",
+      "n_cells": 863,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": 0.03702389448881149,
+        "CA3": -0.10652029514312744,
+        "DG": 0.0165224801748991,
+        "White_Matter": 0.26638102531433105
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "4",
+      "n_cells": 633,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.02400928921997547,
+        "CA3": -0.11778450757265091,
+        "DG": -0.03470606729388237,
+        "White_Matter": 0.0491754524409771
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "5",
+      "n_cells": 2924,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.04740852117538452,
+        "CA3": -0.1433933973312378,
+        "DG": 0.01072047371417284,
+        "White_Matter": 0.9216518402099609
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "6",
+      "n_cells": 301,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.02937283366918564,
+        "CA3": -0.09336671978235245,
+        "DG": -0.05859988555312157,
+        "White_Matter": -0.3569224774837494
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "7",
+      "n_cells": 844,
+      "region": "DG",
+      "marker_zscores": {
+        "CA1": -0.0655272975564003,
+        "CA3": 0.03627578169107437,
+        "DG": 0.551780104637146,
+        "White_Matter": -0.3224387764930725
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "8",
+      "n_cells": 542,
+      "region": "CA1",
+      "marker_zscores": {
+        "CA1": 0.49048611521720886,
+        "CA3": -0.09210493415594101,
+        "DG": -0.05164509639143944,
+        "White_Matter": -0.13415412604808807
+      }
+    },
+    {
+      "section": "GSM8449354_section2",
+      "domain": "9",
+      "n_cells": 4077,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.03627677634358406,
+        "CA3": 0.09224226325750351,
+        "DG": 0.00028231192845851183,
+        "White_Matter": 0.0010132779134437442
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "0",
+      "n_cells": 3526,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.12285380065441132,
+        "CA3": -0.16103804111480713,
+        "DG": -0.09437147527933121,
+        "White_Matter": -0.7756317257881165
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "1",
+      "n_cells": 3542,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.016595974564552307,
+        "CA3": -0.15329794585704803,
+        "DG": -0.11870486289262772,
+        "White_Matter": -0.7677938938140869
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "10",
+      "n_cells": 15362,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.06613222509622574,
+        "CA3": 0.407995343208313,
+        "DG": 0.06962461024522781,
+        "White_Matter": 0.32682111859321594
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "11",
+      "n_cells": 2818,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.16364260017871857,
+        "CA3": -0.15895837545394897,
+        "DG": -0.06228575482964516,
+        "White_Matter": 0.06289543956518173
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "12",
+      "n_cells": 3864,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.07665970176458359,
+        "CA3": 0.9803778529167175,
+        "DG": -0.06309960782527924,
+        "White_Matter": -0.5202881693840027
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "13",
+      "n_cells": 4351,
+      "region": "DG",
+      "marker_zscores": {
+        "CA1": -0.05324289947748184,
+        "CA3": 0.026070471853017807,
+        "DG": 1.2751110792160034,
+        "White_Matter": -0.5652385950088501
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "14",
+      "n_cells": 5745,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.08619778603315353,
+        "CA3": -0.12199543416500092,
+        "DG": -0.07944519817829132,
+        "White_Matter": 0.5102827548980713
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "15",
+      "n_cells": 2933,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.07631649076938629,
+        "CA3": -0.034490734338760376,
+        "DG": -0.09102041274309158,
+        "White_Matter": 0.052417151629924774
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "16",
+      "n_cells": 2077,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": 0.007254231721162796,
+        "CA3": -0.0015266245463863015,
+        "DG": -0.024965275079011917,
+        "White_Matter": 0.8106635808944702
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "17",
+      "n_cells": 818,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.12332630157470703,
+        "CA3": -0.11394237726926804,
+        "DG": 0.18494480848312378,
+        "White_Matter": -0.3548857867717743
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "2",
+      "n_cells": 11332,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.09140785783529282,
+        "CA3": -0.15122278034687042,
+        "DG": 0.0037766769528388977,
+        "White_Matter": 0.3326386511325836
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "3",
+      "n_cells": 17363,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.07096290588378906,
+        "CA3": -0.05077337846159935,
+        "DG": -0.10051333904266357,
+        "White_Matter": -0.11933644860982895
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "4",
+      "n_cells": 6112,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.08368527889251709,
+        "CA3": -0.04232512041926384,
+        "DG": -0.10513781011104584,
+        "White_Matter": -0.4706594944000244
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "5",
+      "n_cells": 7694,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.09626757353544235,
+        "CA3": -0.059671591967344284,
+        "DG": -0.07401884347200394,
+        "White_Matter": -0.24644406139850616
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "6",
+      "n_cells": 10147,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.11008425056934357,
+        "CA3": -0.1349964290857315,
+        "DG": -0.11014043539762497,
+        "White_Matter": -0.7614952325820923
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "7",
+      "n_cells": 10223,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": 0.04536893218755722,
+        "CA3": -0.06786969304084778,
+        "DG": -0.01741131953895092,
+        "White_Matter": -0.16437304019927979
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "8",
+      "n_cells": 4608,
+      "region": "CA1",
+      "marker_zscores": {
+        "CA1": 1.1495558023452759,
+        "CA3": -0.12444663047790527,
+        "DG": -0.11931239068508148,
+        "White_Matter": -0.7586114406585693
+      }
+    },
+    {
+      "section": "GSM9659883_section1",
+      "domain": "9",
+      "n_cells": 11406,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.1034652590751648,
+        "CA3": -0.15447156131267548,
+        "DG": -0.005364918615669012,
+        "White_Matter": 1.4226930141448975
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "0",
+      "n_cells": 3398,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.05167974904179573,
+        "CA3": -0.05633460357785225,
+        "DG": -0.052594199776649475,
+        "White_Matter": -0.3341630697250366
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "1",
+      "n_cells": 6643,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.030679825693368912,
+        "CA3": -0.04203430563211441,
+        "DG": -0.022062957286834717,
+        "White_Matter": 0.9412004947662354
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "10",
+      "n_cells": 3826,
+      "region": "DG",
+      "marker_zscores": {
+        "CA1": -0.03938229754567146,
+        "CA3": -0.025630483403801918,
+        "DG": 0.5538263916969299,
+        "White_Matter": -0.3232923746109009
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "2",
+      "n_cells": 15097,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.04505617916584015,
+        "CA3": -0.031583063304424286,
+        "DG": -0.04763434827327728,
+        "White_Matter": -0.15623272955417633
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "3",
+      "n_cells": 6908,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.013297393918037415,
+        "CA3": -0.026244275271892548,
+        "DG": -0.0033469973132014275,
+        "White_Matter": -0.031131455674767494
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "4",
+      "n_cells": 10916,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.03980810567736626,
+        "CA3": -0.012811648659408092,
+        "DG": -0.04978524520993233,
+        "White_Matter": -0.15604665875434875
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "5",
+      "n_cells": 7606,
+      "region": "White_Matter",
+      "marker_zscores": {
+        "CA1": -0.018011435866355896,
+        "CA3": -0.01610720343887806,
+        "DG": -0.008446099236607552,
+        "White_Matter": 0.3129075765609741
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "6",
+      "n_cells": 2700,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.03666231036186218,
+        "CA3": 0.2760642170906067,
+        "DG": 0.02080022171139717,
+        "White_Matter": 0.1951364427804947
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "7",
+      "n_cells": 2624,
+      "region": "CA3",
+      "marker_zscores": {
+        "CA1": -0.057785406708717346,
+        "CA3": 0.37088578939437866,
+        "DG": -0.051573194563388824,
+        "White_Matter": -0.17796725034713745
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "8",
+      "n_cells": 4854,
+      "region": "CA1",
+      "marker_zscores": {
+        "CA1": 0.43961432576179504,
+        "CA3": -0.0486934594810009,
+        "DG": -0.05954962968826294,
+        "White_Matter": -0.3381497263908386
+      }
+    },
+    {
+      "section": "GSM9659884_section1",
+      "domain": "9",
+      "n_cells": 1420,
+      "region": "Unresolved",
+      "marker_zscores": {
+        "CA1": -0.006737707648426294,
+        "CA3": 0.0049085249193012714,
+        "DG": -0.05315813049674034,
+        "White_Matter": -0.28267940878868103
+      }
+    }
+  ],
+  "banksy": {
+    "lambda": 0.8,
+    "k": 15,
+    "max_m": 0,
+    "pca_components": 20,
+    "leiden_resolution": 0.5,
+    "seed": 42
+  },
+  "anatomical_region_counts": {
+    "Unresolved": 129688,
+    "White_Matter": 53709,
+    "CA3": 25953,
+    "CA1": 10754,
+    "DG": 9671
+  },
+  "output": "data\\hippo_stereoseq.h5ad"
+}

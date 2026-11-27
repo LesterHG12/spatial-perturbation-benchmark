@@ -1,0 +1,9 @@
+{
+  "sample": "Lung_Metastasis_M002",
+  "category": "perturbation",
+  "portal": "https://spac.pku-genomics.org/#/download",
+  "public_share_id": "YoLrBMNv6Q5",
+  "file": "filtered_guide_bc_matrix.h5",
+  "bytes": 29483193,
+  "sha256": "90aeac82230c196a14935a95a16741dbaba871fd5cf5d912970876ddac449eed"
+}

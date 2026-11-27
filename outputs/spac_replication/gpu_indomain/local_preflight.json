@@ -1,0 +1,39 @@
+{
+  "n_panel_genes": 2787,
+  "n_exact_matched_centers": 602,
+  "n_scored_high_loci": 34,
+  "mice": [
+    {
+      "mouse": "M001",
+      "exact_matched_centers": 188,
+      "high_locus_centers": 130,
+      "ntc_centers": 24,
+      "clean_nodes_excluding_target_neighborhoods": 9142,
+      "clean_edges": 112519,
+      "min_clean_target_distance_um": 80.39900496896712
+    },
+    {
+      "mouse": "M002",
+      "exact_matched_centers": 188,
+      "high_locus_centers": 128,
+      "ntc_centers": 24,
+      "clean_nodes_excluding_target_neighborhoods": 65425,
+      "clean_edges": 882680,
+      "min_clean_target_distance_um": 80.39900496896712
+    },
+    {
+      "mouse": "M003",
+      "exact_matched_centers": 226,
+      "high_locus_centers": 162,
+      "ntc_centers": 24,
+      "clean_nodes_excluding_target_neighborhoods": 76652,
+      "clean_edges": 1048048,
+      "min_clean_target_distance_um": 80.39900496896712
+    }
+  ],
+  "hippocampus_lock_count": 47,
+  "prior_wallet_billed_usd": 6.203600000000001,
+  "prior_conservative_reserve_usd": 7.267521704750013,
+  "notes": "The 602 centers span three mice and include NTC and centering-family controls. A primary M003-only run scores only its documented subset; all 602 require mouse-rotated predictions.",
+  "pod_created": false
+}

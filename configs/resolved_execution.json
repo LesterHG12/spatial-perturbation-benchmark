@@ -1,0 +1,36 @@
+{
+  "source_precedence": [
+    "explicit user instructions and clarifications",
+    "experiment_spec.yaml",
+    "methodology critique and execution protocol",
+    "embedded manifest defaults"
+  ],
+  "receiver_filter": "guide_umi_count == 0 AND is_perturbed == False",
+  "control_matching_annulus_um": [
+    100,
+    250
+  ],
+  "control_exclusion_radius_um": 30.0,
+  "radius_expansion_to_400um_allowed": false,
+  "primary_knn": 15,
+  "canonical_biophysical_contact_radius_um": 25,
+  "legacy_contact_15um_is_distinct_sensitivity_graph": true,
+  "mouse_id_rule": "GEO sample accession; 3 blocks per explicit user clarification",
+  "section_rule": "150um components of GSM8449354; two main tissues; one singleton retained and flagged out of analysis",
+  "annotation_reference": "Allen 10x published trimmed means; rank-based transfer; seven validation markers withheld",
+  "training_control_rule": "Animal-blocked clean-niche subgraphs, per explicit user update: train GSM8449354/GSM9659884 clean nodes and edges >80um from targeting; validate/test GSM9659883; all 3 LOMO rotations",
+  "macro_basis": "section-invariant normalized graph Laplacian and smoothed composition; no raw-slide coordinate features",
+  "cis_operator": "denoised max(mu_g - 3*sigma_g, 0), directed CollecTRI downstream masks only",
+  "receptor_gate": "unperturbed receiver-subtype smoothing",
+  "phase1_failure_recovery": "Stop immediately below 3 high-tier loci as user required; do not automatically select another graph after that stop",
+  "budget_ledger": "outputs/compute_ledger.json",
+  "cis_qc_primary": "Single-target cells, stratified van Elteren by mouse/subtype; safe controls >=10 otherwise clean-control fallback; expression >=5% union; calibrated gate requires benchmark rank<=4/17 AND benchmark>=100 AND FDR10>=25",
+  "cis_qc_sensitivity": "All locus-positive cells including co-targets, and requested four-subtype neuronal Lrrk2 subset; informational only, excluded from ranks/gate",
+  "trans_cis_separation": "30um T02 trans matching recalculated from empirical single-target guide channels; T01 train_ctrl/val_ctrl and all denoisers remain byte-identical at their original 80um exclusion",
+  "t03_reliability": "User-calibrated animal-disjoint log2FCs by All/Neuronal/Glial pool; transform each partition using locus-specific n_A/n_B, then average; 50 whole-block bootstrap replicates; high if same-pool rho_full>=0.25 AND rho_split>0.08; ASH diagnostic only",
+  "t03_uncertainty_limit": "three accession/animal blocks, four sections; bootstrap resamples are not additional independent biological replicates; user-specified count adjustment and union across three receiver pools are calibrated point-estimate criteria, not multiplicity-adjusted biological discovery",
+  "observational_split_exclusion_radius_um": 80.0,
+  "primary_evaluation_loci": "outputs/primary_evaluation_loci.json; only verified high loci and their verified receiver pools, normalized by sqrt(rho_full); all 17 loci supplementary; SPAC-seq required at T13",
+  "trans_primary_ground_truth": "data/processed/ground_truth_trans_lineages.parquet",
+  "trans_prediction_units": "Pool predicted and observed linear-normalized expression with the same receiver pool and controls before log2FC; never normalize a mean-log difference against a log2FC ceiling"
+}

@@ -1,0 +1,80 @@
+{
+  "estimator": "van Elteren, weights 1/(N_stratum+1), zero/midrank tie correction, two-sided asymptotic normal p values",
+  "method_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8717684/",
+  "blocks": [
+    "mouse_id",
+    "cell_type"
+  ],
+  "case_rule": "positive count in the tested locus channel AND n_targeting_guides==1; no spatial-annulus exclusion",
+  "control_rule": "same mouse/subtype safe-harbour-only cells if >=10 available; otherwise all same-stratum is_clean_control cells",
+  "gene_filter": "detected in >=5% of evaluated case/control union; BH applied only to tested genes",
+  "log2fc": "case-stratum-count-weighted linear library-normalized means; log2((case+1e-6)/(control+1e-6))",
+  "benchmark_count_definition": "stratified p<0.05 and abs(log2FC)>0.5, as requested; distinct from BH FDR counts",
+  "co_guide_limit": "n_targeting_guides>=1 all-guide cells are a secondary sensitivity; primary cis and trans exclude co-delivered second knockouts",
+  "all_guide_Lrrk2_sensitivity": {
+    "n_centers_all": 95.0,
+    "n_controls": 83664.0,
+    "n_single_guide_centers": 53.0,
+    "n_co_guide_centers": 42.0,
+    "n_mouse_blocks": 3.0,
+    "n_strata": 15.0,
+    "n_genes_tested": 1629.0,
+    "n_degs_fdr05": 93.0,
+    "n_degs_fdr10": 153.0,
+    "n_degs_benchmark": 136.0,
+    "min_fdr": 0.0008674861915644,
+    "rank_fdr10": 13.0,
+    "rank_benchmark": 1.0
+  },
+  "all_guide_sensitivity_source": "outputs\\t02_cis_qc_all_guides.csv",
+  "primary_cohort": "single_targeting_guide",
+  "neuronal_sensitivity": {
+    "locus": "Lrrk2_neuronal",
+    "n_centers_all": 30,
+    "n_controls": 23316,
+    "n_single_guide_centers": 30,
+    "n_co_guide_centers": 0,
+    "n_multitarget_centers": 0,
+    "n_mouse_blocks": 3,
+    "n_strata": 8,
+    "n_genes_tested": 1697,
+    "n_degs_fdr05": 2,
+    "n_degs_fdr10": 22,
+    "n_degs_benchmark": 161,
+    "min_fdr": 0.013064128308103723,
+    "cohort": "single_targeting_guide_neuronal_sensitivity",
+    "gating": false
+  },
+  "neuronal_type_map": {
+    "Excitatory_CA1": "CA1_Pyr",
+    "Excitatory_CA3": "CA3_Pyr",
+    "Dentate_Granule": "DG_Granule",
+    "Inhibitory": "Interneuron"
+  },
+  "gate": {
+    "passed": true,
+    "benchmark_rank": 1,
+    "benchmark_rank_passed": true,
+    "benchmark_count_passed": true,
+    "fdr10_count_passed": true,
+    "calibration": "explicit user update: benchmark rank<=4/17 AND benchmark>=100 AND FDR10>=25",
+    "Lrrk2": {
+      "n_centers_all": 53,
+      "n_controls": 83664,
+      "n_single_guide_centers": 53,
+      "n_co_guide_centers": 0,
+      "n_multitarget_centers": 0,
+      "n_mouse_blocks": 3,
+      "n_strata": 15,
+      "n_genes_tested": 1626,
+      "n_degs_fdr05": 6,
+      "n_degs_fdr10": 33,
+      "n_degs_benchmark": 120,
+      "min_fdr": 0.04046656761410106,
+      "cohort": "single_targeting_guide_primary",
+      "rank_fdr10": 12.0,
+      "rank_benchmark": 1.0,
+      "gating": NaN
+    }
+  }
+}

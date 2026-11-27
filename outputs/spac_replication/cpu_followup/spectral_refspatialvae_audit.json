@@ -1,0 +1,9 @@
+{
+  "model": "refspatialvae",
+  "wall_seconds": 31.80580109998118,
+  "n_genes": 17257,
+  "scope": "same 41 loci and previously sampled M003 centers; exact ring means",
+  "centering": "Subtract gene and spatial-feature means separately within each locus",
+  "permutation": "Shuffle center positions only within their locus; preserve receiver rings and outcome rows",
+  "pooling": "Energy is pooled across locus-centered rows; stronger ring shifts contribute more"
+}

@@ -1,0 +1,23 @@
+{
+  "seed": 51089,
+  "seeds": 1,
+  "fraction_squared_downstream_magnitude_relocated": 0.9970714517662658,
+  "magnitude_units": "sender linear CP10k L2, exact per center",
+  "fixed": "target dose, within-locus gene relabeling, LR membership, sign, NTC, case ring",
+  "candidate": "24 closest feasible assignments by basal log1p expression, training mask unchanged",
+  "model_timing": [
+    {
+      "model": "cellina_mlp",
+      "seconds": 4.4664843999780715
+    },
+    {
+      "model": "cellina_gat",
+      "seconds": 4.3649495000136085
+    },
+    {
+      "model": "refspatialvae",
+      "seconds": 1.344596199982334
+    }
+  ],
+  "total_seconds": 12.553883199987467
+}

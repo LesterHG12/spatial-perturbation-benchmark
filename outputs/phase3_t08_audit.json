@@ -1,0 +1,32 @@
+{
+  "task": "T08",
+  "status": "completed",
+  "heldout_mouse": "GSM9659883",
+  "n_output_genes": 28990,
+  "macro_rff_energy_fraction": 0.20686249518449837,
+  "observed_macro_rff_energy_fraction": 0.11381805561707242,
+  "anatomical_region_r2": 0.05471107815483235,
+  "n_primary_model_locus_rows": 36,
+  "n_zero_shift_rows": 0,
+  "all_zero_shift_policy": "zero ratio is explicitly flagged; excluded from nonzero-pattern means",
+  "full_gene_projections_on_cuda": true,
+  "model_training_used_coordinates": false,
+  "frequency_units": "cycles per micrometre, phase=2*pi*f dot centered raw within-section coordinates",
+  "bands": {
+    "macro": [
+      0,
+      0.004
+    ],
+    "meso": [
+      0.004,
+      0.02
+    ],
+    "micro": [
+      0.02,
+      0.1
+    ]
+  },
+  "projection_order": "mutually orthogonal macro then residual meso then residual micro; remainder reported",
+  "observation_unit": "verified center-receiver instance; repeated receiver cells are descriptive contexts, not independent biological replicates",
+  "comparison_limit": "Observed receiver-level shifts include capture noise; report raw and mean-centered energy and matched anatomical-region regressions"
+}
