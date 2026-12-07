@@ -1,0 +1,472 @@
+{
+  "day2_decision_point": {
+    "d1_literal_verdict": "KILLED_BY_LITERAL_HALF_A_NOISE_FLOOR",
+    "d1_debiased_signal_verdict": "KILLED_EVEN_AGAINST_DEBIASED_SIGNAL_PR",
+    "d7_verdict": "MIDDLE_CASE",
+    "kill_combination_triggered_literal": false,
+    "kill_combination_triggered_debiased": false
+  },
+  "verdicts": {
+    "D1": {
+      "diagnostic": "D1",
+      "literal_pdf_verdict": "KILLED_BY_LITERAL_HALF_A_NOISE_FLOOR",
+      "debiased_signal_verdict": "KILLED_EVEN_AGAINST_DEBIASED_SIGNAL_PR",
+      "measured_pr_mouse2_all": 14.323813671780526,
+      "half_a_pr_band_95": [
+        14.403845987251463,
+        14.534839078438637,
+        14.651979326098264
+      ],
+      "pure_noise_diff_pr_band_95": [
+        15.167813879378185,
+        15.22259277544863,
+        15.256823014648965
+      ],
+      "cross_half_signal_pr_band_95": [
+        0.9261863391625259,
+        1.090277534297777,
+        1.2397091403794356
+      ],
+      "gene_shuffle_upper_pr_band_95": [
+        14.9973520305241,
+        15.008799927100382,
+        15.020400470810584
+      ],
+      "core_model_pr_hard_zero": {
+        "cellina_gat": 2.3660012637391907,
+        "cellina_mlp": 9.959643680131151,
+        "linear_cis_shift": 10.988213398048089,
+        "refspatialvae": 3.7338357483745357,
+        "spatialprop_raw": 9.16437876193278,
+        "spatialprop_tempered": 2.745760370589657
+      },
+      "cells_below_half_a_lo_of_9": {
+        "cellina_mlp": 9,
+        "cellina_gat": 9,
+        "refspatialvae": 9
+      },
+      "cells_below_cross_half_signal_lo_of_9": {
+        "cellina_mlp": 0,
+        "cellina_gat": 0,
+        "refspatialvae": 0
+      },
+      "loo_pr_ranges": {
+        "Measured": [
+          13.341667118193305,
+          13.70801061910289
+        ],
+        "cellina_gat": [
+          2.0241895417973237,
+          6.151928648241934
+        ],
+        "cellina_mlp": [
+          9.09202686350728,
+          9.883389724011
+        ],
+        "linear_cis_shift": [
+          10.123659233529661,
+          10.898977072121538
+        ],
+        "refspatialvae": [
+          2.9372772135996543,
+          3.7543189685423783
+        ],
+        "spatialprop_raw": [
+          8.361569929483403,
+          9.08193771543032
+        ],
+        "spatialprop_tempered": [
+          2.070310844183276,
+          3.9352837972738643
+        ]
+      },
+      "note": "Half-A single-split PR is 14.53 (95% band [14.40, 14.65]) vs full-data Measured PR 14.32 and pure-noise (A-B)/2 PR 15.22. As predicted by sampling-noise inflation, Half-A PR is near 14-15 because halving N increases i.i.d. locus noise. Crucially, the noise-corrected cross-half signal PR is 1.09 (95% band [0.93, 1.24])."
+    },
+    "D2": {
+      "diagnostic": "D2",
+      "verdict": "CONFIRMED",
+      "half_min_nonzero_linear": 2.6943836760977062e-05,
+      "core_3models_20cell_max_amp_ratio": 0.044845739945856035,
+      "core_3models_20cell_min_rel_error": 0.9870514085175465,
+      "core_3models_10pct_max_amp_ratio": 0.0035552717985863768,
+      "core_3models_vst_shifted_log1p_max_amp_ratio": 0.0035269652335516433,
+      "per_model_max_amp_20cell": {
+        "cellina_mlp": 0.044845739945856035,
+        "cellina_gat": 0.02399573244824886,
+        "refspatialvae": 0.006955845969993394
+      },
+      "per_model_min_rel_20cell": {
+        "cellina_mlp": 0.9870514085175465,
+        "cellina_gat": 0.9944326525133435,
+        "refspatialvae": 0.9991450526720057
+      },
+      "spearman_scale_invariance_max_drift": 0.0,
+      "note": "Across all 20 (detection x pseudocount) cells for all 3 core models, max median amplitude ratio is 0.0448 (<0.20) and min relative error is 0.9871 (>0.95). Pseudocount-free shifted_log1p VST max amplitude ratio is 0.0035."
+    },
+    "D3": {
+      "diagnostic": "D3",
+      "verdict": "CONFIRMED",
+      "core_model_model_cosine_range": [
+        0.3754771944609059,
+        0.5894352008638334
+      ],
+      "core_model_data_cosine_range": [
+        0.14540635820258238,
+        0.2711827010198949
+      ],
+      "independent_pair_gat_vs_refvae_cosine": 0.49808320567669107,
+      "independent_pair_gat_vs_refvae_angle1_deg": 24.142815183906123,
+      "independent_pair_gat_vs_refvae_top5_angles_deg": [
+        24.142815183906123,
+        34.50044469959399,
+        35.47194430827021,
+        43.03287573515363,
+        45.59862796183437
+      ],
+      "best_named_axis_for_v1_eq": {
+        "axis": "measured_truth_pc1",
+        "cosine": 0.15664851292443543,
+        "abs_cosine": 0.15664851292443543,
+        "pearson_r": 0.23573280362144214
+      },
+      "linear_cis_shift_vs_gat_cosine": 0.5833903612272753,
+      "linear_cis_shift_top3_shared_energy_frac": 0.17094553945799493,
+      "note": "Model-model cosine [0.375, 0.589] vs model-data [0.145, 0.271]; independent pair (Cellina GAT vs RefSpatialVAE) 1st principal angle = 24.1 deg; top named axis for v1 is measured_truth_pc1 (|cos|=0.157)."
+    },
+    "D4": {
+      "diagnostic": "D4",
+      "verdict": "CONFIRMED_ATTRIBUTED_SHARED_CONTROL_DENOMINATOR_LEAK",
+      "positive_control_passed": true,
+      "positive_control_matched_snr_diff": 0.28735697804209803,
+      "positive_control_matched_snr_p": 7.62939453125e-06,
+      "mouse2_17loci_models_confirming_intra_ge_sec": "5/5",
+      "per_model_mouse2_17loci": [
+        {
+          "model": "cellina_mlp",
+          "diff_intra_minus_sec_mean": 0.009255954556221453,
+          "diff_raw_ci95_lo": -0.03625389291473123,
+          "diff_raw_ci95_hi": 0.05581496158048748,
+          "wilcoxon_p_two_sided": 0.6112213134765625,
+          "ci_contains_zero_or_favors_intra": true
+        },
+        {
+          "model": "cellina_gat",
+          "diff_intra_minus_sec_mean": 0.0035098545890846194,
+          "diff_raw_ci95_lo": -0.07079623000925728,
+          "diff_raw_ci95_hi": 0.0661590049422574,
+          "wilcoxon_p_two_sided": 0.3060455322265625,
+          "ci_contains_zero_or_favors_intra": true
+        },
+        {
+          "model": "refspatialvae",
+          "diff_intra_minus_sec_mean": -0.014032341586725035,
+          "diff_raw_ci95_lo": -0.04409263622303525,
+          "diff_raw_ci95_hi": 0.017217045318233915,
+          "wilcoxon_p_two_sided": 0.4037628173828125,
+          "ci_contains_zero_or_favors_intra": true
+        },
+        {
+          "model": "spatialprop_raw",
+          "diff_intra_minus_sec_mean": 0.03787518520586062,
+          "diff_raw_ci95_lo": -0.03656523481326971,
+          "diff_raw_ci95_hi": 0.10971409115763105,
+          "wilcoxon_p_two_sided": 0.1454315185546875,
+          "ci_contains_zero_or_favors_intra": true
+        },
+        {
+          "model": "spatialprop_tempered",
+          "diff_intra_minus_sec_mean": 0.022662060584000082,
+          "diff_raw_ci95_lo": -0.044763604148470096,
+          "diff_raw_ci95_hi": 0.0901387671054407,
+          "wilcoxon_p_two_sided": 0.120208740234375,
+          "ci_contains_zero_or_favors_intra": true
+        }
+      ],
+      "direct_cis_vs_ring_truth_cosine": 0.03364370707726407,
+      "ring_attribution": "SHARED_CONTROL_DENOMINATOR_LEAK",
+      "note": "Positive control PASSED (matched SNR secretome - intracellular = +0.287, Wilcoxon p=7.63e-06); 5/5 models have 95% CI containing 0 or favoring intracellular across 17 loci.",
+      "ring_attribution_eval_mode": "modeB_ring_receiver_forward_fp32",
+      "ring2_over_ring1_gain_ratio_median": 1.0027702494558008,
+      "ring_attribution_note": "Median Ring 2/Ring 1 gain ratio is 0.341 in Mode A (fixed predictions scored against each ring's truth) and 1.003 in Mode B (fresh strict-FP32 receiver-forward passes). Under leak-free direct additive delta, Mode B gain collapses to R1=+0.0123, R2=+0.0044.",
+      "modeA_ring2_over_ring1_gain_ratio_median": 0.3409936014170757,
+      "modeB_ring2_over_ring1_gain_ratio_median": 1.0027702494558008,
+      "leak_free_additive_ring1_gain_median": 0.0122568002119449,
+      "leak_free_additive_ring2_gain_median": 0.0044128029824382
+    },
+    "D5": {
+      "diagnostic": "D5",
+      "verdict": "CONFIRMED",
+      "fitted_scalars": {
+        "S2_spread_cis_oracle": 0.32234948838172695,
+        "S2_spread_cis_hard_zero": 0.8529124044244822,
+        "S2_spread_cis_oracle_ell15": 0.6306402604909295,
+        "S2_spread_cis_oracle_ell40": 0.2076918388573793
+      },
+      "max_core_model_smoother_cosine_hard_zero": 0.6103899219763377,
+      "max_core_model_smoother_cosine_oracle": 0.9419704904742773,
+      "s2_spread_cis_oracle_de_rho": 0.5077048927948975,
+      "smoother_summary": [
+        {
+          "smoother": "S1_ring_subtype_mean",
+          "fitted_scalar": NaN,
+          "de_weighted_primary_12_allpool": 0.6748243670247985,
+          "out_of_mouse_de_rho_12_allpool": 0.17402810070251754,
+          "all_gene_systema_rho_17": 0.3197307743372361,
+          "mean_cosine_to_truth": 0.46738117936103574,
+          "median_amplitude_ratio": 0.22004733975072396,
+          "median_variance_explained": 0.1707855053796804
+        },
+        {
+          "smoother": "S2_spread_cis_oracle",
+          "fitted_scalar": 0.32234948838172695,
+          "de_weighted_primary_12_allpool": 0.5077048927948975,
+          "out_of_mouse_de_rho_12_allpool": 0.020617384839007095,
+          "all_gene_systema_rho_17": 0.038504882265002476,
+          "mean_cosine_to_truth": 0.0738826703919238,
+          "median_amplitude_ratio": 0.16303623909870416,
+          "median_variance_explained": -0.003409192397141547
+        },
+        {
+          "smoother": "S2_spread_cis_hard_zero",
+          "fitted_scalar": 0.8529124044244822,
+          "de_weighted_primary_12_allpool": 0.0,
+          "out_of_mouse_de_rho_12_allpool": 0.0,
+          "all_gene_systema_rho_17": -0.005415051007641899,
+          "mean_cosine_to_truth": 0.00014940683546059243,
+          "median_amplitude_ratio": 0.000535103010634933,
+          "median_variance_explained": -4.645036164596661e-07
+        },
+        {
+          "smoother": "S2_spread_cis_oracle_ell15",
+          "fitted_scalar": 0.6306402604909295,
+          "de_weighted_primary_12_allpool": 0.5026807800553824,
+          "out_of_mouse_de_rho_12_allpool": 0.023472387057434946,
+          "all_gene_systema_rho_17": 0.03745301977593324,
+          "mean_cosine_to_truth": 0.07260964695564774,
+          "median_amplitude_ratio": 0.16188862280325894,
+          "median_variance_explained": -0.0034316033334305107
+        },
+        {
+          "smoother": "S2_spread_cis_oracle_ell40",
+          "fitted_scalar": 0.2076918388573793,
+          "de_weighted_primary_12_allpool": 0.505798163382902,
+          "out_of_mouse_de_rho_12_allpool": 0.01999473566798644,
+          "all_gene_systema_rho_17": 0.03869630081675609,
+          "mean_cosine_to_truth": 0.07385302035882968,
+          "median_amplitude_ratio": 0.1651323144078026,
+          "median_variance_explained": -0.0041352873087570075
+        },
+        {
+          "smoother": "S3_composition_ridge",
+          "fitted_scalar": NaN,
+          "de_weighted_primary_12_allpool": 0.4838674470264929,
+          "out_of_mouse_de_rho_12_allpool": 0.18582477061926547,
+          "all_gene_systema_rho_17": 0.1862769611051958,
+          "mean_cosine_to_truth": 0.35682738568079075,
+          "median_amplitude_ratio": 0.3494667948165418,
+          "median_variance_explained": 0.14815461545397623
+        }
+      ],
+      "note": "Models strongly align with training-free smoothers (max cos hard_zero=0.610, oracle=0.942; S2 DE-weighted rho=0.508)."
+    },
+    "D6": {
+      "diagnostic": "D6",
+      "verdict": "REPORTED_SUPPORTING_PANEL",
+      "n_histories_parsed": 12,
+      "all_4_architectures_have_epoch_history": true,
+      "n_unique_hippo_checkpoints": 12,
+      "recon_pearson_range_across_12_ckpts": [
+        0.9668631418491518,
+        0.9921950289140651
+      ],
+      "hard_zero_cosine_range_across_12_ckpts": [
+        0.09210102601590286,
+        0.2711827010198949
+      ],
+      "spearman_recon_vs_hard_zero_cosine_n12": {
+        "rho": 0.1188811188811189,
+        "ci95": [
+          -0.6760614043976084,
+          0.7517743438422115
+        ],
+        "p": 0.712884219214772
+      },
+      "spearman_recon_vs_hard_zero_oom_rho_n12": {
+        "rho": -0.2377622377622378,
+        "ci95": [
+          -0.6956521739130433,
+          0.37188474899529944
+        ],
+        "p": 0.4568008526399232
+      },
+      "note": "Parsed all 12 per-epoch training histories (all 4 architectures x 3 mice). Across n=12 retained checkpoints, val reconstruction sits tightly in [0.967, 0.992] while hard_zero cosine sits in [0.092, 0.271] (gap=0.818; Spearman rho=0.119, 95% CI [-0.676, 0.752])."
+    },
+    "D7": {
+      "diagnostic": "D7",
+      "verdict": "MIDDLE_CASE",
+      "core_3models_mouse2_hard_zero_perm": [
+        {
+          "model": "cellina_gat",
+          "observed": 0.48356114682530604,
+          "perm_mean": -0.07665612121238062,
+          "perm_q95": 0.05177188074349429,
+          "perm_q99": 0.10966399036538862,
+          "empirical_p_one_sided": 9.999000099990002e-05,
+          "beats_q95": true
+        },
+        {
+          "model": "cellina_mlp",
+          "observed": 0.32132920433150586,
+          "perm_mean": -0.1747762119855773,
+          "perm_q95": -0.05112951592208366,
+          "perm_q99": 0.006733766880502814,
+          "empirical_p_one_sided": 9.999000099990002e-05,
+          "beats_q95": true
+        },
+        {
+          "model": "refspatialvae",
+          "observed": 0.309862555808942,
+          "perm_mean": -0.12056986932862213,
+          "perm_q95": -0.012128265066666062,
+          "perm_q99": 0.03497836933911257,
+          "empirical_p_one_sided": 9.999000099990002e-05,
+          "beats_q95": true
+        }
+      ],
+      "n_core_models_beating_q95": 3,
+      "n_core_models_beating_q99": 3,
+      "linear_cis_shift_ranks_four_way": {
+        "m1_de_weighted": 1,
+        "m2_all_gene_spearman": 1,
+        "m3_half_a_panel": 1,
+        "m4_pearson_lfc": 1
+      },
+      "ranking_flips_across_four_metrics": false,
+      "mouse2_primary12_empirical_half_de_median": 0.7890954173515718,
+      "mouse2_primary12_sb_sqrt_ceiling_median": 0.939210231586446,
+      "mouse2_primary12_archived_r_ceil_full_median": 0.6145790957425317,
+      "structural_zeros_verified": true,
+      "denominator_leak_audit": {
+        "frac_zero_control_entries_expressed": 0.15235975435721322,
+        "constant_plus_0p001_de_weighted_primary12": 0.7260223891915336,
+        "constant_plus_0p001_oom_de_rho12": 0.31233903380292366,
+        "constant_plus_0p001_all_gene_rho17": 0.3660280308504253,
+        "constant_plus_0p001_cosine_to_truth": 0.5044205993639914,
+        "random_gaussian_0p01_de_weighted_primary12": 0.13839233341345986,
+        "random_gaussian_0p01_all_gene_rho17": 0.151517613115532,
+        "leak_free_direct_additive_core_models": [
+          {
+            "model": "cellina_gat",
+            "effective_dim_pr": 1.530681572653103,
+            "mean_cosine_to_truth": -0.016205773714245083,
+            "observed": 0.014318386681240072,
+            "perm_q95": 0.017677970034419274,
+            "empirical_p_one_sided": 0.2216778322167783,
+            "beats_q95": false
+          },
+          {
+            "model": "cellina_mlp",
+            "effective_dim_pr": 2.8206116816573883,
+            "mean_cosine_to_truth": 0.012611860090258017,
+            "observed": 0.012961186969864017,
+            "perm_q95": 0.01191261525965304,
+            "empirical_p_one_sided": 0.029897010298970104,
+            "beats_q95": true
+          },
+          {
+            "model": "refspatialvae",
+            "effective_dim_pr": 3.212249168385853,
+            "mean_cosine_to_truth": 0.00016507584470037257,
+            "observed": 0.010610637874326067,
+            "perm_q95": 0.0122203116386576,
+            "empirical_p_one_sided": 0.0973902609739026,
+            "beats_q95": false
+          }
+        ],
+        "leak_free_vst_core_models": [
+          {
+            "model": "cellina_gat",
+            "effective_dim_pr": 2.822327511152549,
+            "mean_cosine_to_truth": -0.013180285305320089,
+            "observed": 0.010153499574821555,
+            "perm_q95": 0.01340236829025674,
+            "empirical_p_one_sided": 0.20217978202179782,
+            "beats_q95": false
+          },
+          {
+            "model": "cellina_mlp",
+            "effective_dim_pr": 2.4719536167507665,
+            "mean_cosine_to_truth": 0.00037525918824582775,
+            "observed": 0.011875710569932607,
+            "perm_q95": 0.010984273168216969,
+            "empirical_p_one_sided": 0.032596740325967405,
+            "beats_q95": true
+          },
+          {
+            "model": "refspatialvae",
+            "effective_dim_pr": 3.1011176003370498,
+            "mean_cosine_to_truth": 0.0008259012831368755,
+            "observed": 0.005466044636842136,
+            "perm_q95": 0.010014993665436338,
+            "empirical_p_one_sided": 0.26347365263473654,
+            "beats_q95": false
+          }
+        ]
+      },
+      "note": "3/3 core deep models clear the 95th permutation percentile (q99: 3/3); linear_cis_shift ranks across 4 metrics = {'m1_de_weighted': 1, 'm2_all_gene_spearman': 1, 'm3_half_a_panel': 1, 'm4_pearson_lfc': 1} (flips=False); empirical Half-A vs Half-B DE-weighted median rho = 0.789 (SB sqrt ceiling = 0.939 vs archived 0.615). CRITICAL DENOMINATOR-LEAK FINDING: 15.2% of (locus, gene) control entries are 0; a zero-biology constant +0.001 dummy scores DE-weighted rho=0.726 (OOM=0.312, all-gene=0.366), and under strictly zero-leak direct additive delta, Cellina GAT (p=0.222) and RefSpatialVAE (p=0.097) fail to beat permutation while all models collapse to PR=1.5-3.2."
+    },
+    "D8": {
+      "diagnostic": "D8",
+      "verdict": "CONFIRMED",
+      "grid_mode": "full",
+      "n_seeds": 3,
+      "device_used": "cuda",
+      "best_estimated_real_gamma": 2.5,
+      "best_gamma_row": {
+        "gamma_niche_to_causal": 2.5,
+        "sim_gnn_pr": 3.152162226989821,
+        "sim_pr_ratio": 0.23598134170096988,
+        "sim_gnn_amp_ratio": 0.10197419441894424,
+        "sim_cos_mlp_gnn": 0.6428368336629039,
+        "sim_cos_gnn_truth": 0.1872544410197687,
+        "sim_cos_gap": 0.26002594882477587,
+        "d_pr_z": 0.35239274202440246,
+        "d_amp_z": 1.25655808285779,
+        "d_cos_truth_z": 0.2716370598682087,
+        "d_cos_z": 0.06649367450149435,
+        "combined_distance": 0.6673318067628122
+      },
+      "signatures_reproduced": {
+        "D1_dim_collapse": true,
+        "D2_amp_collapse": true,
+        "D3_shared_bias_convergence": true,
+        "D4_spillover_bridge": false
+      },
+      "low_gamma_summary": {
+        "gamma": 0.05,
+        "gnn_pr": 12.086428995351321,
+        "gnn_amp_ratio": 0.5703590601562812,
+        "cos_mlp_gnn": 0.989567495962708,
+        "cos_gnn_truth": 0.923567238282128
+      },
+      "high_gamma_summary": {
+        "gamma": 10.0,
+        "gnn_pr": 2.2613124546386945,
+        "gnn_amp_ratio": 0.11806348059742872,
+        "cos_mlp_gnn": 0.6862532093377527,
+        "cos_gnn_truth": 0.006874759032537265
+      },
+      "note": "All three collapse signatures (D1 PR drop, D2 amplitude shrinkage, D3 MLP-GNN convergence above truth) emerge monotonically from a single latent-niche sweep; best match to real tissue at gamma=2.50."
+    }
+  },
+  "figures_created": [
+    "outputs/limits_study/d1_d8/figures/fig2_d1_d2_direction_and_amplitude.png",
+    "outputs/limits_study/d1_d8/figures/fig2_d1_d2_direction_and_amplitude.pdf",
+    "outputs/limits_study/d1_d8/figures/fig3_d3_d7_shared_bias_and_null.png",
+    "outputs/limits_study/d1_d8/figures/fig3_d3_d7_shared_bias_and_null.pdf",
+    "outputs/limits_study/d1_d8/figures/fig4_d8_d4_mechanism_and_identifiability.png",
+    "outputs/limits_study/d1_d8/figures/fig4_d8_d4_mechanism_and_identifiability.pdf",
+    "outputs/limits_study/d1_d8/figures/figS_d5_d6_controls.png",
+    "outputs/limits_study/d1_d8/figures/figS_d5_d6_controls.pdf"
+  ]
+}

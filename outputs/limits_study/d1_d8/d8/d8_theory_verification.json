@@ -1,0 +1,11 @@
+{
+  "proposition1_max_abs_cov_diff": 6.38378239159465e-16,
+  "proposition1_operator_diff_frobenius": 6.59433418062619,
+  "proposition1_verified": true,
+  "truth_pr": 16.0,
+  "gamma_0p1_ridge2_pr": 5.559905033473685,
+  "gamma_10p0_ridge2_pr": 2.3974036790457127,
+  "gamma_0p1_cos_r1_r2": 0.9794421667186406,
+  "gamma_10p0_cos_r1_r2": 0.9994465213260445,
+  "gamma_10p0_cos_r2_truth": 0.06896836870821094
+}

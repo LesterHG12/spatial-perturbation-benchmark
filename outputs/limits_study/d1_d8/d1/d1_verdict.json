@@ -1,0 +1,75 @@
+{
+  "diagnostic": "D1",
+  "literal_pdf_verdict": "KILLED_BY_LITERAL_HALF_A_NOISE_FLOOR",
+  "debiased_signal_verdict": "KILLED_EVEN_AGAINST_DEBIASED_SIGNAL_PR",
+  "measured_pr_mouse2_all": 14.323813671780526,
+  "half_a_pr_band_95": [
+    14.403845987251463,
+    14.534839078438637,
+    14.651979326098264
+  ],
+  "pure_noise_diff_pr_band_95": [
+    15.167813879378185,
+    15.22259277544863,
+    15.256823014648965
+  ],
+  "cross_half_signal_pr_band_95": [
+    0.9261863391625259,
+    1.090277534297777,
+    1.2397091403794356
+  ],
+  "gene_shuffle_upper_pr_band_95": [
+    14.9973520305241,
+    15.008799927100382,
+    15.020400470810584
+  ],
+  "core_model_pr_hard_zero": {
+    "cellina_gat": 2.3660012637391907,
+    "cellina_mlp": 9.959643680131151,
+    "linear_cis_shift": 10.988213398048089,
+    "refspatialvae": 3.7338357483745357,
+    "spatialprop_raw": 9.16437876193278,
+    "spatialprop_tempered": 2.745760370589657
+  },
+  "cells_below_half_a_lo_of_9": {
+    "cellina_mlp": 9,
+    "cellina_gat": 9,
+    "refspatialvae": 9
+  },
+  "cells_below_cross_half_signal_lo_of_9": {
+    "cellina_mlp": 0,
+    "cellina_gat": 0,
+    "refspatialvae": 0
+  },
+  "loo_pr_ranges": {
+    "Measured": [
+      13.341667118193305,
+      13.70801061910289
+    ],
+    "cellina_gat": [
+      2.0241895417973237,
+      6.151928648241934
+    ],
+    "cellina_mlp": [
+      9.09202686350728,
+      9.883389724011
+    ],
+    "linear_cis_shift": [
+      10.123659233529661,
+      10.898977072121538
+    ],
+    "refspatialvae": [
+      2.9372772135996543,
+      3.7543189685423783
+    ],
+    "spatialprop_raw": [
+      8.361569929483403,
+      9.08193771543032
+    ],
+    "spatialprop_tempered": [
+      2.070310844183276,
+      3.9352837972738643
+    ]
+  },
+  "note": "Half-A single-split PR is 14.53 (95% band [14.40, 14.65]) vs full-data Measured PR 14.32 and pure-noise (A-B)/2 PR 15.22. As predicted by sampling-noise inflation, Half-A PR is near 14-15 because halving N increases i.i.d. locus noise. Crucially, the noise-corrected cross-half signal PR is 1.09 (95% band [0.93, 1.24])."
+}

@@ -1,0 +1,43 @@
+{
+  "diagnostic": "D8",
+  "verdict": "CONFIRMED",
+  "grid_mode": "full",
+  "n_seeds": 3,
+  "device_used": "cuda",
+  "best_estimated_real_gamma": 2.5,
+  "best_gamma_row": {
+    "gamma_niche_to_causal": 2.5,
+    "sim_gnn_pr": 3.152162226989821,
+    "sim_pr_ratio": 0.23598134170096988,
+    "sim_gnn_amp_ratio": 0.10197419441894424,
+    "sim_cos_mlp_gnn": 0.6428368336629039,
+    "sim_cos_gnn_truth": 0.1872544410197687,
+    "sim_cos_gap": 0.26002594882477587,
+    "d_pr_z": 0.35239274202440246,
+    "d_amp_z": 1.25655808285779,
+    "d_cos_truth_z": 0.2716370598682087,
+    "d_cos_z": 0.06649367450149435,
+    "combined_distance": 0.6673318067628122
+  },
+  "signatures_reproduced": {
+    "D1_dim_collapse": true,
+    "D2_amp_collapse": true,
+    "D3_shared_bias_convergence": true,
+    "D4_spillover_bridge": false
+  },
+  "low_gamma_summary": {
+    "gamma": 0.05,
+    "gnn_pr": 12.086428995351321,
+    "gnn_amp_ratio": 0.5703590601562812,
+    "cos_mlp_gnn": 0.989567495962708,
+    "cos_gnn_truth": 0.923567238282128
+  },
+  "high_gamma_summary": {
+    "gamma": 10.0,
+    "gnn_pr": 2.2613124546386945,
+    "gnn_amp_ratio": 0.11806348059742872,
+    "cos_mlp_gnn": 0.6862532093377527,
+    "cos_gnn_truth": 0.006874759032537265
+  },
+  "note": "All three collapse signatures (D1 PR drop, D2 amplitude shrinkage, D3 MLP-GNN convergence above truth) emerge monotonically from a single latent-niche sweep; best match to real tissue at gamma=2.50."
+}

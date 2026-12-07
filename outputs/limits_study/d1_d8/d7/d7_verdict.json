@@ -1,0 +1,114 @@
+{
+  "diagnostic": "D7",
+  "verdict": "MIDDLE_CASE",
+  "core_3models_mouse2_hard_zero_perm": [
+    {
+      "model": "cellina_gat",
+      "observed": 0.48356114682530604,
+      "perm_mean": -0.07665612121238062,
+      "perm_q95": 0.05177188074349429,
+      "perm_q99": 0.10966399036538862,
+      "empirical_p_one_sided": 9.999000099990002e-05,
+      "beats_q95": true
+    },
+    {
+      "model": "cellina_mlp",
+      "observed": 0.32132920433150586,
+      "perm_mean": -0.1747762119855773,
+      "perm_q95": -0.05112951592208366,
+      "perm_q99": 0.006733766880502814,
+      "empirical_p_one_sided": 9.999000099990002e-05,
+      "beats_q95": true
+    },
+    {
+      "model": "refspatialvae",
+      "observed": 0.309862555808942,
+      "perm_mean": -0.12056986932862213,
+      "perm_q95": -0.012128265066666062,
+      "perm_q99": 0.03497836933911257,
+      "empirical_p_one_sided": 9.999000099990002e-05,
+      "beats_q95": true
+    }
+  ],
+  "n_core_models_beating_q95": 3,
+  "n_core_models_beating_q99": 3,
+  "linear_cis_shift_ranks_four_way": {
+    "m1_de_weighted": 1,
+    "m2_all_gene_spearman": 1,
+    "m3_half_a_panel": 1,
+    "m4_pearson_lfc": 1
+  },
+  "ranking_flips_across_four_metrics": false,
+  "mouse2_primary12_empirical_half_de_median": 0.7890954173515718,
+  "mouse2_primary12_sb_sqrt_ceiling_median": 0.939210231586446,
+  "mouse2_primary12_archived_r_ceil_full_median": 0.6145790957425317,
+  "structural_zeros_verified": true,
+  "denominator_leak_audit": {
+    "frac_zero_control_entries_expressed": 0.15235975435721322,
+    "constant_plus_0p001_de_weighted_primary12": 0.7260223891915336,
+    "constant_plus_0p001_oom_de_rho12": 0.31233903380292366,
+    "constant_plus_0p001_all_gene_rho17": 0.3660280308504253,
+    "constant_plus_0p001_cosine_to_truth": 0.5044205993639914,
+    "random_gaussian_0p01_de_weighted_primary12": 0.13839233341345986,
+    "random_gaussian_0p01_all_gene_rho17": 0.151517613115532,
+    "leak_free_direct_additive_core_models": [
+      {
+        "model": "cellina_gat",
+        "effective_dim_pr": 1.530681572653103,
+        "mean_cosine_to_truth": -0.016205773714245083,
+        "observed": 0.014318386681240072,
+        "perm_q95": 0.017677970034419274,
+        "empirical_p_one_sided": 0.2216778322167783,
+        "beats_q95": false
+      },
+      {
+        "model": "cellina_mlp",
+        "effective_dim_pr": 2.8206116816573883,
+        "mean_cosine_to_truth": 0.012611860090258017,
+        "observed": 0.012961186969864017,
+        "perm_q95": 0.01191261525965304,
+        "empirical_p_one_sided": 0.029897010298970104,
+        "beats_q95": true
+      },
+      {
+        "model": "refspatialvae",
+        "effective_dim_pr": 3.212249168385853,
+        "mean_cosine_to_truth": 0.00016507584470037257,
+        "observed": 0.010610637874326067,
+        "perm_q95": 0.0122203116386576,
+        "empirical_p_one_sided": 0.0973902609739026,
+        "beats_q95": false
+      }
+    ],
+    "leak_free_vst_core_models": [
+      {
+        "model": "cellina_gat",
+        "effective_dim_pr": 2.822327511152549,
+        "mean_cosine_to_truth": -0.013180285305320089,
+        "observed": 0.010153499574821555,
+        "perm_q95": 0.01340236829025674,
+        "empirical_p_one_sided": 0.20217978202179782,
+        "beats_q95": false
+      },
+      {
+        "model": "cellina_mlp",
+        "effective_dim_pr": 2.4719536167507665,
+        "mean_cosine_to_truth": 0.00037525918824582775,
+        "observed": 0.011875710569932607,
+        "perm_q95": 0.010984273168216969,
+        "empirical_p_one_sided": 0.032596740325967405,
+        "beats_q95": true
+      },
+      {
+        "model": "refspatialvae",
+        "effective_dim_pr": 3.1011176003370498,
+        "mean_cosine_to_truth": 0.0008259012831368755,
+        "observed": 0.005466044636842136,
+        "perm_q95": 0.010014993665436338,
+        "empirical_p_one_sided": 0.26347365263473654,
+        "beats_q95": false
+      }
+    ]
+  },
+  "note": "3/3 core deep models clear the 95th permutation percentile (q99: 3/3); linear_cis_shift ranks across 4 metrics = {'m1_de_weighted': 1, 'm2_all_gene_spearman': 1, 'm3_half_a_panel': 1, 'm4_pearson_lfc': 1} (flips=False); empirical Half-A vs Half-B DE-weighted median rho = 0.789 (SB sqrt ceiling = 0.939 vs archived 0.615). CRITICAL DENOMINATOR-LEAK FINDING: 15.2% of (locus, gene) control entries are 0; a zero-biology constant +0.001 dummy scores DE-weighted rho=0.726 (OOM=0.312, all-gene=0.366), and under strictly zero-leak direct additive delta, Cellina GAT (p=0.222) and RefSpatialVAE (p=0.097) fail to beat permutation while all models collapse to PR=1.5-3.2."
+}

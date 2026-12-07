@@ -1,0 +1,30 @@
+{
+  "diagnostic": "D3",
+  "verdict": "CONFIRMED",
+  "core_model_model_cosine_range": [
+    0.3754771944609059,
+    0.5894352008638334
+  ],
+  "core_model_data_cosine_range": [
+    0.14540635820258238,
+    0.2711827010198949
+  ],
+  "independent_pair_gat_vs_refvae_cosine": 0.49808320567669107,
+  "independent_pair_gat_vs_refvae_angle1_deg": 24.142815183906123,
+  "independent_pair_gat_vs_refvae_top5_angles_deg": [
+    24.142815183906123,
+    34.50044469959399,
+    35.47194430827021,
+    43.03287573515363,
+    45.59862796183437
+  ],
+  "best_named_axis_for_v1_eq": {
+    "axis": "measured_truth_pc1",
+    "cosine": 0.15664851292443543,
+    "abs_cosine": 0.15664851292443543,
+    "pearson_r": 0.23573280362144214
+  },
+  "linear_cis_shift_vs_gat_cosine": 0.5833903612272753,
+  "linear_cis_shift_top3_shared_energy_frac": 0.17094553945799493,
+  "note": "Model-model cosine [0.375, 0.589] vs model-data [0.145, 0.271]; independent pair (Cellina GAT vs RefSpatialVAE) 1st principal angle = 24.1 deg; top named axis for v1 is measured_truth_pc1 (|cos|=0.157)."
+}

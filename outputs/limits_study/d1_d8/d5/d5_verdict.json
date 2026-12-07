@@ -1,0 +1,76 @@
+{
+  "diagnostic": "D5",
+  "verdict": "CONFIRMED",
+  "fitted_scalars": {
+    "S2_spread_cis_oracle": 0.32234948838172695,
+    "S2_spread_cis_hard_zero": 0.8529124044244822,
+    "S2_spread_cis_oracle_ell15": 0.6306402604909295,
+    "S2_spread_cis_oracle_ell40": 0.2076918388573793
+  },
+  "max_core_model_smoother_cosine_hard_zero": 0.6103899219763377,
+  "max_core_model_smoother_cosine_oracle": 0.9419704904742773,
+  "s2_spread_cis_oracle_de_rho": 0.5077048927948975,
+  "smoother_summary": [
+    {
+      "smoother": "S1_ring_subtype_mean",
+      "fitted_scalar": NaN,
+      "de_weighted_primary_12_allpool": 0.6748243670247985,
+      "out_of_mouse_de_rho_12_allpool": 0.17402810070251754,
+      "all_gene_systema_rho_17": 0.3197307743372361,
+      "mean_cosine_to_truth": 0.46738117936103574,
+      "median_amplitude_ratio": 0.22004733975072396,
+      "median_variance_explained": 0.1707855053796804
+    },
+    {
+      "smoother": "S2_spread_cis_oracle",
+      "fitted_scalar": 0.32234948838172695,
+      "de_weighted_primary_12_allpool": 0.5077048927948975,
+      "out_of_mouse_de_rho_12_allpool": 0.020617384839007095,
+      "all_gene_systema_rho_17": 0.038504882265002476,
+      "mean_cosine_to_truth": 0.0738826703919238,
+      "median_amplitude_ratio": 0.16303623909870416,
+      "median_variance_explained": -0.003409192397141547
+    },
+    {
+      "smoother": "S2_spread_cis_hard_zero",
+      "fitted_scalar": 0.8529124044244822,
+      "de_weighted_primary_12_allpool": 0.0,
+      "out_of_mouse_de_rho_12_allpool": 0.0,
+      "all_gene_systema_rho_17": -0.005415051007641899,
+      "mean_cosine_to_truth": 0.00014940683546059243,
+      "median_amplitude_ratio": 0.000535103010634933,
+      "median_variance_explained": -4.645036164596661e-07
+    },
+    {
+      "smoother": "S2_spread_cis_oracle_ell15",
+      "fitted_scalar": 0.6306402604909295,
+      "de_weighted_primary_12_allpool": 0.5026807800553824,
+      "out_of_mouse_de_rho_12_allpool": 0.023472387057434946,
+      "all_gene_systema_rho_17": 0.03745301977593324,
+      "mean_cosine_to_truth": 0.07260964695564774,
+      "median_amplitude_ratio": 0.16188862280325894,
+      "median_variance_explained": -0.0034316033334305107
+    },
+    {
+      "smoother": "S2_spread_cis_oracle_ell40",
+      "fitted_scalar": 0.2076918388573793,
+      "de_weighted_primary_12_allpool": 0.505798163382902,
+      "out_of_mouse_de_rho_12_allpool": 0.01999473566798644,
+      "all_gene_systema_rho_17": 0.03869630081675609,
+      "mean_cosine_to_truth": 0.07385302035882968,
+      "median_amplitude_ratio": 0.1651323144078026,
+      "median_variance_explained": -0.0041352873087570075
+    },
+    {
+      "smoother": "S3_composition_ridge",
+      "fitted_scalar": NaN,
+      "de_weighted_primary_12_allpool": 0.4838674470264929,
+      "out_of_mouse_de_rho_12_allpool": 0.18582477061926547,
+      "all_gene_systema_rho_17": 0.1862769611051958,
+      "mean_cosine_to_truth": 0.35682738568079075,
+      "median_amplitude_ratio": 0.3494667948165418,
+      "median_variance_explained": 0.14815461545397623
+    }
+  ],
+  "note": "Models strongly align with training-free smoothers (max cos hard_zero=0.610, oracle=0.942; S2 DE-weighted rho=0.508)."
+}

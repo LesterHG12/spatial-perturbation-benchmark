@@ -1,0 +1,60 @@
+{
+  "diagnostic": "D4",
+  "verdict": "CONFIRMED_ATTRIBUTED_SHARED_CONTROL_DENOMINATOR_LEAK",
+  "positive_control_passed": true,
+  "positive_control_matched_snr_diff": 0.28735697804209803,
+  "positive_control_matched_snr_p": 7.62939453125e-06,
+  "mouse2_17loci_models_confirming_intra_ge_sec": "5/5",
+  "per_model_mouse2_17loci": [
+    {
+      "model": "cellina_mlp",
+      "diff_intra_minus_sec_mean": 0.009255954556221453,
+      "diff_raw_ci95_lo": -0.03625389291473123,
+      "diff_raw_ci95_hi": 0.05581496158048748,
+      "wilcoxon_p_two_sided": 0.6112213134765625,
+      "ci_contains_zero_or_favors_intra": true
+    },
+    {
+      "model": "cellina_gat",
+      "diff_intra_minus_sec_mean": 0.0035098545890846194,
+      "diff_raw_ci95_lo": -0.07079623000925728,
+      "diff_raw_ci95_hi": 0.0661590049422574,
+      "wilcoxon_p_two_sided": 0.3060455322265625,
+      "ci_contains_zero_or_favors_intra": true
+    },
+    {
+      "model": "refspatialvae",
+      "diff_intra_minus_sec_mean": -0.014032341586725035,
+      "diff_raw_ci95_lo": -0.04409263622303525,
+      "diff_raw_ci95_hi": 0.017217045318233915,
+      "wilcoxon_p_two_sided": 0.4037628173828125,
+      "ci_contains_zero_or_favors_intra": true
+    },
+    {
+      "model": "spatialprop_raw",
+      "diff_intra_minus_sec_mean": 0.03787518520586062,
+      "diff_raw_ci95_lo": -0.03656523481326971,
+      "diff_raw_ci95_hi": 0.10971409115763105,
+      "wilcoxon_p_two_sided": 0.1454315185546875,
+      "ci_contains_zero_or_favors_intra": true
+    },
+    {
+      "model": "spatialprop_tempered",
+      "diff_intra_minus_sec_mean": 0.022662060584000082,
+      "diff_raw_ci95_lo": -0.044763604148470096,
+      "diff_raw_ci95_hi": 0.0901387671054407,
+      "wilcoxon_p_two_sided": 0.120208740234375,
+      "ci_contains_zero_or_favors_intra": true
+    }
+  ],
+  "direct_cis_vs_ring_truth_cosine": 0.03364370707726407,
+  "ring_attribution": "SHARED_CONTROL_DENOMINATOR_LEAK",
+  "note": "Positive control PASSED (matched SNR secretome - intracellular = +0.287, Wilcoxon p=7.63e-06); 5/5 models have 95% CI containing 0 or favoring intracellular across 17 loci.",
+  "ring_attribution_eval_mode": "modeB_ring_receiver_forward_fp32",
+  "ring2_over_ring1_gain_ratio_median": 1.0027702494558008,
+  "ring_attribution_note": "Median Ring 2/Ring 1 gain ratio is 0.341 in Mode A (fixed predictions scored against each ring's truth) and 1.003 in Mode B (fresh strict-FP32 receiver-forward passes). Under leak-free direct additive delta, Mode B gain collapses to R1=+0.0123, R2=+0.0044.",
+  "modeA_ring2_over_ring1_gain_ratio_median": 0.3409936014170757,
+  "modeB_ring2_over_ring1_gain_ratio_median": 1.0027702494558008,
+  "leak_free_additive_ring1_gain_median": 0.0122568002119449,
+  "leak_free_additive_ring2_gain_median": 0.0044128029824382
+}

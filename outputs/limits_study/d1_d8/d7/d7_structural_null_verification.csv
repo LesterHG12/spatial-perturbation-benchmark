@@ -1,0 +1,6 @@
+check,max_abs_centered_residual,exact_zero
+algebraic_constant_row_annihilation,1.0212019426067042e-15,True
+archived_null_global_mean,0.0,True
+archived_null_receiver_type_mean,0.0,True
+archived_null_systema_pan_centroid,0.0,True
+archived_null_linear_ncem,0.0,True

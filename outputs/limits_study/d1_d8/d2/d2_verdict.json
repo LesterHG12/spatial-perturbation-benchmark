@@ -1,0 +1,21 @@
+{
+  "diagnostic": "D2",
+  "verdict": "CONFIRMED",
+  "half_min_nonzero_linear": 2.6943836760977062e-05,
+  "core_3models_20cell_max_amp_ratio": 0.044845739945856035,
+  "core_3models_20cell_min_rel_error": 0.9870514085175465,
+  "core_3models_10pct_max_amp_ratio": 0.0035552717985863768,
+  "core_3models_vst_shifted_log1p_max_amp_ratio": 0.0035269652335516433,
+  "per_model_max_amp_20cell": {
+    "cellina_mlp": 0.044845739945856035,
+    "cellina_gat": 0.02399573244824886,
+    "refspatialvae": 0.006955845969993394
+  },
+  "per_model_min_rel_20cell": {
+    "cellina_mlp": 0.9870514085175465,
+    "cellina_gat": 0.9944326525133435,
+    "refspatialvae": 0.9991450526720057
+  },
+  "spearman_scale_invariance_max_drift": 0.0,
+  "note": "Across all 20 (detection x pseudocount) cells for all 3 core models, max median amplitude ratio is 0.0448 (<0.20) and min relative error is 0.9871 (>0.95). Pseudocount-free shifted_log1p VST max amplitude ratio is 0.0035."
+}

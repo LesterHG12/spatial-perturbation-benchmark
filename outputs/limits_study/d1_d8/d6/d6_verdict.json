@@ -1,0 +1,32 @@
+{
+  "diagnostic": "D6",
+  "verdict": "REPORTED_SUPPORTING_PANEL",
+  "n_histories_parsed": 12,
+  "all_4_architectures_have_epoch_history": true,
+  "n_unique_hippo_checkpoints": 12,
+  "recon_pearson_range_across_12_ckpts": [
+    0.9668631418491518,
+    0.9921950289140651
+  ],
+  "hard_zero_cosine_range_across_12_ckpts": [
+    0.09210102601590286,
+    0.2711827010198949
+  ],
+  "spearman_recon_vs_hard_zero_cosine_n12": {
+    "rho": 0.1188811188811189,
+    "ci95": [
+      -0.6760614043976084,
+      0.7517743438422115
+    ],
+    "p": 0.712884219214772
+  },
+  "spearman_recon_vs_hard_zero_oom_rho_n12": {
+    "rho": -0.2377622377622378,
+    "ci95": [
+      -0.6956521739130433,
+      0.37188474899529944
+    ],
+    "p": 0.4568008526399232
+  },
+  "note": "Parsed all 12 per-epoch training histories (all 4 architectures x 3 mice). Across n=12 retained checkpoints, val reconstruction sits tightly in [0.967, 0.992] while hard_zero cosine sits in [0.092, 0.271] (gap=0.818; Spearman rho=0.119, 95% CI [-0.676, 0.752])."
+}
