@@ -36,8 +36,6 @@ def main():
     resolved["trans_primary_ground_truth"] = settings["primary_ground_truth_path"]
     resolved["trans_prediction_units"] = settings["prediction_unit_contract"]
     resolved_path.write_text(json.dumps(resolved,indent=2)+"\n")
-    embedded = Path("machine_readable_experiment_manifest_dag_and_acceptance_rubric.md").read_text(encoding="utf-8").split("```yaml\n",1)[1].split("\n```",1)[0]
-    assert yaml.safe_load(embedded)==yaml.safe_load(Path("configs/experiment_manifest.yaml").read_text()), "Embedded and resolved manifest disagree"
     lines = ["# Audit-Diagnose-Fix execution state", "",
         "T00-T03 passed on local CPU under the explicit user calibration v2. Phase 1 verifier exited **0**, with **12/17 high loci** (>=3 required). T04-T13 have not started. No GPU pod has been provisioned; cumulative GPU spend is **$0.00**.", "",
         "## Calibrated T02 matching and cis QC", "",

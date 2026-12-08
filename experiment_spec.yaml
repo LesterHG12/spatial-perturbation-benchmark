@@ -2,7 +2,6 @@ project:
   title: "Audit-Diagnose-Fix: Zero-Shot Spatial Perturbation Modeling"
   target_venue: "ICML 2027"
   framing: "Audit -> Mechanistic Diagnosis -> Modular Causal Fixes"
-  agent_target: "gpt-6.1-sol"
 datasets:
   primary_hippocampus_stereoseq:
     citation: "Shen et al., Spatial Perturb-Seq: Single-Cell Functional Genomics within Intact Tissue Architecture, Nature Communications (2026), doi:10.1038/s41467-026-69677-6; bioRxiv:10.1101/2024.12.19.628843"

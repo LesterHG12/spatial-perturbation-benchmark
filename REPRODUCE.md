@@ -93,7 +93,7 @@ python -m src.t06_predict_counterfactuals --heldout GSM9659883 --model cellina_m
 python -m src.t09_diag_jacobian --model cellina_mlp --batch-size 32
 ```
 
-Repeat across the model and fold list, with `--capture-spectral`, `--oracle`, and Jacobians restricted to the primary Mouse 2 analysis. Run `t06_predict_counterfactuals` for `linear_cis_shift` on each fold and then `src.t06_score_benchmark`. The T07 and T08 modules score the measured Oracle and spectral diagnostics. The original final T10–T13 CPU steps are in [the protocol](gpt_6_1_sol_autonomous_execution_protocol_and_task_prompts.md) and the corresponding source files. The frozen outcomes and calibrated departures are recorded in [executed settings](configs/resolved_execution.json) and the [paper tables](outputs/paper_tables_summary.md).
+Repeat across the model and fold list, with `--capture-spectral`, `--oracle`, and Jacobians restricted to the primary Mouse 2 analysis. Run `t06_predict_counterfactuals` for `linear_cis_shift` on each fold and then `src.t06_score_benchmark`. The T07 and T08 modules score the measured Oracle and spectral diagnostics. The final T10–T13 analyses are implemented in the corresponding source modules. The frozen outcomes and calibrated departures are recorded in [executed settings](configs/resolved_execution.json) and the [paper tables](outputs/paper_tables_summary.md).
 
 **SPAC-seq.** Run the following on a single GPU for each of the three observational architectures on M003 and each CONCERT fold on M001–M003.
 

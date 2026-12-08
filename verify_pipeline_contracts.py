@@ -1,6 +1,6 @@
 """
 verify_pipeline_contracts.py
-Automated verification & Go/No-Go gate assertions for gpt-6.1-sol.
+Automated verification and Go/No-Go gate assertions for the experiment pipeline.
 Run after each phase:
     python verify_pipeline_contracts.py --phase <1|2|3|4> --artifact_dir ./outputs
 """

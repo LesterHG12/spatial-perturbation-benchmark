@@ -15,7 +15,6 @@ def main():
     root.mkdir(parents=True, exist_ok=True)
     sources = [Path(p) for p in ["experiment_spec.yaml", "verify_pipeline_contracts.py", "RUN_STATE.md",
                "configs/resolved_execution.json", "configs/experiment_manifest.yaml",
-               "gpt_6_1_sol_autonomous_execution_protocol_and_task_prompts.md",
                "data/processed/ground_truth_trans.parquet", "data/processed/ground_truth_trans_deconvolved.parquet",
                "data/processed/ceiling_metrics.parquet", "outputs/phase1_pair_manifest.parquet",
                "outputs/phase1_section_pseudobulk.h5", "outputs/phase1_split_half_ceiling.csv",
