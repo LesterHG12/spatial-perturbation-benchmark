@@ -1,4 +1,5 @@
 {
   "hippo_ctrl_zero_frac_mean": 0.4047428486986198,
-  "spac_ctrl_zero_frac_mean": 0.2701552808051398
+  "spac_ctrl_zero_frac_mean": 0.2701552808051398,
+  "spac_near_far_distance_status": "non_estimable (0/9 folds with eligible near/far centers)"
 }

@@ -1,5 +1,11 @@
 # D1–D8 Pre-Registered Diagnostic Verdict Board & Summary
 
+## Four Connected Paper Findings
+1. **Scoring Formula Leakage (`D7b`, `D4`, 6-Fold Cross-Tissue Audit):** The standard `1e-6` LFC Spearman metric leaks shared `control == 0` sparsity (`15.2%` in Hippocampus Mouse 2, `40.5%` 3-fold Hippo mean, `27.0%` 3-fold SPAC-seq mean), allowing a zero-biology `+0.001` constant dummy to beat every model in **both** tissues and accounting for >95% of Mode B's apparent multi-ring oracle gain (`1.003` -> `+0.0123 / +0.0044`).
+2. **Weak Reproducible Tissue Signal (`D1`, `D4` Observed, Mouse-to-Mouse Ceiling):** Cross-half debiasing reduces apparent Hippocampus dimensionality from raw `PR = 14.32` down to `PR = 1.09` alongside near-zero Ring-1 VST split-half cosine (`+0.0021`), and direct mouse-to-mouse biological reproducibility across animals (`3` pairs/tissue) is near zero under zero-leak scoring (`+0.0064` Hippo `direct_additive` ρ; `+0.0116` SPAC); SPAC-seq near/far distance effects remain **non-estimable** (`0/9` folds with eligible near/far centers).
+3. **Observational Models Capture Shared Tissue Patterns (`D2`, `D3`, `D5`, `D6`):** Across `n = 3` mice per tissue (6 folds total), independent observational architectures (`Cellina GAT`, `Cellina MLP`, `RefSpatialVAE`) resemble one another more closely than measured responses (`unmodified_lfc` `hard_zero` `cos = 0.531` vs `0.173` in Hippo; `0.482` vs `0.180` in SPAC), while direct-change alignment is weak in absolute terms (`cos = 0.071` vs `-0.007` Hippo; `0.179` vs `-0.013` SPAC) and accompanied by `22x–163x` amplitude collapse (`D2`). Because each tissue has 3 mice, these cross-tissue patterns provide supportive rather than large-scale replication evidence.
+4. **Identifiability Mechanism & Simulator Positive Control (`D8`):** Latent niche confounding (`gamma = ||B||/||A|| = 2.50`) reproduces D1–D3 in a constant-variance 2D simulator; evaluated on independent held-out simulation seeds, perturbation-paired training (`SimGNN_interv`) avoids niche-driven dimensionality collapse (`PR = 13.7` vs `2.9`) and improves recovery at moderate confounding (`gamma = 2.50–4.00`) before weakening near the measurement-noise floor (`gamma >= 6.5`). Because this tests only the simulated system, whether intervention-trained models succeed in real tissue remains an open question.
+
 ## Day-2 Decision Point Check
 - **D1 (Literal Half-A Noise Band)**: `KILLED_BY_LITERAL_HALF_A_NOISE_FLOOR`
 - **D1 (Noise-Corrected Cross-Half Signal PR)**: `KILLED_EVEN_AGAINST_DEBIASED_SIGNAL_PR`
@@ -107,9 +113,71 @@ Median Ring 2/Ring 1 gain ratio: Mode A fixed-prediction scoring = 0.341; Mode B
 | modeB_ring_receiver_forward_fp32 | spatialprop_raw | 0.411 | 0.415 | 0.382 | 1.011 | +0.0123 | +0.0029 | +0.0068 |
 | modeB_ring_receiver_forward_fp32 | spatialprop_tempered | 0.529 | 0.760 | 0.663 | 1.435 | +0.0050 | +0.0044 | +0.0066 |
 
-## Cross-Tissue 3-Fold Leak-Free & Scale-Aware Audit (Hippocampus + SPAC-seq)
+## Per-Mouse Zero-Control & SpatialProp Scale Reconciliation (Uniform Definition)
 
-Mean zero-control entry fraction across expressed genes: Hippocampus 3-fold = 40.5%, SPAC-seq 3-fold = 27.0%. A zero-biology constant `+0.001` dummy beats every evaluated model under unmodified `1e-6` LFC in BOTH tissues (and retains residual monotonicity under `shifted_log1p_vst` because `1/(ctrl+s)` varies with `ctrl`), whereas strictly zero-leak `direct_additive` delta eliminates the dummy (`cosine = 0.000`, `R² = 0.00%`, `PR = 0.00`).
+Using the exact `D7b` definition (`control_linear[targets][:, expressed] == 0.0`), the `15.2%` (`D7b`) and `40.5%` (3-fold Hippo) figures differ solely because Mouse 2 (`GSM9659883`, `15.24%`) is less sparse than `GSM8449354` (`49.27%`) and `GSM9659884` (`56.91%`). Likewise, `spatialprop_tempered` (`oracle_full`) exhibits extreme linear-scale overshoot (`max_abs_delta` up to `6,724`, `R² = -14,323%`) in the sparser mice, explaining its `3-fold mean R² = -6,561%` despite positive log-ratio Spearman (`+0.329`).
+
+| Tissue | Mouse | Targets | Expressed Genes | Zero-Ctrl (Expr) | Zero-Ctrl (All) | SpatialProp Tempered Max |Δ| | SpatialProp Tempered R² |
+|---|---|---:|---:|---:|---:|---:|---:|
+| hippo | GSM8449354 | 17 | 27825 | 49.27% | 51.28% | 6,724.1 | -14,323.0% |
+| hippo | GSM9659883 | 17 | 25556 | 15.24% | 23.55% | 67.3 | +3.3% |
+| hippo | GSM9659884 | 17 | 27996 | 56.91% | 58.38% | 4,701.0 | -5,364.5% |
+| spac | M001 | 41 | 2749 | 28.14% | 29.11% | — | — |
+| spac | M002 | 41 | 2748 | 29.15% | 30.13% | — | — |
+| spac | M003 | 41 | 2733 | 23.76% | 25.18% | — | — |
+
+## Direct Mouse-to-Mouse Biological Reproducibility (Observed Responses Across Animals)
+
+Pairwise agreement between measured held-out animal responses on shared target knockouts (`17` shared loci in Hippocampus across 3 mouse pairs; `41` shared loci in SPAC-seq across 3 mouse pairs) and shared expressed genes. Under zero-leak `direct_additive` and `shifted_log1p_vst` comparisons, cross-animal biological reproducibility is near zero in both tissues—establishing a tight empirical data ceiling on how much out-of-mouse prediction is recoverable.
+
+| Tissue | Pair | Scoring Mode | Shared Loci | Shared Expr | All-Gene ρ | Top-200 |ΔA| ρ | Mean Cos | 1st Angle (°) |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| hippo | GSM8449354–GSM9659883 | direct_additive | 17 | 25209 | +0.0033 | -0.0226 | +0.0442 | 36.42 |
+| hippo | GSM8449354–GSM9659883 | shifted_log1p_vst | 17 | 25209 | -0.0004 | +0.0200 | +0.0030 | 86.03 |
+| hippo | GSM8449354–GSM9659883 | unmodified_lfc | 17 | 25209 | -0.0237 | -0.0568 | -0.0132 | 81.09 |
+| hippo | GSM8449354–GSM9659884 | direct_additive | 17 | 27649 | +0.0174 | +0.0020 | -0.0139 | 43.76 |
+| hippo | GSM8449354–GSM9659884 | shifted_log1p_vst | 17 | 27649 | +0.0088 | +0.0108 | +0.0104 | 81.26 |
+| hippo | GSM8449354–GSM9659884 | unmodified_lfc | 17 | 27649 | +0.0346 | -0.0036 | +0.0265 | 67.06 |
+| hippo | GSM9659883–GSM9659884 | direct_additive | 17 | 25380 | -0.0014 | -0.0118 | +0.0274 | 26.03 |
+| hippo | GSM9659883–GSM9659884 | shifted_log1p_vst | 17 | 25380 | -0.0028 | -0.0190 | +0.0013 | 86.91 |
+| hippo | GSM9659883–GSM9659884 | unmodified_lfc | 17 | 25380 | -0.0158 | -0.0060 | -0.0109 | 81.97 |
+| spac | M001–M002 | direct_additive | 41 | 2734 | +0.0145 | +0.0234 | -0.1054 | 3.56 |
+| spac | M001–M002 | shifted_log1p_vst | 41 | 2734 | +0.0146 | +0.0226 | +0.0023 | 46.45 |
+| spac | M001–M002 | unmodified_lfc | 41 | 2734 | +0.1010 | +0.0783 | +0.0037 | 43.95 |
+| spac | M001–M003 | direct_additive | 41 | 2719 | +0.0194 | +0.0248 | -0.0736 | 3.52 |
+| spac | M001–M003 | shifted_log1p_vst | 41 | 2719 | +0.0094 | +0.0170 | -0.0023 | 45.66 |
+| spac | M001–M003 | unmodified_lfc | 41 | 2719 | +0.0867 | +0.0926 | +0.0080 | 50.15 |
+| spac | M002–M003 | direct_additive | 41 | 2718 | +0.0008 | -0.0402 | +0.0667 | 4.22 |
+| spac | M002–M003 | shifted_log1p_vst | 41 | 2718 | +0.0007 | -0.0113 | -0.0054 | 48.27 |
+| spac | M002–M003 | unmodified_lfc | 41 | 2718 | +0.0598 | +0.0956 | -0.0077 | 47.82 |
+
+| Tissue (3-Pair Mean) | Scoring Mode | All-Gene ρ | Top-200 |ΔA| ρ | Mean Cos | 1st Angle (°) |
+|---|---|---:|---:|---:|---:|
+| hippo | direct_additive | +0.0064 | -0.0108 | +0.0192 | 35.40 |
+| hippo | shifted_log1p_vst | +0.0019 | +0.0039 | +0.0049 | 84.73 |
+| hippo | unmodified_lfc | -0.0016 | -0.0221 | +0.0008 | 76.71 |
+| spac | direct_additive | +0.0116 | +0.0027 | -0.0374 | 3.77 |
+| spac | shifted_log1p_vst | +0.0082 | +0.0094 | -0.0018 | 46.79 |
+| spac | unmodified_lfc | +0.0825 | +0.0889 | +0.0013 | 47.31 |
+
+## 6-Fold Cross-Tissue D3 Convergence (Supportive Evidence, n=3 Mice/Tissue)
+
+Because each tissue has only 3 mice and direct-change similarities are small in absolute terms, these 6-fold D3 metrics are supportive rather than a large-scale replication study.
+
+| Tissue | Arm | Scoring Mode | Model–Model Cos | Model–Truth Cos | Gap | Mean 1st Angle (°) | GAT–VAE Cos | GAT–VAE Angle (°) |
+|---|---|---|---:|---:|---:|---:|---:|---:|
+| hippo | hard_zero | direct_additive | +0.0706 | -0.0068 | +0.0774 | 1.44 | -0.0142 | 1.72 |
+| hippo | hard_zero | unmodified_lfc | +0.5310 | +0.1732 | +0.3578 | 8.85 | +0.5111 | 8.05 |
+| hippo | oracle_full | direct_additive | +0.1089 | +0.0107 | +0.0982 | 5.08 | +0.0914 | 6.10 |
+| hippo | oracle_full | unmodified_lfc | +0.8270 | +0.4589 | +0.3682 | 15.02 | +0.8308 | 15.96 |
+| spac | hard_zero | direct_additive | +0.1788 | -0.0132 | +0.1920 | 4.71 | +0.1603 | 5.83 |
+| spac | hard_zero | unmodified_lfc | +0.4818 | +0.1798 | +0.3019 | 23.10 | +0.4636 | 24.98 |
+| spac | oracle_full | direct_additive | +0.1184 | +0.1102 | +0.0082 | 2.72 | -0.0033 | 3.47 |
+| spac | oracle_full | unmodified_lfc | +0.3182 | +0.2513 | +0.0669 | 25.57 | +0.2647 | 27.99 |
+
+## Symmetric 6-Fold Cross-Tissue Leak-Free & Scale-Aware Audit (Hippocampus + SPAC-seq)
+
+Mean zero-control entry fraction across expressed genes: Hippocampus 3-fold = 40.5%, SPAC-seq 3-fold = 27.0%. SPAC-seq near/far distance stratification: `non_estimable (0/9 folds with eligible near/far centers)`. Across BOTH tissues, a zero-biology constant `+0.001` dummy beats every evaluated model under unmodified `1e-6` LFC (and retains residual rank monotonicity under `shifted_log1p_vst` via `1/(ctrl+s)`), whereas strictly zero-leak `direct_additive` delta (`pred - ctrl`) eliminates the dummy (`Spearman = 0.000`, `cosine = 0.000`, `R² = 0.00%`, `PR = 0.00`).
 
 | Tissue | Scoring Mode | Model | Arm | All-Gene ρ | Cosine | Amp Ratio | R² (%) | PR |
 |---|---|---|---|---:|---:|---:|---:|---:|
@@ -124,7 +192,7 @@ Mean zero-control entry fraction across expressed genes: Hippocampus 3-fold = 40
 | hippo | direct_additive | refspatialvae | oracle_full | +0.0335 | +0.0700 | 0.0293 | +0.29% | 2.37 |
 | hippo | direct_additive | spatialprop_raw | oracle_full | +0.0370 | +0.0111 | 0.0815 | -1.25% | 1.13 |
 | hippo | direct_additive | spatialprop_tempered | oracle_full | +0.0227 | +0.0378 | 6.2943 | -6561.36% | 1.22 |
-| hippo | direct_additive | dummy_const_plus_0.001 | zero_biology | -0.1144 | +0.0000 | 0.0000 | +0.00% | 0.00 |
+| hippo | direct_additive | dummy_const_plus_0.001 | zero_biology | +0.0000 | +0.0000 | 0.0000 | +0.00% | 0.00 |
 | hippo | shifted_log1p_vst | concert | correct_guide | +0.0040 | +0.0042 | 0.0895 | -2.55% | 6.44 |
 | hippo | shifted_log1p_vst | cellina_gat | hard_zero | +0.0255 | +0.0148 | 0.0003 | +0.00% | 2.00 |
 | hippo | shifted_log1p_vst | cellina_mlp | hard_zero | +0.0228 | +0.0206 | 0.0005 | +0.00% | 3.02 |
@@ -149,6 +217,24 @@ Mean zero-control entry fraction across expressed genes: Hippocampus 3-fold = 40
 | hippo | unmodified_lfc | spatialprop_raw | oracle_full | +0.3004 | +0.3977 | 0.3502 | +16.36% | 12.26 |
 | hippo | unmodified_lfc | spatialprop_tempered | oracle_full | +0.3289 | +0.4289 | 0.4362 | +18.76% | 11.97 |
 | hippo | unmodified_lfc | dummy_const_plus_0.001 | zero_biology | +0.4438 | +0.5401 | 0.4349 | +29.51% | 10.83 |
+| spac | direct_additive | concert | correct_guide | +0.0284 | +0.0758 | 0.2813 | -5.36% | 8.27 |
+| spac | direct_additive | cellina_gat | hard_zero | +0.0228 | +0.0211 | 0.0000 | +0.00% | 2.08 |
+| spac | direct_additive | cellina_mlp | hard_zero | -0.0004 | -0.0472 | 0.0010 | -0.01% | 2.62 |
+| spac | direct_additive | linear_cis_shift | hard_zero | -0.0076 | -0.1751 | 0.1637 | -13.87% | 1.01 |
+| spac | direct_additive | refspatialvae | hard_zero | +0.0083 | -0.0135 | 0.0001 | -0.00% | 1.20 |
+| spac | direct_additive | cellina_gat | oracle_full | +0.0324 | +0.0955 | 0.0087 | +0.17% | 1.31 |
+| spac | direct_additive | cellina_mlp | oracle_full | +0.0651 | +0.1625 | 0.0811 | +2.57% | 2.44 |
+| spac | direct_additive | refspatialvae | oracle_full | +0.0466 | +0.0726 | 0.0080 | +0.05% | 1.88 |
+| spac | direct_additive | dummy_const_plus_0.001 | zero_biology | +0.0000 | +0.0000 | 0.0000 | +0.00% | 0.00 |
+| spac | shifted_log1p_vst | concert | correct_guide | +0.0227 | +0.0067 | 0.2843 | -7.59% | 32.38 |
+| spac | shifted_log1p_vst | cellina_gat | hard_zero | +0.0217 | +0.0155 | 0.0000 | +0.00% | 2.28 |
+| spac | shifted_log1p_vst | cellina_mlp | hard_zero | +0.0118 | +0.0040 | 0.0007 | +0.00% | 3.72 |
+| spac | shifted_log1p_vst | linear_cis_shift | hard_zero | -0.0021 | -0.0084 | 0.0241 | -0.13% | 1.42 |
+| spac | shifted_log1p_vst | refspatialvae | hard_zero | +0.0127 | +0.0055 | 0.0001 | +0.00% | 1.55 |
+| spac | shifted_log1p_vst | cellina_gat | oracle_full | +0.0303 | +0.0241 | 0.0076 | +0.01% | 2.73 |
+| spac | shifted_log1p_vst | cellina_mlp | oracle_full | +0.0743 | +0.0686 | 0.0611 | +0.33% | 3.34 |
+| spac | shifted_log1p_vst | refspatialvae | oracle_full | +0.0478 | +0.0415 | 0.0074 | +0.04% | 1.85 |
+| spac | shifted_log1p_vst | dummy_const_plus_0.001 | zero_biology | +0.4590 | +0.4784 | 0.0004 | +0.04% | 21.99 |
 | spac | unmodified_lfc | concert | correct_guide | +0.0755 | +0.1811 | 0.3655 | -0.06% | 26.26 |
 | spac | unmodified_lfc | cellina_gat | hard_zero | +0.0670 | +0.1675 | 0.0460 | +1.45% | 7.03 |
 | spac | unmodified_lfc | cellina_mlp | hard_zero | +0.0967 | +0.1993 | 0.1472 | +4.49% | 9.37 |
@@ -158,6 +244,31 @@ Mean zero-control entry fraction across expressed genes: Hippocampus 3-fold = 40
 | spac | unmodified_lfc | cellina_mlp | oracle_full | +0.1305 | +0.2588 | 0.3767 | +5.76% | 13.06 |
 | spac | unmodified_lfc | refspatialvae | oracle_full | +0.1267 | +0.2531 | 0.2521 | +5.82% | 8.40 |
 | spac | unmodified_lfc | dummy_const_plus_0.001 | zero_biology | +0.2297 | +0.5324 | 0.3614 | +25.45% | 22.38 |
+
+## D8 Held-Out Simulator Positive Control (Perturbation-Paired `SimGNN_interv` vs `SimGNN_obs`)
+
+Evaluated on independent held-out simulation seeds (`eval_seed = seed + 50000`, 3 seeds/γ). This demonstrates within the simulated system that training directly on perturbation-paired center→neighbor deltas avoids niche-driven dimensionality collapse (`PR = 13.7` vs `2.9` at `γ = 2.50`) and recovers higher directional fidelity (`cos = 0.420` vs `0.163`, `>3.8x` at `γ = 4.00`), while still hitting a measurement-noise SNR limit at `γ >= 6.5`; real-tissue efficacy remains an open question.
+
+| γ | Model (`hard_zero`) | Truth PR | Pred PR | Amp Ratio | R² (%) | Cos to Truth | DE Spearman |
+|---:|---|---:|---:|---:|---:|---:|---:|
+| 0.05 | SimGNN_interv | 11.93 | 12.09 | 1.003 | +68.2% | +0.842 | +0.943 |
+| 0.05 | SimGNN_obs | 11.93 | 12.22 | 0.571 | +72.8% | +0.922 | +0.963 |
+| 0.15 | SimGNN_interv | 11.94 | 12.10 | 1.004 | +67.6% | +0.839 | +0.942 |
+| 0.15 | SimGNN_obs | 11.94 | 12.14 | 0.558 | +71.5% | +0.921 | +0.963 |
+| 0.35 | SimGNN_interv | 11.97 | 12.17 | 1.007 | +64.9% | +0.826 | +0.938 |
+| 0.35 | SimGNN_obs | 11.97 | 11.78 | 0.537 | +69.6% | +0.914 | +0.962 |
+| 0.75 | SimGNN_interv | 12.12 | 12.41 | 1.006 | +54.9% | +0.771 | +0.922 |
+| 0.75 | SimGNN_obs | 12.12 | 9.51 | 0.425 | +55.6% | +0.865 | +0.941 |
+| 1.50 | SimGNN_interv | 12.60 | 13.12 | 1.045 | +20.3% | +0.616 | +0.850 |
+| 1.50 | SimGNN_obs | 12.60 | 5.07 | 0.197 | +18.6% | +0.559 | +0.783 |
+| 2.50 | SimGNN_interv | 13.33 | 13.69 | 1.149 | -35.1% | +0.420 | +0.706 |
+| 2.50 | SimGNN_obs | 13.33 | 2.91 | 0.102 | +2.3% | +0.163 | +0.341 |
+| 4.00 | SimGNN_interv | 14.09 | 13.94 | 1.285 | -101.0% | +0.234 | +0.442 |
+| 4.00 | SimGNN_obs | 14.09 | 2.64 | 0.105 | +0.0% | +0.061 | +0.131 |
+| 6.50 | SimGNN_interv | 14.55 | 13.99 | 1.389 | -163.5% | +0.098 | +0.191 |
+| 6.50 | SimGNN_obs | 14.55 | 2.51 | 0.120 | -0.9% | +0.024 | +0.050 |
+| 10.00 | SimGNN_interv | 14.69 | 13.98 | 1.446 | -198.1% | +0.033 | +0.071 |
+| 10.00 | SimGNN_obs | 14.69 | 2.42 | 0.125 | -1.1% | +0.012 | +0.012 |
 
 ## Benchmark Hygiene Checklist & Future Directions
 

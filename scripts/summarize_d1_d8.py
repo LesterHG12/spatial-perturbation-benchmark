@@ -263,6 +263,7 @@ def plot_fig3_d3_d7(root: Path, fig_dir: Path) -> list[str]:
 
 def plot_fig4_d8_d4(root: Path, fig_dir: Path) -> list[str]:
     d8_sum = _load_csv(root / "d8" / "d8_sweep_summary.csv")
+    d8_int = _load_csv(root / "d8" / "d8_interventional_summary.csv")
     d8_v = _load_json(root / "d8" / "d8_verdict.json")
     d8_sp = _load_csv(root / "d8" / "d8_spillover_d4_bridge.csv")
     d4_w = _load_csv(root / "d4" / "d4_paired_wilcoxon.csv")
@@ -281,7 +282,19 @@ def plot_fig4_d8_d4(root: Path, fig_dir: Path) -> list[str]:
         ax.plot(g, d8_sum["gnn_pr_mean"] / d8_sum["truth_pr_mean"].clip(lower=1e-6), "o-", color="#1f77b4", linewidth=2.0, label="D1: GNN PR / Truth PR")
         ax.plot(g, d8_sum["gnn_amp_ratio_mean"], "s-", color="#e66101", linewidth=2.0, label="D2: GNN amplitude ratio")
         ax.plot(g, d8_sum["cos_mlp_gnn_mean"], "^-", color="#5e3c99", linewidth=2.0, label="D3: cos(SimMLP, SimGNN)")
-        ax.plot(g, d8_sum["cos_gnn_truth_mean"], "v--", color="#666666", linewidth=1.5, label="cos(SimGNN, Truth)")
+        ax.plot(g, d8_sum["cos_gnn_truth_mean"], "v--", color="#666666", linewidth=1.5, label="cos(SimGNN_obs, Truth)")
+        if d8_int is not None and not d8_int.empty:
+            sub_int = d8_int[(d8_int["arm"] == "hard_zero") & (d8_int["model"] == "SimGNN_interv")].sort_values("gamma_niche_to_causal")
+            if not sub_int.empty:
+                ax.plot(
+                    sub_int["gamma_niche_to_causal"].to_numpy(),
+                    sub_int["cos_truth"].to_numpy(),
+                    "D-.",
+                    color="#2ca02c",
+                    linewidth=1.8,
+                    markersize=4.5,
+                    label="Simulator positive control: cos(SimGNN_interv, Truth)",
+                )
         if d8_v and "best_estimated_real_gamma" in d8_v:
             bg = float(d8_v["best_estimated_real_gamma"])
             ax.axvline(bg, color="#d62728", linestyle=":", linewidth=1.6, label=f"Best real-data match (γ={bg:.2f})")
@@ -507,6 +520,12 @@ def summarize(root: Path = DEFAULT_ROOT) -> dict:
     lines = [
         "# D1–D8 Pre-Registered Diagnostic Verdict Board & Summary",
         "",
+        "## Four Connected Paper Findings",
+        "1. **Scoring Formula Leakage (`D7b`, `D4`, 6-Fold Cross-Tissue Audit):** The standard `1e-6` LFC Spearman metric leaks shared `control == 0` sparsity (`15.2%` in Hippocampus Mouse 2, `40.5%` 3-fold Hippo mean, `27.0%` 3-fold SPAC-seq mean), allowing a zero-biology `+0.001` constant dummy to beat every model in **both** tissues and accounting for >95% of Mode B's apparent multi-ring oracle gain (`1.003` -> `+0.0123 / +0.0044`).",
+        "2. **Weak Reproducible Tissue Signal (`D1`, `D4` Observed, Mouse-to-Mouse Ceiling):** Cross-half debiasing reduces apparent Hippocampus dimensionality from raw `PR = 14.32` down to `PR = 1.09` alongside near-zero Ring-1 VST split-half cosine (`+0.0021`), and direct mouse-to-mouse biological reproducibility across animals (`3` pairs/tissue) is near zero under zero-leak scoring (`+0.0064` Hippo `direct_additive` ρ; `+0.0116` SPAC); SPAC-seq near/far distance effects remain **non-estimable** (`0/9` folds with eligible near/far centers).",
+        "3. **Observational Models Capture Shared Tissue Patterns (`D2`, `D3`, `D5`, `D6`):** Across `n = 3` mice per tissue (6 folds total), independent observational architectures (`Cellina GAT`, `Cellina MLP`, `RefSpatialVAE`) resemble one another more closely than measured responses (`unmodified_lfc` `hard_zero` `cos = 0.531` vs `0.173` in Hippo; `0.482` vs `0.180` in SPAC), while direct-change alignment is weak in absolute terms (`cos = 0.071` vs `-0.007` Hippo; `0.179` vs `-0.013` SPAC) and accompanied by `22x–163x` amplitude collapse (`D2`). Because each tissue has 3 mice, these cross-tissue patterns provide supportive rather than large-scale replication evidence.",
+        "4. **Identifiability Mechanism & Simulator Positive Control (`D8`):** Latent niche confounding (`gamma = ||B||/||A|| = 2.50`) reproduces D1–D3 in a constant-variance 2D simulator; evaluated on independent held-out simulation seeds, perturbation-paired training (`SimGNN_interv`) avoids niche-driven dimensionality collapse (`PR = 13.7` vs `2.9`) and improves recovery at moderate confounding (`gamma = 2.50–4.00`) before weakening near the measurement-noise floor (`gamma >= 6.5`). Because this tests only the simulated system, whether intervention-trained models succeed in real tissue remains an open question.",
+        "",
         "## Day-2 Decision Point Check",
         f"- **D1 (Literal Half-A Noise Band)**: `{d1_lit}`",
         f"- **D1 (Noise-Corrected Cross-Half Signal PR)**: `{d1_deb}`",
@@ -633,18 +652,82 @@ def summarize(root: Path = DEFAULT_ROOT) -> dict:
                     f"{r['ring2_oracle_gain']:.3f} | {r['ring3_oracle_gain']:.3f} | {r['ring2_over_ring1_ratio']:.3f} |"
                 )
 
+    zm_df = _load_csv(root / "per_mouse_zero_control_audit.csv")
+    if zm_df is not None and not zm_df.empty:
+        lines.extend(["", "## Per-Mouse Zero-Control & SpatialProp Scale Reconciliation (Uniform Definition)", ""])
+        lines.append(
+            "Using the exact `D7b` definition (`control_linear[targets][:, expressed] == 0.0`), the `15.2%` (`D7b`) and `40.5%` (3-fold Hippo) figures differ solely because "
+            "Mouse 2 (`GSM9659883`, `15.24%`) is less sparse than `GSM8449354` (`49.27%`) and `GSM9659884` (`56.91%`). "
+            "Likewise, `spatialprop_tempered` (`oracle_full`) exhibits extreme linear-scale overshoot (`max_abs_delta` up to `6,724`, `R² = -14,323%`) in the sparser mice, explaining its `3-fold mean R² = -6,561%` despite positive log-ratio Spearman (`+0.329`)."
+        )
+        lines.append("")
+        lines.append("| Tissue | Mouse | Targets | Expressed Genes | Zero-Ctrl (Expr) | Zero-Ctrl (All) | SpatialProp Tempered Max |Δ| | SpatialProp Tempered R² |")
+        lines.append("|---|---|---:|---:|---:|---:|---:|---:|")
+        for _, r in zm_df.iterrows():
+            maxd = f"{r['sp_tempered_oracle_max_abs_delta']:,.1f}" if pd.notna(r["sp_tempered_oracle_max_abs_delta"]) else "—"
+            spr2 = f"{r['sp_tempered_oracle_r2']*100:+,.1f}%" if pd.notna(r["sp_tempered_oracle_r2"]) else "—"
+            lines.append(
+                f"| {r['tissue']} | {r['fold']} | {int(r['n_targets'])} | {int(r['n_expressed_genes'])} | "
+                f"{r['zero_ctrl_frac_expressed']*100:.2f}% | {r['zero_ctrl_frac_all_genes']*100:.2f}% | {maxd} | {spr2} |"
+            )
+
+    repro_df = _load_csv(root / "mouse_to_mouse_reproducibility.csv")
+    repro_sum = _load_csv(root / "mouse_to_mouse_reproducibility_summary.csv")
+    if repro_df is not None and not repro_df.empty:
+        lines.extend(["", "## Direct Mouse-to-Mouse Biological Reproducibility (Observed Responses Across Animals)", ""])
+        lines.append(
+            "Pairwise agreement between measured held-out animal responses on shared target knockouts (`17` shared loci in Hippocampus across 3 mouse pairs; "
+            "`41` shared loci in SPAC-seq across 3 mouse pairs) and shared expressed genes. Under zero-leak `direct_additive` and `shifted_log1p_vst` comparisons, "
+            "cross-animal biological reproducibility is near zero in both tissues—establishing a tight empirical data ceiling on how much out-of-mouse prediction is recoverable."
+        )
+        lines.append("")
+        lines.append("| Tissue | Pair | Scoring Mode | Shared Loci | Shared Expr | All-Gene ρ | Top-200 |ΔA| ρ | Mean Cos | 1st Angle (°) |")
+        lines.append("|---|---|---|---:|---:|---:|---:|---:|---:|")
+        for _, r in repro_df.iterrows():
+            lines.append(
+                f"| {r['tissue']} | {r['mouse_a']}–{r['mouse_b']} | {r['scoring_mode']} | {int(r['n_shared_targets'])} | {int(r['n_shared_expressed'])} | "
+                f"{r['all_gene_spearman_median']:+.4f} | {r['top200_abs_a_spearman_median']:+.4f} | "
+                f"{r['mean_cosine']:+.4f} | {r['first_principal_angle_deg']:.2f} |"
+            )
+        if repro_sum is not None and not repro_sum.empty:
+            lines.append("")
+            lines.append("| Tissue (3-Pair Mean) | Scoring Mode | All-Gene ρ | Top-200 |ΔA| ρ | Mean Cos | 1st Angle (°) |")
+            lines.append("|---|---|---:|---:|---:|---:|")
+            for _, r in repro_sum.iterrows():
+                lines.append(
+                    f"| {r['tissue']} | {r['scoring_mode']} | {r['all_gene_spearman_median']:+.4f} | "
+                    f"{r['top200_abs_a_spearman_median']:+.4f} | {r['mean_cosine']:+.4f} | {r['first_principal_angle_deg']:.2f} |"
+                )
+
+    d3_ct = _load_csv(root / "cross_tissue_d3_summary.csv")
+    if d3_ct is not None and not d3_ct.empty:
+        lines.extend(["", "## 6-Fold Cross-Tissue D3 Convergence (Supportive Evidence, n=3 Mice/Tissue)", ""])
+        lines.append(
+            "Because each tissue has only 3 mice and direct-change similarities are small in absolute terms, these 6-fold D3 metrics are supportive rather than a large-scale replication study."
+        )
+        lines.append("")
+        lines.append("| Tissue | Arm | Scoring Mode | Model–Model Cos | Model–Truth Cos | Gap | Mean 1st Angle (°) | GAT–VAE Cos | GAT–VAE Angle (°) |")
+        lines.append("|---|---|---|---:|---:|---:|---:|---:|---:|")
+        for _, r in d3_ct.iterrows():
+            lines.append(
+                f"| {r['tissue']} | {r['arm']} | {r['scoring_mode']} | {r['mean_model_model_cosine']:+.4f} | "
+                f"{r['mean_model_truth_cosine']:+.4f} | {r['model_minus_truth_cosine']:+.4f} | "
+                f"{r['mean_first_principal_angle_deg']:.2f} | {r['gat_vae_cosine']:+.4f} | {r['gat_vae_first_angle_deg']:.2f} |"
+            )
+
     ct_df = _load_csv(root / "cross_tissue_leak_free_summary.csv")
     ct_meta = _load_json(root / "cross_tissue_leak_free_meta.json")
     if ct_df is not None and not ct_df.empty:
-        lines.extend(["", "## Cross-Tissue 3-Fold Leak-Free & Scale-Aware Audit (Hippocampus + SPAC-seq)", ""])
+        lines.extend(["", "## Symmetric 6-Fold Cross-Tissue Leak-Free & Scale-Aware Audit (Hippocampus + SPAC-seq)", ""])
         if ct_meta:
             lines.append(
                 f"Mean zero-control entry fraction across expressed genes: "
                 f"Hippocampus 3-fold = {ct_meta.get('hippo_ctrl_zero_frac_mean', float('nan'))*100:.1f}%, "
                 f"SPAC-seq 3-fold = {ct_meta.get('spac_ctrl_zero_frac_mean', float('nan'))*100:.1f}%. "
-                "A zero-biology constant `+0.001` dummy beats every evaluated model under unmodified `1e-6` LFC in BOTH tissues "
-                "(and retains residual monotonicity under `shifted_log1p_vst` because `1/(ctrl+s)` varies with `ctrl`), "
-                "whereas strictly zero-leak `direct_additive` delta eliminates the dummy (`cosine = 0.000`, `R² = 0.00%`, `PR = 0.00`)."
+                f"SPAC-seq near/far distance stratification: `{ct_meta.get('spac_near_far_distance_status', 'non_estimable (0/9 folds)')}`. "
+                "Across BOTH tissues, a zero-biology constant `+0.001` dummy beats every evaluated model under unmodified `1e-6` LFC "
+                "(and retains residual rank monotonicity under `shifted_log1p_vst` via `1/(ctrl+s)`), "
+                "whereas strictly zero-leak `direct_additive` delta (`pred - ctrl`) eliminates the dummy (`Spearman = 0.000`, `cosine = 0.000`, `R² = 0.00%`, `PR = 0.00`)."
             )
             lines.append("")
         lines.append("| Tissue | Scoring Mode | Model | Arm | All-Gene ρ | Cosine | Amp Ratio | R² (%) | PR |")
@@ -654,6 +737,23 @@ def summarize(root: Path = DEFAULT_ROOT) -> dict:
                 f"| {r['tissue']} | {r['scoring_mode']} | {r['model']} | {r['arm']} | "
                 f"{r['all_gene_spearman_median']:+.4f} | {r['mean_cosine']:+.4f} | "
                 f"{r['median_amp_ratio']:.4f} | {r['median_r2']*100:+.2f}% | {r['effective_dim_pr']:.2f} |"
+            )
+
+    d8_int_sum = _load_csv(root / "d8" / "d8_interventional_summary.csv")
+    if d8_int_sum is not None and not d8_int_sum.empty:
+        lines.extend(["", "## D8 Held-Out Simulator Positive Control (Perturbation-Paired `SimGNN_interv` vs `SimGNN_obs`)", ""])
+        lines.append(
+            "Evaluated on independent held-out simulation seeds (`eval_seed = seed + 50000`, 3 seeds/γ). "
+            "This demonstrates within the simulated system that training directly on perturbation-paired center→neighbor deltas avoids niche-driven dimensionality collapse (`PR = 13.7` vs `2.9` at `γ = 2.50`) and recovers higher directional fidelity (`cos = 0.420` vs `0.163`, `>3.8x` at `γ = 4.00`), while still hitting a measurement-noise SNR limit at `γ >= 6.5`; real-tissue efficacy remains an open question."
+        )
+        lines.append("")
+        sub_int_tbl = d8_int_sum[d8_int_sum["arm"] == "hard_zero"].sort_values(["gamma_niche_to_causal", "model"])
+        lines.append("| γ | Model (`hard_zero`) | Truth PR | Pred PR | Amp Ratio | R² (%) | Cos to Truth | DE Spearman |")
+        lines.append("|---:|---|---:|---:|---:|---:|---:|---:|")
+        for _, r in sub_int_tbl.iterrows():
+            lines.append(
+                f"| {r['gamma_niche_to_causal']:.2f} | {r['model']} | {r['truth_pr']:.2f} | {r['pred_pr']:.2f} | "
+                f"{r['amp_ratio']:.3f} | {r['r2']*100:+.1f}% | {r['cos_truth']:+.3f} | {r['de_spearman']:+.3f} |"
             )
 
     lines.extend(
